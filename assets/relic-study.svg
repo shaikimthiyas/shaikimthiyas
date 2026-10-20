@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<rect width="1200" height="360" fill="#191b17"/><g stroke="#8a9b83" stroke-opacity=".16"><path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200M0 300H1200"/><path d="M60 0V360M120 0V360M180 0V360M240 0V360M300 0V360M360 0V360M420 0V360M480 0V360M540 0V360M600 0V360M660 0V360M720 0V360M780 0V360M840 0V360M900 0V360M960 0V360M1020 0V360M1080 0V360M1140 0V360"/></g>
+<path d="M420 302L395 239 408 168 450 100 512 69 568 91 606 151 616 218 587 295Z" fill="#777568" stroke="#c0b49a" stroke-width="1.5"/>
+<path d="M440 140Q480 100 530 112L571 145 553 177 511 187 468 173Z" fill="#292d27" stroke="#c9bca1" stroke-opacity=".8"/>
+<path d="M458 147L490 138 506 148M520 148L544 140 558 151M504 154L492 195 511 205 528 192M480 234Q510 250 544 229" fill="none" stroke="#d1c3a7" stroke-width="2"/>
+<path d="M115 85H350L408 130M620 160H780L845 105H1060M586 270H730L785 300H1020" fill="none" stroke="#93a78d" stroke-width="1.5"/>
+<circle cx="408" cy="130" r="4" fill="#b38d61"/><circle cx="620" cy="160" r="4" fill="#b38d61"/><circle cx="586" cy="270" r="4" fill="#b38d61"/>
+<text x="115" y="70" fill="#c8c0ad" font-family="monospace" font-size="13" letter-spacing="2">01 / STRUCTURE</text><text x="850" y="88" fill="#c8c0ad" font-family="monospace" font-size="13" letter-spacing="2">02 / INFERENCE</text><text x="790" y="325" fill="#c8c0ad" font-family="monospace" font-size="13" letter-spacing="2">03 / EVIDENCE</text>
+<text x="70" y="330" fill="#8c9c84" font-family="Georgia,serif" font-size="18" font-style="italic">An artifact is a question that survived its maker.</text>
+</svg>

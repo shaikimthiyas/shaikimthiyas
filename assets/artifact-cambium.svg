@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210">
+  <defs>
+    <linearGradient id="bgCamb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141a15"/>
+      <stop offset="100%" stop-color="#1f261f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="210" fill="url(#bgCamb)"/>
+  <path d="M20 20H1180V190H20Z" fill="none" stroke="#68806f" stroke-opacity=".55" stroke-width="1.2"/>
+  <g fill="none" stroke="#7e967a" stroke-width="1.5">
+    <path d="M720 30Q840 80 780 175M780 30Q910 100 860 180M840 30Q980 100 940 180M900 30Q1040 90 1020 180"/>
+    <path d="M690 90H1130M670 125H1150M710 155H1090" stroke-opacity=".4"/>
+  </g>
+  <g fill="#a3b49a">
+    <circle cx="780" cy="90" r="4.5"/><circle cx="860" cy="125" r="4.5"/>
+    <circle cx="940" cy="90" r="4.5"/><circle cx="1020" cy="155" r="4.5"/><circle cx="1090" cy="90" r="4.5"/>
+  </g>
+  <text x="55" y="52" fill="#a3b49a" font-family="monospace" font-size="12" letter-spacing="3">ARTIFACT / 02 · RESEARCH INTELLIGENCE</text>
+  <text x="55" y="118" fill="#eee5d2" font-family="Georgia,serif" font-size="52" letter-spacing="1">CAMBIUM RESEARCH</text>
+  <text x="58" y="156" fill="#aab8a0" font-family="monospace" font-size="13" letter-spacing="1.5">ACADEMIC IDENTITY · KNOWLEDGE GRAPH · DISCOVERY &amp; OPPORTUNITIES</text>
+</svg>
