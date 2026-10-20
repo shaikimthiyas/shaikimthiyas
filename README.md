@@ -1,10 +1,10 @@
 <div align="center">
 
 <a href="https://github.com/shaikimthiyas">
-  <img src="assets/winged-angel.jpg" alt="The Archaeology of Intelligence — Classical Winged Victory" width="100%">
+  <img src="assets/angel-pointing-cutout.png" alt="Classical Winged Angel" width="340">
 </a>
 
-<br>
+<br><br>
 
 <a href="https://github.com/shaikimthiyas">
   <img src="assets/hero-archive.svg" alt="The Archaeology of Intelligence — Imthiyas" width="100%">
@@ -40,6 +40,8 @@
 ## 00 / THE THESIS
 
 <div align="center">
+  <img src="assets/face-fragment-cutout.png" alt="Fragment of Classical Sculpted Face" width="180">
+  <br><br>
   <img src="assets/inscription-strip.svg" alt="Perspective, inference, construction, evidence, evolution" width="100%">
 </div>
 
@@ -68,7 +70,7 @@ My craft moves fluidly between code, architecture, visual language, knowledge mo
 ## 01 / THE RELIC — IDENTITY & PHILOSOPHY
 
 <div align="center">
-  <img src="assets/philosopher-bust.jpg" alt="Classical Greek/Roman marble bust in chiaroscuro lighting" width="480">
+  <img src="assets/crowned-bust-cutout.png" alt="Classical marble bust with floating golden crown" width="280">
   <br>
   <sub>OBJECT 001 · A STUDY IN INQUIRY · MATERIAL: MEMORY / METHOD: FIRST PRINCIPLES</sub>
 </div>
@@ -95,7 +97,7 @@ This is not an affectation that software engineering is ancient. It is recogniti
 ## 02 / THE WORKSHOP — HOW I THINK & ORCHESTRATE
 
 <div align="center">
-  <img src="assets/creation-hands.jpg" alt="Classical marble sculpture of hands reaching towards each other inspired by Michelangelo" width="100%">
+  <img src="assets/creation-hands-cutout.png" alt="Michelangelo's Creation of Adam Hands Cutout" width="560">
   <br>
   <sub>THE CONVERGENCE · HUMAN INTUITION REACHING TOWARD SYSTEMIC MACHINE INTELLIGENCE</sub>
 </div>
@@ -157,25 +159,21 @@ Capture architectural decisions in code and documentation. Eliminate redundant s
   </a>
 </div>
 
-### 03.1 / [HOROLOGIUM (Horo.io)](https://github.com/shaikimthiyas/horologium)
-**Temporal Telemetry · High-Reliability Systems Engineering**
-
-> *"A mature, low-latency temporal telemetry platform designed as an intermediate, production-ready system for high-reliability single-engineer operations."*
-
-Horologium is built around the fundamental nature of time in distributed computing: latency distributions, drift detection, timestamp synchronization, and telemetry ingestion under rigid operational constraints.
-
-**The problem space**
-Time and telemetry appear straightforward until scale and network partitions collide. A single-engineer production platform requires deterministic observability, minimal overhead, clear failure modes, and low-latency throughput.
-
-**Engineering dimensions**
-- Low-latency event ingestion and timestamp ordering across distributed sources.
-- Resilient storage and query architectures tailored for temporal metrics.
-- High-reliability operations designed to minimize cognitive overhead for single-operator production.
-- Explaining temporal drift and telemetry anomalies with clarity and actionable precision.
-
-`PYTHON` `TEMPORAL TELEMETRY` `SYSTEMS DESIGN` `POSTGRESQL` `DISTRIBUTED TIMING` `APIs`
-
-[Inspect Repository → `shaikimthiyas/horologium`](https://github.com/shaikimthiyas/horologium)
+<table border="0">
+  <tr>
+    <td width="30%" align="center" valign="middle">
+      <img src="assets/temple-ruins-cutout.png" alt="Classical Roman Temple Ruins with Corinthian Columns" width="190">
+    </td>
+    <td width="70%" valign="top">
+      <h3>03.1 / <a href="https://github.com/shaikimthiyas/horologium">HOROLOGIUM (Horo.io)</a></h3>
+      <p><strong>Temporal Telemetry · High-Reliability Systems Engineering</strong></p>
+      <blockquote><em>"A mature, low-latency temporal telemetry platform designed as an intermediate, production-ready system for high-reliability single-engineer operations."</em></blockquote>
+      <p>Horologium is built around the fundamental nature of time in distributed computing: latency distributions, drift detection, timestamp synchronization, and telemetry ingestion under rigid operational constraints.</p>
+      <p><code>PYTHON</code> <code>TEMPORAL TELEMETRY</code> <code>SYSTEMS DESIGN</code> <code>POSTGRESQL</code> <code>DISTRIBUTED TIMING</code> <code>APIs</code></p>
+      <p><a href="https://github.com/shaikimthiyas/horologium"><strong>Inspect Repository → shaikimthiyas/horologium</strong></a></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -185,25 +183,21 @@ Time and telemetry appear straightforward until scale and network partitions col
   </a>
 </div>
 
-### 03.2 / [CAMBIUM RESEARCH](https://github.com/kalviumcommunity/S92_Imthiyas_Capstone_Cambium)
-**Research Intelligence · Knowledge Systems & AI Orchestration**
-
-> *"Your research deserves a home. Build your academic identity. Discover what's next. Connect your ideas, people, and opportunities."*
-
-Cambium explores how scholars and researchers can navigate academic knowledge, discover relevant funding and grant opportunities, and connect their inquiries to emerging collaborators and publications.
-
-**The problem space**
-Academic opportunities and literature are fragmented across disconnected silos. Finding what matters is not merely a keyword search problem: contextual relevance, trustworthiness, timeline constraints, and relational affinity between a researcher's portfolio and an opportunity are critical.
-
-**Engineering dimensions**
-- Context-aware retrieval and ranking combining lexical matching with semantic embeddings.
-- RAG pipelines that cite grounded primary sources and separate evidence from generative synthesis.
-- Entity graphs mapping relationships between researchers, grants, labs, and publications.
-- Clean, responsive user experience translating complex academic graphs into clear paths of action.
-
-`AI APPLICATIONS` `RAG` `KNOWLEDGE GRAPHS` `REACT / NEXT.JS` `PYTHON` `SEARCH & RECOMMENDATION`
-
-[Inspect Repository → `kalviumcommunity/S92_Imthiyas_Capstone_Cambium`](https://github.com/kalviumcommunity/S92_Imthiyas_Capstone_Cambium)
+<table border="0">
+  <tr>
+    <td width="70%" valign="top">
+      <h3>03.2 / <a href="https://github.com/kalviumcommunity/S92_Imthiyas_Capstone_Cambium">CAMBIUM RESEARCH</a></h3>
+      <p><strong>Research Intelligence · Knowledge Systems & AI Orchestration</strong></p>
+      <blockquote><em>"Your research deserves a home. Build your academic identity. Discover what's next. Connect your ideas, people, and opportunities."</em></blockquote>
+      <p>Cambium explores how scholars and researchers can navigate academic knowledge, discover relevant funding and grant opportunities, and connect their inquiries to emerging collaborators and publications.</p>
+      <p><code>AI APPLICATIONS</code> <code>RAG</code> <code>KNOWLEDGE GRAPHS</code> <code>REACT / NEXT.JS</code> <code>PYTHON</code> <code>SEARCH & RECOMMENDATION</code></p>
+      <p><a href="https://github.com/kalviumcommunity/S92_Imthiyas_Capstone_Cambium"><strong>Inspect Repository → kalviumcommunity/S92_Imthiyas_Capstone_Cambium</strong></a></p>
+    </td>
+    <td width="30%" align="center" valign="middle">
+      <img src="assets/falling-figure-cutout.png" alt="Classical Airborne Figure" width="210">
+    </td>
+  </tr>
+</table>
 
 <details>
 <summary><strong>The Artifact Standard — criteria for all completed work</strong></summary>
@@ -224,10 +218,10 @@ Academic opportunities and literature are fragmented across disconnected silos. 
 <div align="center">
   <table border="0">
     <tr>
-      <td width="35%" align="center" valign="middle">
-        <img src="assets/corinthian-column.jpg" alt="Classical Corinthian column" width="240">
+      <td width="30%" align="center" valign="middle">
+        <img src="assets/beard-fragment-cutout.png" alt="Classical Sculpted Beard Fragment" width="180">
       </td>
-      <td width="65%" valign="middle">
+      <td width="70%" valign="middle">
         <img src="assets/technical-index.svg" alt="Technical Index" width="100%">
       </td>
     </tr>
@@ -269,7 +263,7 @@ I structure my engineering to honor these connections rather than treating desig
 ## 06 / THE LIVING RECORD — CONTRIBUTIONS
 
 <div align="center">
-  <img src="assets/colosseum-sketch.jpg" alt="Architectural engraving sketch of the Roman Colosseum" width="100%">
+  <img src="assets/colosseum-cutout.png" alt="Roman Colosseum Cutout" width="380">
   <br>
   <sub>AMPHITHEATRUM FLAVIUM · DURABLE STRUCTURES BUILT OVER TIME · WORK LEAVES ITS TRACE</sub>
 </div>
@@ -303,6 +297,10 @@ My commit history is an operational signal of continuous inquiry and constructio
 ---
 
 ## 07 / CORRESPONDENCE
+
+<div align="center">
+  <img src="assets/angel-resting-cutout.png" alt="Pensive Classical Angel on Pedestal" width="220">
+</div>
 
 I am interested in high-reliability systems engineering, agentic AI orchestration, low-latency telemetry, and product design with deep architectural integrity.
 
