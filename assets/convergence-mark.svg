@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="180" viewBox="0 0 480 180">
+  <defs>
+    <linearGradient id="beamGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A27C50"/>
+      <stop offset="60%" stop-color="#718765"/>
+      <stop offset="100%" stop-color="#D9D2C2"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="480" height="180" fill="#10120F" rx="6"/>
+  <rect x="8" y="8" width="464" height="164" fill="none" stroke="#393B34" stroke-width="0.8" stroke-dasharray="4,6"/>
+
+  <!-- Left: Three Converging Vectors -->
+  <!-- 1. Perspective (Top vector) -->
+  <path d="M 40 40 L 150 90" stroke="#D9D2C2" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="40" cy="40" r="3.5" fill="#D9D2C2"/>
+  <text x="35" y="28" fill="#77766D" font-family="'IBM Plex Mono', monospace" font-size="9" letter-spacing="1.5">PERSPECTIVE</text>
+
+  <!-- 2. Inference (Middle vector) -->
+  <path d="M 30 90 L 150 90" stroke="#718765" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="30" cy="90" r="3.5" fill="#718765"/>
+  <text x="25" y="106" fill="#718765" font-family="'IBM Plex Mono', monospace" font-size="9" letter-spacing="1.5">INFERENCE</text>
+
+  <!-- 3. Implementation (Bottom vector) -->
+  <path d="M 40 140 L 150 90" stroke="#A27C50" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="40" cy="140" r="3.5" fill="#A27C50"/>
+  <text x="35" y="158" fill="#A27C50" font-family="'IBM Plex Mono', monospace" font-size="9" letter-spacing="1.5">IMPLEMENTATION</text>
+
+  <!-- Central Junction Node -->
+  <circle cx="150" cy="90" r="10" fill="#191C18" stroke="#D9D2C2" stroke-width="2"/>
+  <circle cx="150" cy="90" r="4" fill="#F5F3EC"/>
+
+  <!-- Continued Stream: EVIDENCE -->
+  <path d="M 160 90 L 360 90" stroke="url(#beamGrad)" stroke-width="3" stroke-linecap="round"/>
+  
+  <!-- Arrow Head -->
+  <polygon points="360,84 374,90 360,96" fill="#D9D2C2"/>
+
+  <!-- Calibration Notch (The willingness to revise when reality strikes) -->
+  <line x1="320" y1="72" x2="320" y2="108" stroke="#A27C50" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="320" cy="72" r="2.5" fill="#A27C50"/>
+  <circle cx="320" cy="108" r="2.5" fill="#A27C50"/>
+  <text x="305" y="60" fill="#A27C50" font-family="'IBM Plex Mono', monospace" font-size="9" letter-spacing="1.5">CALIBRATION ⊣</text>
+
+  <!-- Forward Evidence Tag -->
+  <text x="220" y="80" fill="#F5F3EC" font-family="'IBM Plex Mono', monospace" font-size="10" font-weight="600" letter-spacing="2">EVIDENCE →</text>
+
+  <!-- Bottom Formula Subtitle -->
+  <text x="240" y="150" text-anchor="middle" fill="#77766D" font-family="'IBM Plex Mono', monospace" font-size="9.5" letter-spacing="2">
+    PERSPECTIVE + INFERENCE + IMPLEMENTATION → EVIDENCE [CALIBRATION]
+  </text>
+</svg>

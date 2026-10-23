@@ -1,1 +1,97 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340"><rect width="1200" height="340" fill="#171916"/><g stroke="#718878" stroke-width="1.5" fill="none"><path d="M210 160H395M505 160H690M800 160H985"/><path d="M385 152L395 160 385 168M680 152L690 160 680 168M975 152L985 160 975 168"/></g><g><rect x="50" y="95" width="160" height="130" fill="#292c25" stroke="#92704e"/><rect x="395" y="95" width="110" height="130" fill="#242d26" stroke="#718878"/><rect x="690" y="95" width="110" height="130" fill="#292c25" stroke="#92704e"/><rect x="985" y="95" width="165" height="130" fill="#242d26" stroke="#718878"/></g><g font-family="monospace" text-anchor="middle"><g fill="#c8c0ad" font-size="11"><text x="130" y="124">01 / PERSPECTIVE</text><text x="450" y="124">02 / INFERENCE</text><text x="745" y="124">03 / BUILD</text><text x="1067" y="124">04 / EVIDENCE</text></g><g fill="#eee5d2" font-family="Georgia,serif" font-size="19"><text x="130" y="166">Question</text><text x="450" y="166">Model</text><text x="745" y="166">System</text><text x="1067" y="166">Proof</text></g><g fill="#8e9f88" font-size="10"><text x="130" y="193">OBSERVE</text><text x="450" y="193">EXPLAIN</text><text x="745" y="193">IMPLEMENT</text><text x="1067" y="193">MEASURE</text></g></g><text x="600" y="285" text-anchor="middle" fill="#b7a58a" font-family="Georgia,serif" font-size="18" font-style="italic">The value lives in the connections between the stages.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="420" viewBox="0 0 1100 420">
+  <defs>
+    <style>
+      .node-hdr { font-family: 'Cinzel', Georgia, serif; font-size: 13.5px; font-weight: 600; fill: #F5F3EC; }
+      .node-lbl { font-family: 'IBM Plex Mono', monospace; font-size: 9.5px; fill: #718765; letter-spacing: 1.5px; }
+      .node-sub { font-family: 'EB Garamond', Georgia, serif; font-size: 12px; font-style: italic; fill: #D9D2C2; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1100" height="420" fill="#10120F" rx="8"/>
+  <rect x="15" y="15" width="1070" height="390" fill="none" stroke="#393B34" stroke-width="0.8" stroke-dasharray="4,6"/>
+
+  <text x="35" y="44" fill="#718765" font-family="'IBM Plex Mono', monospace" font-size="10.5" letter-spacing="3">// SECTION 07 · THE CONNECTION ENGINE · RELATIONAL TOPOLOGY</text>
+
+  <!-- Left: Shared Inquiries (The Inception Layer) -->
+  <g transform="translate(60, 80)">
+    <rect width="240" height="280" fill="#151814" stroke="#393B34" stroke-width="1" rx="4"/>
+    <text x="20" y="32" class="node-lbl">INCEPTION LAYER</text>
+    <text x="20" y="58" class="node-hdr">SHARED INQUIRY</text>
+    <path d="M 20 72 L 220 72" stroke="#A27C50" stroke-width="1"/>
+
+    <!-- Inception Sub-Nodes -->
+    <g transform="translate(20, 95)">
+      <circle cx="8" cy="8" r="3.5" fill="#718765"/>
+      <text x="22" y="12" fill="#D9D2C2" font-family="'IBM Plex Mono', monospace" font-size="11">Perspective</text>
+      <text x="22" y="27" class="node-sub">How do we see problems?</text>
+    </g>
+
+    <g transform="translate(20, 145)">
+      <circle cx="8" cy="8" r="3.5" fill="#A27C50"/>
+      <text x="22" y="12" fill="#D9D2C2" font-family="'IBM Plex Mono', monospace" font-size="11">Inference</text>
+      <text x="22" y="27" class="node-sub">What does evidence show?</text>
+    </g>
+
+    <g transform="translate(20, 195)">
+      <circle cx="8" cy="8" r="3.5" fill="#D9D2C2"/>
+      <text x="22" y="12" fill="#D9D2C2" font-family="'IBM Plex Mono', monospace" font-size="11">System Design</text>
+      <text x="22" y="27" class="node-sub">How to govern state?</text>
+    </g>
+  </g>
+
+  <!-- Central Junction Bus (Connecting Vectors) -->
+  <path d="M 300 175 C 380 175 380 115 450 115" fill="none" stroke="#718765" stroke-width="1.5" stroke-dasharray="3,3"/>
+  <path d="M 300 220 C 380 220 380 220 450 220" fill="none" stroke="#A27C50" stroke-width="1.8"/>
+  <path d="M 300 265 C 380 265 380 325 450 325" fill="none" stroke="#718765" stroke-width="1.5" stroke-dasharray="3,3"/>
+
+  <!-- Core Hub Node -->
+  <circle cx="375" cy="220" r="14" fill="#191C18" stroke="#D9D2C2" stroke-width="1.5"/>
+  <circle cx="375" cy="220" r="4" fill="#A27C50"/>
+  <text x="375" y="248" text-anchor="middle" fill="#77766D" font-family="'IBM Plex Mono', monospace" font-size="9">SYNTHESIS</text>
+
+  <!-- Middle: The Three Artifact Monuments -->
+  <!-- 1. CAMBIUM -->
+  <g transform="translate(450, 65)">
+    <rect width="320" height="95" fill="#161A15" stroke="#718765" stroke-width="1.2" rx="4"/>
+    <text x="18" y="26" class="node-lbl">ARTIFACT 01 · RESEARCH INTELLIGENCE</text>
+    <text x="18" y="48" class="node-hdr">CAMBIUM RESEARCH</text>
+    <text x="18" y="68" class="node-sub">Source grounding · RAG · Academic identity</text>
+    <text x="18" y="84" fill="#718765" font-family="'IBM Plex Mono', monospace" font-size="9">PEOPLE × INFORMATION × DISCOVERY</text>
+  </g>
+
+  <!-- 2. MERIDIAN SYNC & HOROLOGIUM -->
+  <g transform="translate(450, 172)">
+    <rect width="320" height="95" fill="#1B1915" stroke="#A27C50" stroke-width="1.2" rx="4"/>
+    <text x="18" y="26" class="node-lbl" fill="#A27C50">ARTIFACT 02 · TEMPORAL SYSTEMS</text>
+    <text x="18" y="48" class="node-hdr">MERIDIAN SYNC &amp; HOROLOGIUM</text>
+    <text x="18" y="68" class="node-sub">Low-latency telemetry · Drift detection · Time-zone invariants</text>
+    <text x="18" y="84" fill="#A27C50" font-family="'IBM Plex Mono', monospace" font-size="9">SYSTEMS × COORDINATION × RELIABILITY</text>
+  </g>
+
+  <!-- 3. MYCELIUM -->
+  <g transform="translate(450, 280)">
+    <rect width="320" height="95" fill="#161A15" stroke="#718765" stroke-width="1.2" rx="4"/>
+    <text x="18" y="26" class="node-lbl">ARTIFACT 03 · COMMUNITY SYSTEMS</text>
+    <text x="18" y="48" class="node-hdr">MYCELIUM</text>
+    <text x="18" y="68" class="node-sub">Student &amp; mentor networks · Growth · Knowledge diffusion</text>
+    <text x="18" y="84" fill="#718765" font-family="'IBM Plex Mono', monospace" font-size="9">RELATIONSHIPS × COMMUNITY × GROWTH</text>
+  </g>
+
+  <!-- Right: Evidence & Calibration Convergence -->
+  <path d="M 770 115 C 830 115 830 200 870 200" fill="none" stroke="#718765" stroke-width="1.4"/>
+  <path d="M 770 220 L 870 220" stroke="#A27C50" stroke-width="1.8"/>
+  <path d="M 770 325 C 830 325 830 240 870 240" fill="none" stroke="#718765" stroke-width="1.4"/>
+
+  <!-- Right: Verification & Calibration Monolith -->
+  <g transform="translate(870, 140)">
+    <rect width="180" height="150" fill="#151814" stroke="#D9D2C2" stroke-width="1" rx="4"/>
+    <text x="18" y="30" class="node-lbl">CONVERGENCE</text>
+    <text x="18" y="54" class="node-hdr" font-size="12">EVIDENCE &amp;</text>
+    <text x="18" y="72" class="node-hdr" font-size="12">CALIBRATION</text>
+    <path d="M 18 84 L 160 84" stroke="#393B34" stroke-width="1"/>
+    <text x="18" y="104" class="node-sub">Empirical testing</text>
+    <text x="18" y="122" class="node-sub">Latency percentiles</text>
+    <text x="18" y="140" fill="#A27C50" font-family="'IBM Plex Mono', monospace" font-size="9">REALITY AS GROUND</text>
+  </g>
+</svg>

@@ -1,32 +1,79 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1400" height="520" viewBox="0 0 1400 520">
-<defs>
- <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10120f"/><stop offset="1" stop-color="#252820"/></linearGradient>
- <linearGradient id="stone" x2=".8" y2="1"><stop stop-color="#a39c89"/><stop offset=".4" stop-color="#5b5b51"/><stop offset="1" stop-color="#242822"/></linearGradient>
- <linearGradient id="bronze" x2="1" y2="1"><stop stop-color="#b18a5e"/><stop offset=".5" stop-color="#596f5d"/><stop offset="1" stop-color="#342e25"/></linearGradient>
- <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#a6b19a" stroke-opacity=".09" stroke-width="1"/></pattern>
- <filter id="grain"><feTurbulence baseFrequency=".7" numOctaves="3" seed="8" type="fractalNoise"/><feColorMatrix values="0 0 0 0 0.7 0 0 0 0 0.7 0 0 0 0 0.7 0 0 0 .10 0"/></filter>
-</defs>
-<rect width="1400" height="520" fill="url(#bg)"/><rect width="1400" height="520" fill="url(#grid)"/>
-<path d="M38 38H1362M38 482H1362" stroke="#9b8a6e" stroke-opacity=".65"/>
-<text x="55" y="70" fill="#b6ad98" font-family="monospace" font-size="13" letter-spacing="3">ARCHIVE OF INTELLIGENCE / FOLIO 001</text>
-<text x="55" y="178" fill="#e9e0cd" font-family="Georgia,serif" font-size="70" letter-spacing="2">IMTHIYAS</text>
-<text x="58" y="222" fill="#aab7a0" font-family="monospace" font-size="17" letter-spacing="2">HUMAN × SYSTEMS × MACHINE</text>
-<path d="M58 252H510" stroke="#8b795f" stroke-width="1.5"/>
-<text x="58" y="292" fill="#d0c8b6" font-family="Georgia,serif" font-style="italic" font-size="23">I study connections.</text>
-<text x="58" y="326" fill="#d0c8b6" font-family="Georgia,serif" font-style="italic" font-size="23">Then I build what they make possible.</text>
-<text x="58" y="425" fill="#829681" font-family="monospace" font-size="12" letter-spacing="2">PERSPECTIVE → INFERENCE → CONSTRUCTION → EVIDENCE</text>
-<!-- abstract carved relic -->
-<ellipse cx="1040" cy="426" rx="215" ry="23" fill="#000" opacity=".38"/>
-<path d="M900 399L884 320 895 258 927 203 971 160 1024 143 1081 157 1126 192 1157 244 1165 306 1148 370 1118 415 948 420Z" fill="url(#stone)" stroke="#b7ad96" stroke-opacity=".5" stroke-width="2"/>
-<path d="M935 235Q965 188 1020 187Q1074 188 1106 231L1090 277 1057 292 1000 289 958 271Z" fill="#282c27" stroke="#b2a58c" stroke-opacity=".65"/>
-<path d="M961 243L1004 232 1024 241M1044 241L1068 231 1090 243" fill="none" stroke="#d4c6aa" stroke-opacity=".7" stroke-width="3"/>
-<path d="M1026 247L1012 290 1030 307 1045 292" fill="none" stroke="#c3b69b" stroke-opacity=".7" stroke-width="3"/>
-<path d="M981 331Q1027 350 1075 328" fill="none" stroke="#d3c7ae" stroke-opacity=".7" stroke-width="3"/>
-<path d="M933 203L918 300 943 382M1126 192L1140 288 1118 375" fill="none" stroke="#d3c7ae" stroke-opacity=".2" stroke-width="2"/>
-<path d="M864 160L904 160 924 185M1145 160L1185 160 1208 185M1195 342H1240L1260 362" fill="none" stroke="#8aa18a" stroke-width="1.5"/>
-<circle cx="924" cy="185" r="3" fill="#a9bd9f"/><circle cx="1208" cy="185" r="3" fill="#a9bd9f"/><circle cx="1260" cy="362" r="3" fill="#a9bd9f"/>
-<text x="1188" y="145" fill="#a8b6a0" font-family="monospace" font-size="11">OBJECT / 001</text>
-<text x="1188" y="161" fill="#7e8f7d" font-family="monospace" font-size="10">MATERIAL: MEMORY</text>
-<path d="M880 440Q1040 470 1204 430" fill="none" stroke="url(#bronze)" stroke-width="3"/>
-<rect width="1400" height="520" filter="url(#grain)" opacity=".18"/>
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10120F"/>
+      <stop offset="60%" stop-color="#141713"/>
+      <stop offset="100%" stop-color="#191C18"/>
+    </linearGradient>
+    <pattern id="archGrid" width="35" height="35" patternUnits="userSpaceOnUse">
+      <path d="M 35 0 L 0 0 0 35" fill="none" stroke="#718765" stroke-opacity="0.08" stroke-width="0.8"/>
+    </pattern>
+    <linearGradient id="bronzeGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A27C50"/>
+      <stop offset="50%" stop-color="#718765"/>
+      <stop offset="100%" stop-color="#354C38"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1400" height="520" fill="url(#bgGrad)"/>
+  <rect width="1400" height="520" fill="url(#archGrid)"/>
+
+  <!-- Outer Architectural Framing Lines -->
+  <rect x="30" y="30" width="1340" height="460" fill="none" stroke="#393B34" stroke-width="1.2" stroke-opacity="0.75"/>
+  <rect x="36" y="36" width="1328" height="448" fill="none" stroke="#393B34" stroke-width="0.6" stroke-dasharray="4,6" stroke-opacity="0.45"/>
+
+  <!-- Left: Editorial Inscription -->
+  <text x="65" y="75" fill="#718765" font-family="'IBM Plex Mono', monospace, monospace" font-size="12" letter-spacing="3.5">ARCHIVE OF INTELLIGENCE · FOLIO 001</text>
+  <text x="65" y="94" fill="#77766D" font-family="'IBM Plex Mono', monospace, monospace" font-size="11" letter-spacing="2">SYSTEM REF: 2026.AOI-01 // FIELD NOTEBOOK</text>
+
+  <!-- Name -->
+  <text x="65" y="195" fill="#F5F3EC" font-family="'Cinzel', Georgia, serif" font-size="76" font-weight="600" letter-spacing="2">IMTHIYAS</text>
+
+  <!-- Human x Nature x Beyond -->
+  <text x="68" y="238" fill="#D9D2C2" font-family="'EB Garamond', Georgia, serif" font-style="italic" font-size="24" letter-spacing="1.5">Human × Nature × Beyond.</text>
+
+  <!-- Domains -->
+  <text x="68" y="278" fill="#718765" font-family="'IBM Plex Mono', monospace, monospace" font-size="12.5" letter-spacing="2.8">AI SYSTEMS · SOFTWARE ENGINEERING · PRODUCT THINKING</text>
+
+  <!-- Divider Rule -->
+  <path d="M 68 302 L 560 302" stroke="url(#bronzeGrad)" stroke-width="1.5"/>
+
+  <!-- Primary Philosophical Statement -->
+  <text x="68" y="345" fill="#E9E2D3" font-family="'EB Garamond', Georgia, serif" font-style="italic" font-size="23">"I study connections.</text>
+  <text x="68" y="378" fill="#E9E2D3" font-family="'EB Garamond', Georgia, serif" font-style="italic" font-size="23">Then I build what they make possible."</text>
+
+  <!-- Methodological Axis -->
+  <text x="68" y="445" fill="#77766D" font-family="'IBM Plex Mono', monospace, monospace" font-size="11.5" letter-spacing="2">QUESTION → OBSERVATION → INFERENCE → CONNECTION → IMPLEMENTATION → EVIDENCE</text>
+
+  <!-- Right: Astronomical & Archaeological System Relic linework -->
+  <g transform="translate(1040, 260)" stroke="#718765" stroke-opacity="0.35" fill="none">
+    <!-- Concentric coordinate rings -->
+    <circle r="190" stroke-width="0.8" stroke-dasharray="3,5"/>
+    <circle r="150" stroke-width="1.2" stroke="#A27C50" stroke-opacity="0.4"/>
+    <circle r="110" stroke-width="0.8"/>
+    <circle r="70" stroke-width="1.5" stroke="#D9D2C2" stroke-opacity="0.5"/>
+    <circle r="30" stroke-width="1"/>
+
+    <!-- Crosshair axes -->
+    <path d="M -210 0 L 210 0 M 0 -210 L 0 210" stroke="#393B34" stroke-width="1"/>
+    <path d="M -150 -150 L 150 150 M -150 150 L 150 -150" stroke="#393B34" stroke-width="0.6" stroke-dasharray="2,4"/>
+
+    <!-- Archival coordinates ticks -->
+    <circle cx="150" cy="0" r="3.5" fill="#A27C50"/>
+    <circle cx="-150" cy="0" r="3.5" fill="#A27C50"/>
+    <circle cx="0" cy="150" r="3.5" fill="#A27C50"/>
+    <circle cx="0" cy="-150" r="3.5" fill="#A27C50"/>
+
+    <circle cx="78" cy="-78" r="4" fill="#718765"/>
+    <circle cx="-78" cy="78" r="4" fill="#718765"/>
+
+    <!-- Vector trajectories -->
+    <path d="M -130 50 Q 0 -120 140 -40" stroke="#D9D2C2" stroke-width="2" stroke-opacity="0.75"/>
+    <path d="M -90 -90 Q 60 80 160 30" stroke="#A27C50" stroke-width="1.8" stroke-opacity="0.85"/>
+  </g>
+
+  <!-- Technical index annotations in bottom right -->
+  <text x="1180" y="445" fill="#718765" font-family="'IBM Plex Mono', monospace, monospace" font-size="11" letter-spacing="2">LAT 12°58' N // LONG 80°14' E</text>
+  <text x="1235" y="462" fill="#77766D" font-family="'IBM Plex Mono', monospace, monospace" font-size="10" letter-spacing="1.5">STRATUM: DIGITAL CORE</text>
 </svg>

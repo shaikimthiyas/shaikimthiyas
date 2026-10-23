@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="420" viewBox="0 0 980 420">
+  <defs>
+    <style>
+      .hdr { font-family: 'Cinzel', Georgia, serif; font-size: 14px; font-weight: 600; fill: #F5F3EC; letter-spacing: 1.5px; }
+      .num { font-family: 'IBM Plex Mono', monospace; font-size: 9.5px; fill: #718765; letter-spacing: 2px; }
+      .qst { font-family: 'EB Garamond', Georgia, serif; font-size: 13.5px; font-style: italic; fill: #D9D2C2; }
+      .sub { font-family: 'IBM Plex Mono', monospace; font-size: 9px; fill: #77766D; letter-spacing: 1px; }
+    </style>
+  </defs>
+
+  <rect width="980" height="420" fill="#10120F" rx="8"/>
+  <rect x="15" y="15" width="950" height="390" fill="none" stroke="#393B34" stroke-width="0.8"/>
+
+  <!-- Top Title Bar -->
+  <text x="35" y="42" fill="#718765" font-family="'IBM Plex Mono', monospace" font-size="10.5" letter-spacing="3">SECTION 04 · NINE CONCEPTUAL INSTRUMENTS OF INQUIRY</text>
+
+  <!-- ROW 1 -->
+  <!-- 01 PERSPECTIVE -->
+  <g transform="translate(35, 60)">
+    <rect width="290" height="98" fill="#161915" stroke="#393B34" stroke-width="0.8" rx="3"/>
+    <!-- Instrument Glyph: Lens / Iris -->
+    <circle cx="32" cy="48" r="14" fill="none" stroke="#A27C50" stroke-width="1.2"/>
+    <circle cx="32" cy="48" r="5" fill="#718765"/>
+    <path d="M 18 48 L 46 48 M 32 34 L 32 62" stroke="#393B34" stroke-width="0.8"/>
+    <text x="58" y="32" class="num">01 // LENS</text>
+    <text x="58" y="52" class="hdr">PERSPECTIVE</text>
+    <text x="58" y="74" class="qst">"What am I not seeing?"</text>
+  </g>
+
+  <!-- 02 INFERENCE -->
+  <g transform="translate(345, 60)">
+    <rect width="290" height="98" fill="#161915" stroke="#393B34" stroke-width="0.8" rx="3"/>
+    <!-- Instrument Glyph: Deductive Ray -->
+    <path d="M 22 60 L 42 36" stroke="#D9D2C2" stroke-width="1.5"/>
+    <circle cx="22" cy="60" r="3" fill="#A27C50"/>
+    <circle cx="42" cy="36" r="3" fill="#718765"/>
+    <text x="58" y="32" class="num">02 // INDUCTION</text>
+    <text x="58" y="52" class="hdr">INFERENCE</text>
+    <text x="58" y="74" class="qst">"What does the evidence suggest?"</text>
+  </g>
+
+  <!-- 03 CONVERSATIONS -->
+  <g transform="translate(655, 60)">
+    <rect width="290" height="98" fill="#161915" stroke="#393B34" stroke-width="0.8" rx="3"/>
+    <!-- Instrument Glyph: Intersecting Nodes -->
+    <circle cx="28" cy="48" r="10" fill="none" stroke="#718765" stroke-width="1.2"/>
+    <circle cx="38" cy="48" r="10" fill="none" stroke="#A27C50" stroke-width="1.2"/>
+    <text x="58" y="32" class="num">03 // DIALOGUE</text>
+    <text x="58" y="52" class="hdr">CONVERSATIONS</text>
+    <text x="58" y="74" class="qst">"What changes when perspectives meet?"</text>
+  </g>
+
+  <!-- ROW 2 -->
+  <!-- 04 MIGRATIONS -->
+  <g transform="translate(35, 175)">
+    <rect width="290" height="98" fill="#161915" stroke="#393B34" stroke-width="0.8" rx="3"/>
+    <!-- Instrument Glyph: Vector Shift -->
+    <path d="M 20 54 Q 32 38 44 48" fill="none" stroke="#718765" stroke-width="1.5"/>
+    <polygon points="44,45 47,52 40,50" fill="#718765"/>
+    <text x="58" y="32" class="num">04 // TRANSIT</text>
+    <text x="58" y="52" class="hdr">MIGRATIONS</text>
+    <text x="58" y="74" class="qst">"How does it change across contexts?"</text>
+  </g>
+
+  <!-- 05 DIFFUSION -->
+  <g transform="translate(345, 175)">
+    <rect width="290" height="98" fill="#161915" stroke="#393B34" stroke-width="0.8" rx="3"/>
+    <!-- Instrument Glyph: Radiating Ripples -->
+    <circle cx="32" cy="48" r="4" fill="#D9D2C2"/>
+    <circle cx="32" cy="48" r="9" fill="none" stroke="#718765" stroke-width="1" stroke-dasharray="2,3"/>
+    <circle cx="32" cy="48" r="14" fill="none" stroke="#A27C50" stroke-width="0.8"/>
+    <text x="58" y="32" class="num">05 // PROPAGATION</text>
+    <text x="58" y="52" class="hdr">DIFFUSION</text>
+    <text x="58" y="74" class="qst">"How does an idea travel?"</text>
+  </g>
+
+  <!-- 06 INERTIA -->
+  <g transform="translate(655, 175)">
+    <rect width="290" height="98" fill="#161915" stroke="#393B34" stroke-width="0.8" rx="3"/>
+    <!-- Instrument Glyph: Mass Anchor -->
+    <rect x="24" y="40" width="16" height="16" fill="none" stroke="#A27C50" stroke-width="1.4"/>
+    <line x1="18" y1="56" x2="46" y2="56" stroke="#77766D" stroke-width="1.5"/>
+    <text x="58" y="32" class="num">06 // MOMENTUM</text>
+    <text x="58" y="52" class="hdr">INERTIA</text>
+    <text x="58" y="74" class="qst">"What keeps a system moving?"</text>
+  </g>
+
+  <!-- ROW 3 -->
+  <!-- 07 SIGNAL / NOISE -->
+  <g transform="translate(35, 290)">
+    <rect width="290" height="98" fill="#161915" stroke="#393B34" stroke-width="0.8" rx="3"/>
+    <!-- Instrument Glyph: Sine & Noise Threshold -->
+    <path d="M 20 48 Q 26 36 32 48 T 44 48" fill="none" stroke="#D9D2C2" stroke-width="1.5"/>
+    <line x1="20" y1="48" x2="44" y2="48" stroke="#A27C50" stroke-width="0.8" stroke-dasharray="1,2"/>
+    <text x="58" y="32" class="num">07 // ATTENTION</text>
+    <text x="58" y="52" class="hdr">SIGNAL / NOISE</text>
+    <text x="58" y="74" class="qst">"What deserves attention?"</text>
+  </g>
+
+  <!-- 08 INTERFERENCE -->
+  <g transform="translate(345, 290)">
+    <rect width="290" height="98" fill="#161915" stroke="#393B34" stroke-width="0.8" rx="3"/>
+    <!-- Instrument Glyph: Wave Collision -->
+    <path d="M 22 40 C 32 40 32 56 42 56" fill="none" stroke="#718765" stroke-width="1.5"/>
+    <path d="M 22 56 C 32 56 32 40 42 40" fill="none" stroke="#A27C50" stroke-width="1.5"/>
+    <text x="58" y="32" class="num">08 // RESONANCE</text>
+    <text x="58" y="52" class="hdr">INTERFERENCE</text>
+    <text x="58" y="74" class="qst">"How do interacting forces alter an outcome?"</text>
+  </g>
+
+  <!-- 09 CALIBRATION -->
+  <g transform="translate(655, 290)">
+    <rect width="290" height="98" fill="#161915" stroke="#A27C50" stroke-width="1" rx="3"/>
+    <!-- Instrument Glyph: Vernier Caliper / Notch -->
+    <line x1="24" y1="40" x2="40" y2="40" stroke="#F5F3EC" stroke-width="1.5"/>
+    <line x1="32" y1="36" x2="32" y2="58" stroke="#A27C50" stroke-width="2"/>
+    <circle cx="32" cy="58" r="3" fill="#D9D2C2"/>
+    <text x="58" y="32" class="num">09 // VERIFICATION</text>
+    <text x="58" y="52" class="hdr">CALIBRATION</text>
+    <text x="58" y="74" class="qst">"How should understanding adapt?"</text>
+  </g>
+</svg>
