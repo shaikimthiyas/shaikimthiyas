@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/shaikimthiyas">
-  <img src="assets/angel-pointing-tight.png" alt="Classical Winged Sculpture" width="170">
+  <img src="assets/angel-pointing-tight.png" alt="Classical Winged Sculpture" width="165">
 </a>
 
 <br><br>
@@ -26,7 +26,7 @@
 
 <br>
 
-[01 WORKBENCH](#01--what-occupies-my-workbench) · [02 TECHNOLOGY MATRIX](#02--the-technology-matrix) · [03 WORKS](#03--things-under-construction) · [04 THINKING](#04--a-way-of-thinking) · [05 NOTES](#05--notes-from-the-workbench) · [06 CORRESPONDENCE](#06--correspondence)
+[01 WORKBENCH](#01--what-occupies-my-workbench) · [02 TECHNOLOGY MATRIX](#02--the-technology-matrix) · [03 WORKS](#03--things-under-construction) · [04 THINKING](#04--a-way-of-thinking) · [05 NOTES](#05--notes-from-the-workbench) · [06 DEV COMMUNITIES](#06--developer-platforms--communities) · [07 CORRESPONDENCE](#07--correspondence)
 
 </div>
 
@@ -74,28 +74,255 @@
 
 ## 02 — THE TECHNOLOGY MATRIX
 
-A classified inventory of languages, frameworks, data stores, and tooling across active production, capstone systems, and research inquiries.
-
-<br>
-
-<div align="center">
-  <img src="assets/technology-matrix.svg" alt="The Technology Matrix — Classified Engineering Inventory" width="100%">
-</div>
-
-<br>
-
-| Discipline | Instruments & Frameworks | Classification |
-| :--- | :--- | :--- |
-| **A. Languages** | Python · Java · JavaScript (ES6+) · TypeScript · SQL | `● USED` |
-| **B. Frontend & UI** | HTML5 · CSS3 · React · Next.js · Tailwind CSS | `● USED` |
-| **C. Backend & APIs** | FastAPI (`● USED`) · Node.js (`● USED`) · NestJS (`◐ FAMILIAR`) | Multi-tier |
-| **D. Databases & Data** | PostgreSQL (`● USED`) · MySQL (`◐ FAMILIAR`) · Redis (`◐ FAMILIAR`) · pgvector (`○ EXPLORING`) | Multi-tier |
-| **E. AI & ML** | LLM & RAG Pipelines (`● USED`) · scikit-learn (`◐ FAMILIAR`) · LangChain (`◐ FAMILIAR`) · PyTorch (`○ EXPLORING`) · Hugging Face (`○ EXPLORING`) | Multi-tier |
-| **F. Tools & Design** | Git · GitHub · VS Code · Figma · Antigravity (`● USED`) · Docker (`◐ FAMILIAR`) | Multi-tier |
+A classified engineering inventory of languages, frameworks, data systems, and research instruments. Every technology is categorized by demonstrable project application.
 
 <p align="right">
-  <sub><code>● USED</code> demonstrably used in production &nbsp;|&nbsp; <code>◐ FAMILIAR</code> studied in capstone systems &nbsp;|&nbsp; <code>○ EXPLORING</code> active inquiry</sub>
+  <sub><code>● USED</code> Active Production &amp; Projects &nbsp;|&nbsp; <code>◐ FAMILIAR</code> Studied &amp; Integrated in Capstones &nbsp;|&nbsp; <code>○ EXPLORING</code> Active Learning &amp; Inquiry</sub>
 </p>
+
+### A // PROGRAMMING LANGUAGES
+
+<table width="100%">
+  <tr>
+    <td align="center" width="20%">
+      <a href="https://www.python.org">
+        <img src="assets/tech/python.svg" width="44" height="44" alt="Python" />
+      </a><br>
+      <strong>Python</strong><br>
+      <sub style="color: #718765;"><code>● USED</code></sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://dev.java">
+        <img src="assets/tech/java.svg" width="44" height="44" alt="Java" />
+      </a><br>
+      <strong>Java</strong><br>
+      <sub style="color: #718765;"><code>● USED</code></sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
+        <img src="assets/tech/javascript.svg" width="44" height="44" alt="JavaScript" />
+      </a><br>
+      <strong>JavaScript</strong><br>
+      <sub style="color: #718765;"><code>● USED</code></sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://www.typescriptlang.org">
+        <img src="assets/tech/typescript.svg" width="44" height="44" alt="TypeScript" />
+      </a><br>
+      <strong>TypeScript</strong><br>
+      <sub style="color: #718765;"><code>● USED</code></sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://en.wikipedia.org/wiki/SQL">
+        <img src="assets/tech/sql.svg" width="44" height="44" alt="SQL" />
+      </a><br>
+      <strong>SQL</strong><br>
+      <sub style="color: #718765;"><code>● USED</code></sub>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+### B // FRONTEND & INTERFACE
+
+<table width="100%">
+  <tr>
+    <td align="center" width="20%">
+      <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
+        <img src="assets/tech/html5.svg" width="44" height="44" alt="HTML5" />
+      </a><br>
+      <strong>HTML5</strong><br>
+      <sub style="color: #718765;"><code>● USED</code></sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://developer.mozilla.org/en-US/docs/Web/CSS">
+        <img src="assets/tech/css3.svg" width="44" height="44" alt="CSS3" />
+      </a><br>
+      <strong>CSS3</strong><br>
+      <sub style="color: #718765;"><code>● USED</code></sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://react.dev">
+        <img src="assets/tech/react.svg" width="44" height="44" alt="React" />
+      </a><br>
+      <strong>React</strong><br>
+      <sub style="color: #718765;"><code>● USED</code></sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://nextjs.org">
+        <img src="assets/tech/nextjs.svg" width="44" height="44" alt="Next.js" />
+      </a><br>
+      <strong>Next.js</strong><br>
+      <sub style="color: #718765;"><code>● USED</code></sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://tailwindcss.com">
+        <img src="assets/tech/tailwind.svg" width="44" height="44" alt="Tailwind CSS" />
+      </a><br>
+      <strong>Tailwind CSS</strong><br>
+      <sub style="color: #718765;"><code>● USED</code></sub>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+### C // BACKEND & APPLICATION FRAMEWORKS
+
+<table width="100%">
+  <tr>
+    <td align="center" width="33.3%">
+      <a href="https://fastapi.tiangolo.com">
+        <img src="assets/tech/fastapi.svg" width="44" height="44" alt="FastAPI" />
+      </a><br>
+      <strong>FastAPI</strong><br>
+      <sub style="color: #718765;"><code>● USED</code></sub>
+    </td>
+    <td align="center" width="33.3%">
+      <a href="https://nodejs.org">
+        <img src="assets/tech/nodejs.svg" width="44" height="44" alt="Node.js" />
+      </a><br>
+      <strong>Node.js</strong><br>
+      <sub style="color: #718765;"><code>● USED</code></sub>
+    </td>
+    <td align="center" width="33.3%">
+      <a href="https://nestjs.com">
+        <img src="assets/tech/nestjs.svg" width="44" height="44" alt="NestJS" />
+      </a><br>
+      <strong>NestJS</strong><br>
+      <sub style="color: #A27C50;"><code>◐ FAMILIAR</code></sub>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+### D // DATABASES & DATA SYSTEMS
+
+<table width="100%">
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://www.postgresql.org">
+        <img src="assets/tech/postgresql.svg" width="44" height="44" alt="PostgreSQL" />
+      </a><br>
+      <strong>PostgreSQL</strong><br>
+      <sub style="color: #718765;"><code>● USED</code></sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.mysql.com">
+        <img src="assets/tech/mysql.svg" width="44" height="44" alt="MySQL" />
+      </a><br>
+      <strong>MySQL</strong><br>
+      <sub style="color: #A27C50;"><code>◐ FAMILIAR</code></sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://redis.io">
+        <img src="assets/tech/redis.svg" width="44" height="44" alt="Redis" />
+      </a><br>
+      <strong>Redis</strong><br>
+      <sub style="color: #A27C50;"><code>◐ FAMILIAR</code></sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://github.com/pgvector/pgvector">
+        <img src="assets/tech/pgvector.svg" width="44" height="44" alt="pgvector" />
+      </a><br>
+      <strong>pgvector</strong><br>
+      <sub style="color: #77766D;"><code>○ EXPLORING</code></sub>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+### E // AI & MACHINE LEARNING
+
+<table width="100%">
+  <tr>
+    <td align="center" width="20%">
+      <img src="assets/tech/llmrag.svg" width="44" height="44" alt="LLM / RAG Pipelines" /><br>
+      <strong>LLM / RAG</strong><br>
+      <sub style="color: #718765;"><code>● USED</code></sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://scikit-learn.org">
+        <img src="assets/tech/scikitlearn.svg" width="44" height="44" alt="scikit-learn" />
+      </a><br>
+      <strong>scikit-learn</strong><br>
+      <sub style="color: #A27C50;"><code>◐ FAMILIAR</code></sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://www.langchain.com">
+        <img src="assets/tech/langchain.svg" width="44" height="44" alt="LangChain" />
+      </a><br>
+      <strong>LangChain</strong><br>
+      <sub style="color: #A27C50;"><code>◐ FAMILIAR</code></sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://pytorch.org">
+        <img src="assets/tech/pytorch.svg" width="44" height="44" alt="PyTorch" />
+      </a><br>
+      <strong>PyTorch</strong><br>
+      <sub style="color: #77766D;"><code>○ EXPLORING</code></sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://huggingface.co">
+        <img src="assets/tech/huggingface.svg" width="44" height="44" alt="Hugging Face" />
+      </a><br>
+      <strong>Hugging Face</strong><br>
+      <sub style="color: #77766D;"><code>○ EXPLORING</code></sub>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+### F // DEVELOPMENT & DESIGN TOOLS
+
+<table width="100%">
+  <tr>
+    <td align="center" width="16.6%">
+      <a href="https://git-scm.com">
+        <img src="assets/tech/git.svg" width="44" height="44" alt="Git" />
+      </a><br>
+      <strong>Git</strong><br>
+      <sub style="color: #718765;"><code>● USED</code></sub>
+    </td>
+    <td align="center" width="16.6%">
+      <a href="https://github.com">
+        <img src="assets/tech/github.svg" width="44" height="44" alt="GitHub" />
+      </a><br>
+      <strong>GitHub</strong><br>
+      <sub style="color: #718765;"><code>● USED</code></sub>
+    </td>
+    <td align="center" width="16.6%">
+      <a href="https://code.visualstudio.com">
+        <img src="assets/tech/vscode.svg" width="44" height="44" alt="VS Code" />
+      </a><br>
+      <strong>VS Code</strong><br>
+      <sub style="color: #718765;"><code>● USED</code></sub>
+    </td>
+    <td align="center" width="16.6%">
+      <a href="https://www.figma.com">
+        <img src="assets/tech/figma.svg" width="44" height="44" alt="Figma" />
+      </a><br>
+      <strong>Figma</strong><br>
+      <sub style="color: #718765;"><code>● USED</code></sub>
+    </td>
+    <td align="center" width="16.6%">
+      <a href="https://www.docker.com">
+        <img src="assets/tech/docker.svg" width="44" height="44" alt="Docker" />
+      </a><br>
+      <strong>Docker</strong><br>
+      <sub style="color: #A27C50;"><code>◐ FAMILIAR</code></sub>
+    </td>
+    <td align="center" width="16.6%">
+      <img src="assets/tech/antigravity.svg" width="44" height="44" alt="Antigravity" /><br>
+      <strong>Antigravity</strong><br>
+      <sub style="color: #718765;"><code>● USED</code></sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -226,27 +453,114 @@ A concise, honest snapshot of my active inquiries and technical development:
 
 ---
 
-## 06 — CORRESPONDENCE
+## 06 — DEVELOPER PLATFORMS & COMMUNITIES
 
-<p style="color: #D9D2C2; font-size: 14.5px; line-height: 1.6; margin-bottom: 16px;">
-  If something here connects with a system you are engineering, a problem you are framing, or an inquiry worth pursuing, get in touch:
-</p>
+Recognized engineering spaces, open research ecosystems, and technical communities where I build, benchmark, and publish:
 
-<p>
-  <a href="https://github.com/shaikimthiyas">
-    <img src="https://img.shields.io/badge/GitHub-shaikimthiyas-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/shaik-mohamed-imthiyas/">
-    <img src="https://img.shields.io/badge/LinkedIn-shaik--mohamed--imthiyas-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  &nbsp;&nbsp;
-  <a href="mailto:shaik.imthiyas.t@gmail.com">
-    <img src="https://img.shields.io/badge/Email-shaik.imthiyas.t%40gmail.com-354C38?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-</p>
+<table width="100%">
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://github.com/shaikimthiyas">
+        <img src="assets/social/github.svg" width="46" height="46" alt="GitHub" />
+      </a><br>
+      <strong>GitHub</strong><br>
+      <sub style="color: #D9D2C2;">Code &amp; Repositories</sub><br>
+      <sub style="color: #718765;"><code>@shaikimthiyas</code></sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.linkedin.com/in/shaik-mohamed-imthiyas/">
+        <img src="assets/social/linkedin.svg" width="46" height="46" alt="LinkedIn" />
+      </a><br>
+      <strong>LinkedIn</strong><br>
+      <sub style="color: #D9D2C2;">Engineering Network</sub><br>
+      <sub style="color: #0A66C2;"><code>in/shaik-mohamed-imthiyas</code></sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://leetcode.com/u/shaikimthiyas/">
+        <img src="assets/social/leetcode.svg" width="46" height="46" alt="LeetCode" />
+      </a><br>
+      <strong>LeetCode</strong><br>
+      <sub style="color: #D9D2C2;">Algorithms &amp; DS</sub><br>
+      <sub style="color: #FFA116;"><code>@shaikimthiyas</code></sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://huggingface.co/shaikimthiyas">
+        <img src="assets/social/huggingface.svg" width="46" height="46" alt="Hugging Face" />
+      </a><br>
+      <strong>Hugging Face</strong><br>
+      <sub style="color: #D9D2C2;">Models &amp; Datasets</sub><br>
+      <sub style="color: #FFD21E;"><code>@shaikimthiyas</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://www.kaggle.com/shaikimthiyas">
+        <img src="assets/social/kaggle.svg" width="46" height="46" alt="Kaggle" />
+      </a><br>
+      <strong>Kaggle</strong><br>
+      <sub style="color: #D9D2C2;">ML &amp; Competitions</sub><br>
+      <sub style="color: #20BEFF;"><code>@shaikimthiyas</code></sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://x.com/shaikimthiyas">
+        <img src="assets/social/x.svg" width="46" height="46" alt="X (Twitter)" />
+      </a><br>
+      <strong>X / Twitter</strong><br>
+      <sub style="color: #D9D2C2;">Technical Discourse</sub><br>
+      <sub style="color: #D9D2C2;"><code>@shaikimthiyas</code></sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://stackoverflow.com/users/shaikimthiyas">
+        <img src="assets/social/stackoverflow.svg" width="46" height="46" alt="Stack Overflow" />
+      </a><br>
+      <strong>Stack Overflow</strong><br>
+      <sub style="color: #D9D2C2;">Debugging &amp; Q&amp;A</sub><br>
+      <sub style="color: #F58025;"><code>@shaikimthiyas</code></sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://discord.com">
+        <img src="assets/social/discord.svg" width="46" height="46" alt="Discord" />
+      </a><br>
+      <strong>Discord</strong><br>
+      <sub style="color: #D9D2C2;">Dev Servers</sub><br>
+      <sub style="color: #5865F2;"><code>Community</code></sub>
+    </td>
+  </tr>
+</table>
 
-<br>
+---
+
+## 07 — CORRESPONDENCE
+
+<table border="0" width="100%" style="border: none;">
+  <tr style="border: none;">
+    <td width="72%" valign="middle" style="border: none;">
+      <p style="color: #D9D2C2; font-size: 15px; line-height: 1.6; margin: 0 0 16px 0;">
+        If something here connects with a system you are engineering, a problem you are framing, or an inquiry worth pursuing, get in touch:
+      </p>
+      <p style="margin: 0;">
+        <a href="https://github.com/shaikimthiyas">
+          <img src="https://img.shields.io/badge/GitHub-shaikimthiyas-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+        </a>
+        &nbsp;&nbsp;
+        <a href="https://www.linkedin.com/in/shaik-mohamed-imthiyas/">
+          <img src="https://img.shields.io/badge/LinkedIn-shaik--mohamed--imthiyas-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+        </a>
+        &nbsp;&nbsp;
+        <a href="mailto:shaik.imthiyas.t@gmail.com">
+          <img src="https://img.shields.io/badge/Email-shaik.imthiyas.t%40gmail.com-354C38?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+        </a>
+      </p>
+    </td>
+    <td width="28%" align="center" valign="middle" style="border: none;">
+      <img src="assets/angel-resting-tight.png" alt="Pensive Classical Angel on Pedestal" width="150">
+      <br>
+      <sub style="color: #77766D; font-family: monospace;">FOLIO ARCHIVED</sub>
+    </td>
+  </tr>
+</table>
+
+<br><br>
 
 <div align="center">
   <img src="assets/closing-inscription.svg" alt="The work is the argument. Build honestly. Think deeply. Keep refining. Human × Nature × Beyond." width="100%">
