@@ -1,97 +1,120 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="420" viewBox="0 0 1100 420">
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="260" viewBox="0 0 1020 260">
   <defs>
     <style>
-      .node-hdr { font-family: 'Cinzel', Georgia, serif; font-size: 13.5px; font-weight: 600; fill: #F5F3EC; }
-      .node-lbl { font-family: 'IBM Plex Mono', monospace; font-size: 9.5px; fill: #718765; letter-spacing: 1.5px; }
-      .node-sub { font-family: 'EB Garamond', Georgia, serif; font-size: 12px; font-style: italic; fill: #D9D2C2; }
+      .hdr { font-family: 'Cinzel', Georgia, serif; font-size: 11px; font-weight: 600; fill: #F5F3EC; letter-spacing: 1px; }
+      .lbl { font-family: 'IBM Plex Mono', monospace; font-size: 8.5px; fill: #718765; letter-spacing: 1.5px; }
+      .sub { font-family: 'EB Garamond', Georgia, serif; font-size: 11px; font-style: italic; fill: #D9D2C2; }
+      .tag { font-family: 'IBM Plex Mono', monospace; font-size: 8px; fill: #77766D; }
     </style>
   </defs>
 
-  <!-- Background -->
-  <rect width="1100" height="420" fill="#10120F" rx="8"/>
-  <rect x="15" y="15" width="1070" height="390" fill="none" stroke="#393B34" stroke-width="0.8" stroke-dasharray="4,6"/>
+  <rect width="1020" height="260" fill="#10120F" rx="6"/>
+  <rect x="10" y="10" width="1000" height="240" fill="none" stroke="#393B34" stroke-width="0.8"/>
 
-  <text x="35" y="44" fill="#718765" font-family="'IBM Plex Mono', monospace" font-size="10.5" letter-spacing="3">// SECTION 07 · THE CONNECTION ENGINE · RELATIONAL TOPOLOGY</text>
+  <!-- Header line -->
+  <text x="25" y="30" fill="#718765" font-family="'IBM Plex Mono', monospace" font-size="9" letter-spacing="3">05 // THE CONNECTION ENGINE · METHODOLOGICAL &amp; PROJECT TOPOLOGY</text>
 
-  <!-- Left: Shared Inquiries (The Inception Layer) -->
-  <g transform="translate(60, 80)">
-    <rect width="240" height="280" fill="#151814" stroke="#393B34" stroke-width="1" rx="4"/>
-    <text x="20" y="32" class="node-lbl">INCEPTION LAYER</text>
-    <text x="20" y="58" class="node-hdr">SHARED INQUIRY</text>
-    <path d="M 20 72 L 220 72" stroke="#A27C50" stroke-width="1"/>
+  <!-- COLUMN 1: PHILOSOPHICAL SPINE (5 NODES) -->
+  <g transform="translate(25, 45)">
+    <rect width="210" height="190" fill="#151814" stroke="#393B34" stroke-width="0.8" rx="3"/>
+    <text x="16" y="24" class="lbl">PHILOSOPHICAL SPINE</text>
+    <path d="M 16 30 L 194 30" stroke="#A27C50" stroke-width="0.8"/>
+    
+    <g transform="translate(16, 46)">
+      <circle cx="6" cy="6" r="3" fill="#D9D2C2"/>
+      <text x="18" y="9" class="hdr">PERSPECTIVE</text>
+      <text x="110" y="9" class="tag">→ Seeing</text>
+    </g>
+    <g transform="translate(16, 74)">
+      <circle cx="6" cy="6" r="3" fill="#718765"/>
+      <text x="18" y="9" class="hdr">INFERENCE</text>
+      <text x="110" y="9" class="tag">→ Deduce</text>
+    </g>
+    <g transform="translate(16, 102)">
+      <circle cx="6" cy="6" r="3" fill="#A27C50"/>
+      <text x="18" y="9" class="hdr">ENGINEERING</text>
+      <text x="110" y="9" class="tag">→ Construct</text>
+    </g>
+    <g transform="translate(16, 130)">
+      <circle cx="6" cy="6" r="3" fill="#D9D2C2"/>
+      <text x="18" y="9" class="hdr">EVIDENCE</text>
+      <text x="110" y="9" class="tag">→ Test</text>
+    </g>
+    <g transform="translate(16, 158)">
+      <circle cx="6" cy="6" r="3" fill="#718765"/>
+      <text x="18" y="9" class="hdr">CALIBRATION</text>
+      <text x="110" y="9" class="tag">→ Revise</text>
+    </g>
+  </g>
 
-    <!-- Inception Sub-Nodes -->
-    <g transform="translate(20, 95)">
-      <circle cx="8" cy="8" r="3.5" fill="#718765"/>
-      <text x="22" y="12" fill="#D9D2C2" font-family="'IBM Plex Mono', monospace" font-size="11">Perspective</text>
-      <text x="22" y="27" class="node-sub">How do we see problems?</text>
+  <!-- Connectors from Spine to Domains -->
+  <path d="M 235 140 L 285 140" stroke="#718765" stroke-width="1.2" stroke-dasharray="3,3"/>
+
+  <!-- COLUMN 2: PRACTICAL DOMAINS -->
+  <g transform="translate(285, 45)">
+    <rect width="260" height="190" fill="#151814" stroke="#393B34" stroke-width="0.8" rx="3"/>
+    <text x="16" y="24" class="lbl">PRACTICAL DOMAINS</text>
+    <path d="M 16 30 L 244 30" stroke="#718765" stroke-width="0.8"/>
+
+    <g transform="translate(16, 46)">
+      <rect x="0" y="0" width="228" height="22" fill="#1A1E19" stroke="#393B34" stroke-width="0.6" rx="2"/>
+      <text x="12" y="15" class="hdr" font-size="10">AI SYSTEMS</text>
+      <text x="115" y="15" class="sub" font-size="10">RAG · Agents · Eval</text>
+    </g>
+    <g transform="translate(16, 74)">
+      <rect x="0" y="0" width="228" height="22" fill="#1A1E19" stroke="#393B34" stroke-width="0.6" rx="2"/>
+      <text x="12" y="15" class="hdr" font-size="10">PRODUCT THINKING</text>
+      <text x="115" y="15" class="sub" font-size="10">Problem Framing</text>
+    </g>
+    <g transform="translate(16, 102)">
+      <rect x="0" y="0" width="228" height="22" fill="#1A1E19" stroke="#393B34" stroke-width="0.6" rx="2"/>
+      <text x="12" y="15" class="hdr" font-size="10">RESEARCH SYNTHESIS</text>
+      <text x="115" y="15" class="sub" font-size="10">Literature &amp; Graph</text>
+    </g>
+    <g transform="translate(16, 130)">
+      <rect x="0" y="0" width="228" height="22" fill="#1A1E19" stroke="#393B34" stroke-width="0.6" rx="2"/>
+      <text x="12" y="15" class="hdr" font-size="10">SOFTWARE ARCHITECTURE</text>
+      <text x="115" y="15" class="sub" font-size="10">State · Invariants</text>
+    </g>
+    <g transform="translate(16, 158)">
+      <rect x="0" y="0" width="228" height="22" fill="#1A1E19" stroke="#393B34" stroke-width="0.6" rx="2"/>
+      <text x="12" y="15" class="hdr" font-size="10">HUMAN-CENTRED DESIGN</text>
+      <text x="115" y="15" class="sub" font-size="10">Context &amp; Agency</text>
+    </g>
+  </g>
+
+  <!-- Connectors from Domains to Projects -->
+  <path d="M 545 80 Q 590 80 625 75" fill="none" stroke="#718765" stroke-width="1.2"/>
+  <path d="M 545 140 L 625 140" stroke="#A27C50" stroke-width="1.5"/>
+  <path d="M 545 200 Q 590 200 625 205" fill="none" stroke="#718765" stroke-width="1.2"/>
+
+  <!-- COLUMN 3: THE THREE ARTIFACT MONUMENTS -->
+  <g transform="translate(625, 45)">
+    <!-- 01 Cambium -->
+    <g transform="translate(0, 0)">
+      <rect width="365" height="56" fill="#161A15" stroke="#718765" stroke-width="1" rx="3"/>
+      <text x="14" y="19" class="lbl">PROJECT 01 · RESEARCH INTELLIGENCE</text>
+      <text x="14" y="36" class="hdr">CAMBIUM RESEARCH</text>
+      <text x="160" y="36" class="sub">Knowledge Graphs · Evidence Grounding</text>
+      <text x="14" y="49" class="tag">AI Systems × Research Synthesis → Academic Identity</text>
     </g>
 
-    <g transform="translate(20, 145)">
-      <circle cx="8" cy="8" r="3.5" fill="#A27C50"/>
-      <text x="22" y="12" fill="#D9D2C2" font-family="'IBM Plex Mono', monospace" font-size="11">Inference</text>
-      <text x="22" y="27" class="node-sub">What does evidence show?</text>
+    <!-- 02 Meridian Sync -->
+    <g transform="translate(0, 67)">
+      <rect width="365" height="56" fill="#1A1814" stroke="#A27C50" stroke-width="1" rx="3"/>
+      <text x="14" y="19" class="lbl" fill="#A27C50">PROJECT 02 · TEMPORAL SYSTEMS</text>
+      <text x="14" y="36" class="hdr">MERIDIAN SYNC (HOROLOGIUM)</text>
+      <text x="160" y="36" class="sub">Time Invariants · Low-Latency Telemetry</text>
+      <text x="14" y="49" class="tag">Software Architecture × Systems → Deterministic Timing</text>
     </g>
 
-    <g transform="translate(20, 195)">
-      <circle cx="8" cy="8" r="3.5" fill="#D9D2C2"/>
-      <text x="22" y="12" fill="#D9D2C2" font-family="'IBM Plex Mono', monospace" font-size="11">System Design</text>
-      <text x="22" y="27" class="node-sub">How to govern state?</text>
+    <!-- 03 Mycelium -->
+    <g transform="translate(0, 134)">
+      <rect width="365" height="56" fill="#161A15" stroke="#718765" stroke-width="1" rx="3"/>
+      <text x="14" y="19" class="lbl">PROJECT 03 · COMMUNITY SYSTEMS</text>
+      <text x="14" y="36" class="hdr">MYCELIUM</text>
+      <text x="160" y="36" class="sub">Knowledge Diffusion · Shared Growth</text>
+      <text x="14" y="49" class="tag">Product Thinking × Human Design → Living Ecosystem</text>
     </g>
-  </g>
-
-  <!-- Central Junction Bus (Connecting Vectors) -->
-  <path d="M 300 175 C 380 175 380 115 450 115" fill="none" stroke="#718765" stroke-width="1.5" stroke-dasharray="3,3"/>
-  <path d="M 300 220 C 380 220 380 220 450 220" fill="none" stroke="#A27C50" stroke-width="1.8"/>
-  <path d="M 300 265 C 380 265 380 325 450 325" fill="none" stroke="#718765" stroke-width="1.5" stroke-dasharray="3,3"/>
-
-  <!-- Core Hub Node -->
-  <circle cx="375" cy="220" r="14" fill="#191C18" stroke="#D9D2C2" stroke-width="1.5"/>
-  <circle cx="375" cy="220" r="4" fill="#A27C50"/>
-  <text x="375" y="248" text-anchor="middle" fill="#77766D" font-family="'IBM Plex Mono', monospace" font-size="9">SYNTHESIS</text>
-
-  <!-- Middle: The Three Artifact Monuments -->
-  <!-- 1. CAMBIUM -->
-  <g transform="translate(450, 65)">
-    <rect width="320" height="95" fill="#161A15" stroke="#718765" stroke-width="1.2" rx="4"/>
-    <text x="18" y="26" class="node-lbl">ARTIFACT 01 · RESEARCH INTELLIGENCE</text>
-    <text x="18" y="48" class="node-hdr">CAMBIUM RESEARCH</text>
-    <text x="18" y="68" class="node-sub">Source grounding · RAG · Academic identity</text>
-    <text x="18" y="84" fill="#718765" font-family="'IBM Plex Mono', monospace" font-size="9">PEOPLE × INFORMATION × DISCOVERY</text>
-  </g>
-
-  <!-- 2. MERIDIAN SYNC & HOROLOGIUM -->
-  <g transform="translate(450, 172)">
-    <rect width="320" height="95" fill="#1B1915" stroke="#A27C50" stroke-width="1.2" rx="4"/>
-    <text x="18" y="26" class="node-lbl" fill="#A27C50">ARTIFACT 02 · TEMPORAL SYSTEMS</text>
-    <text x="18" y="48" class="node-hdr">MERIDIAN SYNC &amp; HOROLOGIUM</text>
-    <text x="18" y="68" class="node-sub">Low-latency telemetry · Drift detection · Time-zone invariants</text>
-    <text x="18" y="84" fill="#A27C50" font-family="'IBM Plex Mono', monospace" font-size="9">SYSTEMS × COORDINATION × RELIABILITY</text>
-  </g>
-
-  <!-- 3. MYCELIUM -->
-  <g transform="translate(450, 280)">
-    <rect width="320" height="95" fill="#161A15" stroke="#718765" stroke-width="1.2" rx="4"/>
-    <text x="18" y="26" class="node-lbl">ARTIFACT 03 · COMMUNITY SYSTEMS</text>
-    <text x="18" y="48" class="node-hdr">MYCELIUM</text>
-    <text x="18" y="68" class="node-sub">Student &amp; mentor networks · Growth · Knowledge diffusion</text>
-    <text x="18" y="84" fill="#718765" font-family="'IBM Plex Mono', monospace" font-size="9">RELATIONSHIPS × COMMUNITY × GROWTH</text>
-  </g>
-
-  <!-- Right: Evidence & Calibration Convergence -->
-  <path d="M 770 115 C 830 115 830 200 870 200" fill="none" stroke="#718765" stroke-width="1.4"/>
-  <path d="M 770 220 L 870 220" stroke="#A27C50" stroke-width="1.8"/>
-  <path d="M 770 325 C 830 325 830 240 870 240" fill="none" stroke="#718765" stroke-width="1.4"/>
-
-  <!-- Right: Verification & Calibration Monolith -->
-  <g transform="translate(870, 140)">
-    <rect width="180" height="150" fill="#151814" stroke="#D9D2C2" stroke-width="1" rx="4"/>
-    <text x="18" y="30" class="node-lbl">CONVERGENCE</text>
-    <text x="18" y="54" class="node-hdr" font-size="12">EVIDENCE &amp;</text>
-    <text x="18" y="72" class="node-hdr" font-size="12">CALIBRATION</text>
-    <path d="M 18 84 L 160 84" stroke="#393B34" stroke-width="1"/>
-    <text x="18" y="104" class="node-sub">Empirical testing</text>
-    <text x="18" y="122" class="node-sub">Latency percentiles</text>
-    <text x="18" y="140" fill="#A27C50" font-family="'IBM Plex Mono', monospace" font-size="9">REALITY AS GROUND</text>
   </g>
 </svg>
