@@ -26,7 +26,7 @@
 
 <br>
 
-[01 WORKBENCH](#01--what-occupies-my-workbench) · [02 TECHNOLOGY MATRIX](#02--the-technology-matrix) · [03 WORKS](#03--things-under-construction) · [04 THINKING](#04--a-way-of-thinking) · [05 NOTES](#05--notes-from-the-workbench) · [06 DEV COMMUNITIES](#06--developer-platforms--communities) · [07 CORRESPONDENCE](#07--correspondence)
+[01 WORKBENCH](#01--what-occupies-my-workbench) · [02 TECHNOLOGY MATRIX](#02--the-technology-matrix) · [03 LIVE SYSTEMS](#03--live-systems) · [04 WORKS](#04--things-under-construction) · [05 THINKING](#05--a-way-of-thinking) · [06 NOTES](#06--notes-from-the-workbench) · [07 DEV COMMUNITIES](#07--developer-platforms--communities) · [08 CORRESPONDENCE](#08--correspondence)
 
 </div>
 
@@ -326,7 +326,88 @@ A classified engineering inventory of languages, frameworks, data systems, and r
 
 ---
 
-## 03 — THINGS UNDER CONSTRUCTION
+## 03 — LIVE SYSTEMS
+
+A verified telemetry strip tracking active continuous integration pipelines, test suite coverage, and real API endpoints across my production and research repositories.
+
+<br>
+
+<div align="center">
+  <img src="assets/live-telemetry.svg" alt="Live Systems Verified Telemetry Plate" width="100%">
+</div>
+
+<br>
+
+<table width="100%" style="border-collapse: collapse; text-align: center;">
+  <tr>
+    <td width="20%" align="center">
+      <sub style="color: #718765; font-family: monospace; letter-spacing: 1px;">01 / CI BUILD</sub><br>
+      <a href="https://github.com/shaikimthiyas/horologium/actions/workflows/ci.yml">
+        <img src="https://github.com/shaikimthiyas/horologium/actions/workflows/ci.yml/badge.svg" alt="Horologium CI Pipeline" />
+      </a><br>
+      <sub style="color: #8BA37E; font-family: monospace;">Horologium · Passing</sub>
+    </td>
+    <td width="20%" align="center">
+      <sub style="color: #718765; font-family: monospace; letter-spacing: 1px;">02 / SUITE VERIFICATION</sub><br>
+      <a href="https://github.com/shaikimthiyas/horologium">
+        <img src="https://img.shields.io/badge/Tests-98%20Passing-2ea44f?style=flat-square&logo=node.js&logoColor=white" alt="98 Passing Tests" />
+      </a><br>
+      <sub style="color: #D9D2C2; font-family: monospace;">Unit &amp; Chrono Suites</sub>
+    </td>
+    <td width="20%" align="center">
+      <sub style="color: #718765; font-family: monospace; letter-spacing: 1px;">03 / LIVE API &amp; GRAPH</sub><br>
+      <a href="https://openalex.org">
+        <img src="https://img.shields.io/badge/OpenAlex%20API-250M%2B%20Works-FF8C00?style=flat-square&logo=book&logoColor=white" alt="OpenAlex Live API" />
+      </a><br>
+      <sub style="color: #D9D2C2; font-family: monospace;">Cambium Ingestion Stream</sub>
+    </td>
+    <td width="20%" align="center">
+      <sub style="color: #718765; font-family: monospace; letter-spacing: 1px;">04 / CONTAINERIZATION</sub><br>
+      <a href="https://github.com/shaikimthiyas/horologium">
+        <img src="https://img.shields.io/badge/Runtime-Node.js%2020%20%7C%2022-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js LTS" />
+      </a><br>
+      <sub style="color: #D9D2C2; font-family: monospace;">Docker Multi-Stage</sub>
+    </td>
+    <td width="20%" align="center">
+      <sub style="color: #718765; font-family: monospace; letter-spacing: 1px;">05 / REPO SYNCHRONIZATION</sub><br>
+      <a href="https://github.com/shaikimthiyas/horologium">
+        <img src="https://img.shields.io/github/last-commit/shaikimthiyas/horologium?style=flat-square&label=Pushed&color=718765" alt="Horologium Last Commit" />
+      </a><br>
+      <sub style="color: #8BA37E; font-family: monospace;">Active Invariant Engine</sub>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<table border="0" width="100%" style="border: 1px solid #282C24; background: #131612; border-radius: 6px; padding: 14px 18px;">
+  <tr style="border: none;">
+    <td width="68%" valign="middle" style="border: none;">
+      <sub style="color: #718765; font-family: monospace; letter-spacing: 2px;">● CURRENTLY IN MOTION // ACTIVE REPOSITORY</sub>
+      <h3 style="margin: 6px 0 4px 0; color: #EDE6D8; font-family: 'Cinzel', Georgia, serif;">
+        HOROLOGIUM · Planetary Time &amp; Meridian Telemetry Architecture
+      </h3>
+      <p style="margin: 0 0 10px 0; color: #D9D2C2; font-size: 13.5px; line-height: 1.55;">
+        Engineering high-precision distributed chronometry invariants: IANA timezone database edge-cases, ambiguity resolution during daylight-saving overlaps, and multi-engine persistence (Turso LibSQL, TimescaleDB &amp; SQLite WAL).
+      </p>
+      <p style="margin: 0; font-size: 12.5px;">
+        <span style="color: #8BA37E; font-family: monospace;">STATE: Core Invariant Engine · Active Development · 98 Passing Tests</span> &nbsp;·&nbsp; 
+        <a href="https://github.com/shaikimthiyas/horologium"><strong>Inspect Repository: shaikimthiyas/horologium ↗</strong></a>
+      </p>
+    </td>
+    <td width="32%" align="center" valign="middle" style="border: none; padding-left: 14px;">
+      <a href="https://github.com/shaikimthiyas/horologium">
+        <img src="assets/artifact-horologium.svg" alt="Horologium Invariant Telemetry" width="100%" style="max-width: 240px; border-radius: 4px; border: 1px solid #393B34;" />
+      </a>
+      <br>
+      <sub style="color: #77766D; font-family: monospace;">CALIBRE-01 TELEMETRY</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 04 — THINGS UNDER CONSTRUCTION
 
 Three systems exploring how people, information, and time behave under real-world constraints.
 
@@ -398,7 +479,9 @@ Three systems exploring how people, information, and time behave under real-worl
 > *"Share a Root. Grow a Forest."*
 
 <div align="center">
-  <img src="assets/artifact-mycelium.svg" alt="Mycelium — Community and Learning Ecosystem" width="100%">
+  <a href="https://github.com/shaikimthiyas/mycelium">
+    <img src="assets/artifact-mycelium.svg" alt="Mycelium — Community and Learning Ecosystem" width="100%">
+  </a>
 </div>
 
 <ul style="color: #D9D2C2; font-size: 13.5px; line-height: 1.6; margin-top: 12px;">
@@ -411,12 +494,12 @@ Three systems exploring how people, information, and time behave under real-worl
   <code style="color: #718765;">PRODUCT DESIGN</code> <code style="color: #718765;">COMMUNITY SYSTEMS</code> <code style="color: #718765;">INFORMATION ARCHITECTURE</code> <code style="color: #718765;">FULL-STACK</code>
 </p>
 <p style="font-size: 13px; color: #77766D;">
-  STATUS: Conceptual Architecture &amp; Data Modeling
+  REPOSITORY: <a href="https://github.com/shaikimthiyas/mycelium"><strong>shaikimthiyas/mycelium ↗</strong></a>
 </p>
 
 ---
 
-## 04 — A WAY OF THINKING
+## 05 — A WAY OF THINKING
 
 <div align="center">
   <table border="0" width="100%" style="border: none;">
@@ -432,6 +515,20 @@ Three systems exploring how people, information, and time behave under real-worl
       </td>
     </tr>
   </table>
+
+  <br>
+
+  <p style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 1.5px; color: #718765;">
+    <a href="#01--what-occupies-my-workbench">01 PERSPECTIVE</a> &nbsp;→&nbsp; 
+    <a href="#06--notes-from-the-workbench">02 INFERENCE</a> &nbsp;→&nbsp; 
+    <a href="#07--developer-platforms--communities">03 CONVERSATION</a> &nbsp;→&nbsp; 
+    <a href="https://github.com/shaikimthiyas/horologium">04 MIGRATION</a> &nbsp;→&nbsp; 
+    <a href="https://github.com/shaikimthiyas/mycelium">05 DIFFUSION</a> &nbsp;→&nbsp; 
+    <a href="#05--a-way-of-thinking">06 INERTIA</a> &nbsp;→&nbsp; 
+    <a href="https://github.com/kalviumcommunity/S92_Imthiyas_Capstone_Cambium">07 SIGNAL/NOISE</a> &nbsp;→&nbsp; 
+    <a href="#02--the-technology-matrix">08 INTERFERENCE</a> &nbsp;→&nbsp; 
+    <a href="#08--correspondence">09 CALIBRATION</a>
+  </p>
   
   <p style="color: #D9D2C2; font-family: 'EB Garamond', Georgia, serif; font-style: italic; font-size: 16px; margin: 12px 0 20px 0;">
     "An observation is only a beginning. What follows must withstand examination."
@@ -442,7 +539,7 @@ Three systems exploring how people, information, and time behave under real-worl
 
 ---
 
-## 05 — NOTES FROM THE WORKBENCH
+## 06 — NOTES FROM THE WORKBENCH
 
 A concise, honest snapshot of my active inquiries and technical development:
 
@@ -453,7 +550,7 @@ A concise, honest snapshot of my active inquiries and technical development:
 
 ---
 
-## 06 — DEVELOPER PLATFORMS & COMMUNITIES
+## 07 — DEVELOPER PLATFORMS & COMMUNITIES
 
 Recognized engineering spaces, open research ecosystems, and technical communities where I build, benchmark, and publish:
 
@@ -530,7 +627,7 @@ Recognized engineering spaces, open research ecosystems, and technical communiti
 
 ---
 
-## 07 — CORRESPONDENCE
+## 08 — CORRESPONDENCE
 
 <table border="0" width="100%" style="border: none;">
   <tr style="border: none;">

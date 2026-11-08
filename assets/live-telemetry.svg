@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="74" viewBox="0 0 1000 74">
+  <defs>
+    <style>
+      .lbl { font-family: 'IBM Plex Mono', monospace; font-size: 8px; font-weight: 600; fill: #718765; letter-spacing: 1.5px; }
+      .val { font-family: 'IBM Plex Mono', monospace; font-size: 10px; font-weight: 700; fill: #EDE6D8; }
+      .sub { font-family: 'Inter', -apple-system, sans-serif; font-size: 9px; fill: #98978E; }
+    </style>
+  </defs>
+
+  <rect width="1000" height="74" fill="#10120F" rx="4"/>
+  <rect x="6" y="6" width="988" height="62" fill="none" stroke="#2A2D26" stroke-width="0.8" rx="3"/>
+
+  <!-- Col 1: Build Pipeline -->
+  <g transform="translate(24, 18)">
+    <circle cx="5" cy="5" r="3" fill="#718765"/>
+    <text x="14" y="8" class="lbl">01 // CI PIPELINE</text>
+    <text x="0" y="27" class="val">PASSING (100%)</text>
+    <text x="0" y="42" class="sub">Horologium · Node 20/22</text>
+  </g>
+  <line x1="210" y1="14" x2="210" y2="60" stroke="#22251F" stroke-width="0.8"/>
+
+  <!-- Col 2: Test Verification -->
+  <g transform="translate(230, 18)">
+    <circle cx="5" cy="5" r="3" fill="#718765"/>
+    <text x="14" y="8" class="lbl">02 // TEST VERIFICATION</text>
+    <text x="0" y="27" class="val">98 PASSING SUITES</text>
+    <text x="0" y="42" class="sub">Chronometry &amp; Invariant Units</text>
+  </g>
+  <line x1="420" y1="14" x2="420" y2="60" stroke="#22251F" stroke-width="0.8"/>
+
+  <!-- Col 3: Research Ingestion -->
+  <g transform="translate(440, 18)">
+    <circle cx="5" cy="5" r="3" fill="#A27C50"/>
+    <text x="14" y="8" class="lbl" fill="#A27C50">03 // LIVE API STREAM</text>
+    <text x="0" y="27" class="val">OPENALEX (250M+)</text>
+    <text x="0" y="42" class="sub">Cambium Research Pipeline</text>
+  </g>
+  <line x1="620" y1="14" x2="620" y2="60" stroke="#22251F" stroke-width="0.8"/>
+
+  <!-- Col 4: Architecture Target -->
+  <g transform="translate(640, 18)">
+    <circle cx="5" cy="5" r="3" fill="#718765"/>
+    <text x="14" y="8" class="lbl">04 // CONTAINERIZATION</text>
+    <text x="0" y="27" class="val">MULTI-STAGE DOCKER</text>
+    <text x="0" y="42" class="sub">WCAG AAA · OpenAPI 3.1</text>
+  </g>
+  <line x1="810" y1="14" x2="810" y2="60" stroke="#22251F" stroke-width="0.8"/>
+
+  <!-- Col 5: Synchronization -->
+  <g transform="translate(830, 18)">
+    <circle cx="5" cy="5" r="3" fill="#718765"/>
+    <text x="14" y="8" class="lbl">05 // LAST SYNCHRONIZED</text>
+    <text x="0" y="27" class="val">07 NOV 2026</text>
+    <text x="0" y="42" class="sub">Automated Telemetry Sync</text>
+  </g>
+</svg>

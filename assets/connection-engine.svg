@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="260" viewBox="0 0 1020 260">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="1020" height="260" viewBox="0 0 1020 260">
   <defs>
     <style>
       .hdr { font-family: 'Cinzel', Georgia, serif; font-size: 11px; font-weight: 600; fill: #F5F3EC; letter-spacing: 1px; }
@@ -91,7 +91,8 @@
   <!-- COLUMN 3: THE THREE ARTIFACT MONUMENTS -->
   <g transform="translate(625, 45)">
     <!-- 01 Cambium -->
-    <g transform="translate(0, 0)">
+    <a xlink:href="https://github.com/kalviumcommunity/S92_Imthiyas_Capstone_Cambium" href="https://github.com/kalviumcommunity/S92_Imthiyas_Capstone_Cambium">
+    <g transform="translate(0, 0)" cursor="pointer">
       <rect width="365" height="56" fill="#161A15" stroke="#718765" stroke-width="1" rx="3"/>
       <text x="14" y="19" class="lbl">PROJECT 01 · RESEARCH INTELLIGENCE</text>
       <text x="14" y="36" class="hdr">CAMBIUM RESEARCH</text>
@@ -99,8 +100,10 @@
       <text x="14" y="49" class="tag">AI Systems × Research Synthesis → Academic Identity</text>
     </g>
 
+    </a>
     <!-- 02 Meridian Sync -->
-    <g transform="translate(0, 67)">
+    <a xlink:href="https://github.com/shaikimthiyas/horologium" href="https://github.com/shaikimthiyas/horologium">
+    <g transform="translate(0, 67)" cursor="pointer">
       <rect width="365" height="56" fill="#1A1814" stroke="#A27C50" stroke-width="1" rx="3"/>
       <text x="14" y="19" class="lbl" fill="#A27C50">PROJECT 02 · TEMPORAL SYSTEMS</text>
       <text x="14" y="36" class="hdr">MERIDIAN SYNC (HOROLOGIUM)</text>
@@ -108,13 +111,16 @@
       <text x="14" y="49" class="tag">Software Architecture × Systems → Deterministic Timing</text>
     </g>
 
+    </a>
     <!-- 03 Mycelium -->
-    <g transform="translate(0, 134)">
+    <a xlink:href="https://github.com/shaikimthiyas/mycelium" href="https://github.com/shaikimthiyas/mycelium">
+    <g transform="translate(0, 134)" cursor="pointer">
       <rect width="365" height="56" fill="#161A15" stroke="#718765" stroke-width="1" rx="3"/>
       <text x="14" y="19" class="lbl">PROJECT 03 · COMMUNITY SYSTEMS</text>
       <text x="14" y="36" class="hdr">MYCELIUM</text>
       <text x="160" y="36" class="sub">Knowledge Diffusion · Shared Growth</text>
       <text x="14" y="49" class="tag">Product Thinking × Human Design → Living Ecosystem</text>
     </g>
+    </a>
   </g>
 </svg>

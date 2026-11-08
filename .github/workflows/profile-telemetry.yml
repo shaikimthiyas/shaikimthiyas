@@ -1,0 +1,40 @@
+name: Profile Telemetry & Live Systems Automation
+
+on:
+  schedule:
+    # Run daily at 06:00 UTC
+    - cron: '0 6 * * *'
+  push:
+    branches:
+      - main
+    paths:
+      - 'README.md'
+      - '.github/scripts/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  telemetry-sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Execute Live Telemetry Sync
+        run: |
+          python .github/scripts/update_telemetry.py
+
+      - name: Commit Verified Telemetry Updates
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action [Telemetry Sync]"
+          git add assets/live-telemetry.svg
+          git diff-index --quiet HEAD || git commit -m "chore(telemetry): update verified live systems plate [skip ci]"
+          git push origin main || echo "No changes to commit or push."
