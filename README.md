@@ -12,9 +12,9 @@
 
 <br>
 
-# IMTHIYAS
-### Human × Nature × Beyond.
-`AI SYSTEMS · SOFTWARE ENGINEERING · PRODUCT THINKING`
+# SHAIK MOHAMED IMTHIYAS T
+### `f(patterns, people, systems) → solutions`
+`AI & INTELLIGENT SYSTEMS · SOFTWARE ENGINEERING · PRODUCT THINKING`
 
 <br>
 
@@ -22,17 +22,20 @@
 
 <br>
 
-*I design and build software systems at the intersection of agentic workflows, low-latency telemetry, and product architecture. My work focuses on uncovering the underlying invariants beneath complex interfaces and turning them into reliable engineering.*
+*I explore how patterns, human behaviour, and technology connect — turning observations into ideas, and ideas into software, systems, and thoughtful products. My work spans AI engineering, computer science, systems thinking, and interface design, driven by curiosity and a desire to understand things from first principles.*
 
 <br>
 
-[01 WORKBENCH](#01--what-occupies-my-workbench) · [02 TECHNOLOGY MATRIX](#02--the-technology-matrix) · [03 LIVE SYSTEMS](#03--live-systems) · [04 WORKS](#04--things-under-construction) · [05 THINKING](#05--a-way-of-thinking) · [06 NOTES](#06--notes-from-the-workbench) · [07 DEV COMMUNITIES](#07--developer-platforms--communities) · [08 CORRESPONDENCE](#08--correspondence)
+<sub>EXPLORE</sub><br>
+[01 — Working Territory](#01--the-working-territory) · [02 — Technology](#02--the-technology-matrix) · [03 — Live Systems](#03--live-systems) · [04 — Selected Works](#04--things-under-construction) · [05 — How I Think](#05--a-way-of-thinking) · [06 — Notes](#06--notes-from-the-workbench) · [07 — Communities](#07--developer-platforms--communities) · [08 — Correspondence](#08--correspondence)
 
 </div>
 
 ---
 
-## 01 — WHAT OCCUPIES MY WORKBENCH
+## 01 — THE WORKING TERRITORY
+
+*I work where intelligent software, engineering systems, and human needs intersect.*
 
 <table border="0" width="100%" style="border: none;">
   <tr style="border: none;">
@@ -47,21 +50,21 @@
           <td width="50%" valign="top" style="border: none; padding-right: 14px;">
             <p style="margin: 0 0 4px 0; color: #F5F3EC; font-family: 'Cinzel', Georgia, serif; font-weight: 600;">01 / INTELLIGENCE</p>
             <p style="margin: 0 0 16px 0; color: #D9D2C2; font-size: 13.5px; line-height: 1.55;">
-              LLM application architectures, grounded RAG pipelines, multi-agent orchestration, deterministic evaluation workflows, and latency budgets.
+              Building grounded AI systems — retrieval, reasoning workflows, agent orchestration, and evaluation.
             </p>
-            <p style="margin: 0 0 4px 0; color: #F5F3EC; font-family: 'Cinzel', Georgia, serif; font-weight: 600;">02 / ENGINEERING</p>
+            <p style="margin: 0 0 4px 0; color: #F5F3EC; font-family: 'Cinzel', Georgia, serif; font-weight: 600;">02 / SOFTWARE ENGINEERING</p>
             <p style="margin: 0; color: #D9D2C2; font-size: 13.5px; line-height: 1.55;">
-              Full-stack web applications, typed API contracts, asynchronous services, modular microservices, and systematic debugging under constraints.
+              Turning complex requirements into structured applications, reliable APIs, and maintainable services.
             </p>
           </td>
           <td width="50%" valign="top" style="border: none; padding-left: 14px;">
-            <p style="margin: 0 0 4px 0; color: #F5F3EC; font-family: 'Cinzel', Georgia, serif; font-weight: 600;">03 / SYSTEMS</p>
+            <p style="margin: 0 0 4px 0; color: #F5F3EC; font-family: 'Cinzel', Georgia, serif; font-weight: 600;">03 / SYSTEMS THINKING</p>
             <p style="margin: 0 0 16px 0; color: #D9D2C2; font-size: 13.5px; line-height: 1.55;">
-              Relational schemas (PostgreSQL, MySQL), caching primitives (Redis), time-series telemetry modeling, distributed timing constraints, and storage invariants.
+              Working with data models, distributed constraints, caching, and the underlying mechanics that make software dependable.
             </p>
-            <p style="margin: 0 0 4px 0; color: #F5F3EC; font-family: 'Cinzel', Georgia, serif; font-weight: 600;">04 / PRODUCT</p>
+            <p style="margin: 0 0 4px 0; color: #F5F3EC; font-family: 'Cinzel', Georgia, serif; font-weight: 600;">04 / PRODUCT &amp; DESIGN</p>
             <p style="margin: 0; color: #D9D2C2; font-size: 13.5px; line-height: 1.55;">
-              Problem framing, constraint definition, interface design systems (Figma), information architecture, and research-led user experience flows.
+              Translating ambiguous problems into clear workflows, thoughtful interfaces, and useful digital experiences.
             </p>
           </td>
         </tr>
@@ -329,7 +332,7 @@ Three systems exploring how people, information, and time behave under real-worl
   <br><br>
 
   <p style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 1.5px; color: #718765;">
-    <a href="#01--what-occupies-my-workbench">01 PERSPECTIVE</a> &nbsp;→&nbsp; 
+    <a href="#01--the-working-territory">01 PERSPECTIVE</a> &nbsp;→&nbsp; 
     <a href="#06--notes-from-the-workbench">02 INFERENCE</a> &nbsp;→&nbsp; 
     <a href="#07--developer-platforms--communities">03 CONVERSATION</a> &nbsp;→&nbsp; 
     <a href="https://github.com/shaikimthiyas/horologium">04 MIGRATION</a> &nbsp;→&nbsp; 
