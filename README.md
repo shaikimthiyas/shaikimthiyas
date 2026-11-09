@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/shaikimthiyas">
-  <img src="assets/angel-pointing-tight.png" alt="Classical Winged Sculpture — The Guardian of Inquiry" width="260">
+  <img src="assets/angel-pointing-tight.png" alt="Classical Winged Sculpture — The Guardian of Inquiry" width="420">
 </a>
 
 <br><br>
@@ -527,6 +527,6 @@ Recognized engineering hubs, open research ecosystems, and publication platforms
   <br><br><br>
 
   <a href="https://github.com/shaikimthiyas">
-    <img src="assets/falling-figure-tight.png" alt="Classical Airborne Figure — The Descent into Matter" width="260">
+    <img src="assets/falling-figure-tight.png" alt="Classical Airborne Figure — The Descent into Matter" width="280">
   </a>
 </div>
