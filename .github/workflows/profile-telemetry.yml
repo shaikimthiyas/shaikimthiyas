@@ -38,3 +38,4 @@ jobs:
           git add assets/live-telemetry.svg
           git diff-index --quiet HEAD || git commit -m "chore(telemetry): update verified live systems plate [skip ci]"
           git push origin main || echo "No changes to commit or push."
+
