@@ -186,26 +186,27 @@ Three systems exploring how people, information, and time behave under real-worl
 ### 01 / CAMBIUM RESEARCH
 > *"Research, brought into working order."*
 
-<table border="0" width="100%" style="border: none;">
-  <tr style="border: none;">
-    <td width="76%" valign="top" style="border: none;">
-      <a href="https://github.com/kalviumcommunity/S92_Imthiyas_Capstone_Cambium">
-        <img src="assets/artifact-cambium.png" alt="Cambium Research — Academic Discovery Platform" width="100%">
-      </a>
-      <ul style="color: #D9D2C2; font-size: 13.5px; line-height: 1.6; margin-top: 12px;">
+<a href="https://github.com/kalviumcommunity/S92_Imthiyas_Capstone_Cambium">
+  <img src="assets/artifact-cambium.png" alt="Cambium Research — Academic Discovery Platform" width="100%">
+</a>
+
+<table width="100%">
+  <tr>
+    <td width="76%" valign="top" style="padding: 14px 18px;">
+      <ul style="color: #D9D2C2; font-size: 13.5px; line-height: 1.6; margin: 0 0 12px 0; padding-left: 20px;">
         <li><strong>Grounded RAG Pipeline:</strong> Source-cited answer synthesis that isolates hallucinations and surfaces verifiable citations from academic literature.</li>
         <li><strong>Knowledge Graph Navigation:</strong> Relational entity mapping linking researchers, citations, grant funds, and affiliated institutions.</li>
         <li><strong>Deterministic Evaluation:</strong> Systematic benchmarking suites measuring retrieval recall, context relevancy, and faithfulness.</li>
       </ul>
-      <p style="font-size: 13px; margin: 8px 0;">
+      <p style="font-size: 13px; margin: 8px 0 6px 0;">
         <code style="color: #718765;">AI SYSTEMS</code> <code style="color: #718765;">RAG EVALUATION</code> <code style="color: #718765;">KNOWLEDGE GRAPHS</code> <code style="color: #718765;">FASTAPI</code> <code style="color: #718765;">NEXT.JS</code>
       </p>
-      <p style="font-size: 13px; color: #77766D;">
+      <p style="font-size: 13px; color: #77766D; margin: 0;">
         REPOSITORY: <a href="https://github.com/kalviumcommunity/S92_Imthiyas_Capstone_Cambium"><strong>kalviumcommunity/S92_Imthiyas_Capstone_Cambium ↗</strong></a>
       </p>
     </td>
-    <td width="24%" align="center" valign="middle" style="border: none;">
-      <img src="assets/beard-fragment-tight.png" alt="Classical Bearded Philosopher Bust Fragment" width="140">
+    <td width="24%" align="center" valign="middle">
+      <img src="assets/beard-fragment-tight.png" alt="Classical Bearded Philosopher Bust Fragment" width="135">
       <br>
       <sub style="color: #77766D; font-family: monospace;">OBJECT 002 · SYNTHESIS</sub>
     </td>
@@ -217,26 +218,27 @@ Three systems exploring how people, information, and time behave under real-worl
 ### 02 / MERIDIAN SYNC
 > *"Time is local. Coordination isn't."*
 
-<table border="0" width="100%" style="border: none;">
-  <tr style="border: none;">
-    <td width="24%" align="center" valign="middle" style="border: none;">
-      <img src="assets/temple-ruins-tight.png" alt="Roman Corinthian Temple Ruins — Temporal Invariance" width="135">
+<a href="https://github.com/shaikimthiyas/horologium">
+  <img src="assets/artifact-horologium.png" alt="Horologium &amp; Meridian Sync — Temporal Telemetry Platform" width="100%">
+</a>
+
+<table width="100%">
+  <tr>
+    <td width="24%" align="center" valign="middle">
+      <img src="assets/temple-ruins-tight.png" alt="Roman Corinthian Temple Ruins — Temporal Invariance" width="120">
       <br>
       <sub style="color: #77766D; font-family: monospace;">TEMPORAL INVARIANCE</sub>
     </td>
-    <td width="76%" valign="top" style="border: none; padding-left: 18px;">
-      <a href="https://github.com/shaikimthiyas/horologium">
-        <img src="assets/artifact-horologium.png" alt="Horologium &amp; Meridian Sync — Temporal Telemetry Platform" width="100%">
-      </a>
-      <ul style="color: #D9D2C2; font-size: 13.5px; line-height: 1.6; margin-top: 12px;">
+    <td width="76%" valign="top" style="padding: 14px 18px;">
+      <ul style="color: #D9D2C2; font-size: 13.5px; line-height: 1.6; margin: 0 0 12px 0; padding-left: 20px;">
         <li><strong>IANA Transition Logic:</strong> Explicit handling for ambiguous local offsets, daylight saving spring-forward gaps, and fall-back overlaps.</li>
         <li><strong>Distributed Availability Engine:</strong> Overlap calculation pipeline resolving meeting feasibility across asynchronous global teams.</li>
         <li><strong>Temporal Telemetry Service:</strong> Intermediate system architecture engineered for deterministic timekeeping invariants.</li>
       </ul>
-      <p style="font-size: 13px; margin: 8px 0;">
+      <p style="font-size: 13px; margin: 8px 0 6px 0;">
         <code style="color: #A27C50;">PYTHON</code> <code style="color: #A27C50;">TEMPORAL TELEMETRY</code> <code style="color: #A27C50;">POSTGRESQL</code> <code style="color: #A27C50;">SYSTEM DESIGN</code>
       </p>
-      <p style="font-size: 13px; color: #77766D;">
+      <p style="font-size: 13px; color: #77766D; margin: 0;">
         REPOSITORY: <a href="https://github.com/shaikimthiyas/horologium"><strong>shaikimthiyas/horologium ↗</strong></a>
       </p>
     </td>
@@ -248,24 +250,32 @@ Three systems exploring how people, information, and time behave under real-worl
 ### 03 / MYCELIUM
 > *"Share a Root. Grow a Forest."*
 
-<div align="center">
-  <a href="https://github.com/shaikimthiyas/mycelium">
-    <img src="assets/artifact-mycelium.png" alt="Mycelium — Community and Learning Ecosystem" width="100%">
-  </a>
-</div>
+<a href="https://github.com/shaikimthiyas/mycelium">
+  <img src="assets/artifact-mycelium.png" alt="Mycelium — Community and Learning Ecosystem" width="100%">
+</a>
 
-<ul style="color: #D9D2C2; font-size: 13.5px; line-height: 1.6; margin-top: 12px;">
-  <li><strong>Context-First Knowledge Graph:</strong> Structured discussion and resource indexing without engagement-loop algorithmic feeds.</li>
-  <li><strong>Inquiry-to-Mentorship Pathways:</strong> Progressive collaboration mechanics moving learners from passive consumption to active peer contribution.</li>
-  <li><strong>Institutional Memory Preservation:</strong> Data models structured to retain, verify, and resurface high-signal problem resolutions.</li>
-</ul>
-
-<p style="font-size: 13px; margin: 8px 0;">
-  <code style="color: #718765;">PRODUCT DESIGN</code> <code style="color: #718765;">COMMUNITY SYSTEMS</code> <code style="color: #718765;">INFORMATION ARCHITECTURE</code> <code style="color: #718765;">FULL-STACK</code>
-</p>
-<p style="font-size: 13px; color: #77766D;">
-  REPOSITORY: <a href="https://github.com/shaikimthiyas/mycelium"><strong>shaikimthiyas/mycelium ↗</strong></a>
-</p>
+<table width="100%">
+  <tr>
+    <td width="76%" valign="top" style="padding: 14px 18px;">
+      <ul style="color: #D9D2C2; font-size: 13.5px; line-height: 1.6; margin: 0 0 12px 0; padding-left: 20px;">
+        <li><strong>Context-First Knowledge Graph:</strong> Structured discussion and resource indexing without engagement-loop algorithmic feeds.</li>
+        <li><strong>Inquiry-to-Mentorship Pathways:</strong> Progressive collaboration mechanics moving learners from passive consumption to active peer contribution.</li>
+        <li><strong>Institutional Memory Preservation:</strong> Data models structured to retain, verify, and resurface high-signal problem resolutions.</li>
+      </ul>
+      <p style="font-size: 13px; margin: 8px 0 6px 0;">
+        <code style="color: #718765;">PRODUCT DESIGN</code> <code style="color: #718765;">COMMUNITY SYSTEMS</code> <code style="color: #718765;">INFORMATION ARCHITECTURE</code> <code style="color: #718765;">FULL-STACK</code>
+      </p>
+      <p style="font-size: 13px; color: #77766D; margin: 0;">
+        REPOSITORY: <a href="https://github.com/shaikimthiyas/mycelium"><strong>shaikimthiyas/mycelium ↗</strong></a>
+      </p>
+    </td>
+    <td width="24%" align="center" valign="middle">
+      <img src="assets/crowned-bust-tight.png" alt="Classical Crowned Scholar Bust — Collective Memory" width="115">
+      <br>
+      <sub style="color: #77766D; font-family: monospace;">OBJECT 003 · ECOSYSTEM</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
