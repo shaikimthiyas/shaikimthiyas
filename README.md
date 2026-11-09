@@ -77,7 +77,9 @@
 
 ## 02 — THE TECHNOLOGY MATRIX
 
-A unified capability lattice: an adaptive hexagonal mesh where core programming, intelligent retrieval, distributed data stores, and spatial synthesis tools interlock into an integrated engineering practice.
+*A map of the tools and technologies behind the things I build.*
+
+From programming languages and intelligent systems to databases, backend infrastructure, and interface engineering — each technology has a place in how I explore problems, design systems, and turn ideas into working products.
 
 <div align="center">
   <img src="assets/tech-matrix-honeycomb.png" alt="02 // Tech Stack &amp; Tools — Languages, Frameworks, Databases &amp; Workspace" width="100%">
@@ -105,7 +107,9 @@ A unified capability lattice: an adaptive hexagonal mesh where core programming,
 
 ## 03 — LIVE SYSTEMS
 
-A verified telemetry strip tracking active continuous integration pipelines, test suite coverage, and real API endpoints across my production and research repositories.
+*A live view of the engineering activity behind my work.*
+
+Tracking repository activity, build status, development progress, and connected project services — bringing the state of my ongoing work into one place.
 
 <br>
 
@@ -364,18 +368,21 @@ Three systems exploring how people, information, and time behave under real-worl
 
 ## 06 — NOTES FROM THE WORKBENCH
 
-A concise, honest snapshot of my active inquiries and technical development:
+*A record of the questions I'm exploring, the systems I'm studying, and the ideas I'm working to understand.*
 
-* **AI Agent Orchestration:** Exploring state machine topologies, multi-agent coordination boundaries, context window economics, and deterministic fallback circuits.
-* **RAG & Retrieval Evaluation:** Investigating deterministic evaluation metrics for retrieval recall, hybrid dense/sparse reranking, and automated hallucination isolation.
-* **Distributed Backend Systems:** Studying event-driven microservices, distributed timekeeping invariants, and cache invalidation strategies under load.
-* **Algorithmic Foundations:** Deepening mastery in graph traversals, dynamic programming, relational query execution plans, and storage engine internals.
+- **AI & Agent Systems:** Exploring LLM applications, RAG architectures, tool use, agent workflows, and the challenges of building reliable AI-powered products.
+- **Data & Retrieval:** Studying information retrieval, embeddings, vector search, PostgreSQL, pgvector, and ways to make knowledge more accessible and useful.
+- **Software & Distributed Systems:** Deepening my understanding of backend architecture, API design, databases, caching, asynchronous workflows, and time coordination.
+- **Computer Science Foundations:** Strengthening my grasp of data structures and algorithms, object-oriented programming, operating systems, DBMS, and the fundamentals behind reliable software.
+- **Product & Interface Design:** Exploring how problem framing, information architecture, design systems, and human behaviour shape useful digital products.
 
 ---
 
 ## 07 — DEVELOPER PLATFORMS & COMMUNITIES
 
-Recognized engineering hubs, open research ecosystems, and publication platforms where I build, benchmark, and publish:
+*The platforms, tools, and communities that support how I learn, build, collaborate, and share my work.*
+
+A space for the open-source projects I contribute to, the technical communities I learn from, and the platforms where I document and explore ideas.
 
 <table width="100%">
   <tr>
@@ -468,11 +475,16 @@ Recognized engineering hubs, open research ecosystems, and publication platforms
 
 ## 08 — CORRESPONDENCE
 
+*Good work often begins with a conversation.*
+
 <table border="0" width="100%" style="border: none;">
   <tr style="border: none;">
     <td width="72%" valign="middle" style="border: none;">
-      <p style="color: #D9D2C2; font-size: 15px; line-height: 1.6; margin: 0 0 16px 0;">
-        If something here connects with a system you are engineering, a problem you are framing, or an inquiry worth pursuing, get in touch:
+      <p style="color: #D9D2C2; font-size: 14.5px; line-height: 1.6; margin: 0 0 12px 0;">
+        Have an interesting problem, a project worth exploring, or an idea that could benefit from another perspective? I'd be glad to hear from you.
+      </p>
+      <p style="color: #EDE6D8; font-size: 15px; font-weight: 600; margin: 0 0 16px 0;">
+        Let's connect.
       </p>
       <p style="margin: 0;">
         <a href="https://github.com/shaikimthiyas">
