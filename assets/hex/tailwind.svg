@@ -1,19 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="110" viewBox="0 0 96 110">
   <defs>
-    <filter id="shadow-tailwind" x="-10%" y="-10%" width="120%" height="120%">
-      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000000" flood-opacity="0.45"/>
+    <filter id="shadow-tailwind" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3.5" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+    <radialGradient id="bg-tailwind" cx="50%" cy="36%" r="65%">
+      <stop offset="0%" stop-color="#1B212A"/>
+      <stop offset="65%" stop-color="#101419"/>
+      <stop offset="100%" stop-color="#080B0E"/>
+    </radialGradient>
+    <filter id="blur-tailwind" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8"/>
     </filter>
   </defs>
-  <!-- Hexagon Outer Shape -->
-  <polygon points="62,32 47,58 17,58 2,32 17,6 47,6" fill="#06B6D4" stroke="#2A2F25" stroke-width="1.5" filter="url(#shadow-tailwind)"/>
-  <!-- Inner Hexagon Accent Border -->
-  <polygon points="60,32 46,56 18,56 4,32 18,8 46,8" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
-  <!-- Centered Official Vector Logo -->
-  <g transform="translate(16, 16)">
-    <svg viewBox="0 0 256 256" width="32" height="32">
-      <g transform="translate(0, 0)">
+
+  <!-- Ambient Glow Behind Logo -->
+  <circle cx="48" cy="40" r="18" fill="#38BDF8" opacity="0.18" filter="url(#blur-tailwind)"/>
+
+  <!-- Outer Hexagon -->
+  <polygon points="27,8 69,8 91,55 69,102 27,102 5,55" fill="url(#bg-tailwind)" stroke="#38BDF8" stroke-width="1.8" stroke-linejoin="round" filter="url(#shadow-tailwind)"/>
+
+  <!-- Inner Hairline Accent -->
+  <polygon points="29,11 67,11 87,55 67,99 29,99 9,55" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="0.8" stroke-linejoin="round"/>
+
+  <!-- Official Vector Logo -->
+  <g transform="translate(30, 21)">
+    <svg width="36" height="36" viewBox="0 0 48 48">
+      <svg width="48" height="48" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1">
+    
+        <g transform="translate(0, 0)">
           <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" fill="none" viewBox="0 0 256 256"><rect width="256" height="256" fill="#242938" rx="60"/><path fill="url(#paint0_linear_2_119)" fill-rule="evenodd" d="M83 110C88.9991 86.0009 104.001 74 128 74C164 74 168.5 101 186.5 105.5C198.501 108.501 209 104.001 218 92C212.001 115.999 196.999 128 173 128C137 128 132.5 101 114.5 96.5C102.499 93.4991 92 97.9991 83 110ZM38 164C43.9991 140.001 59.0009 128 83 128C119 128 123.5 155 141.5 159.5C153.501 162.501 164 158.001 173 146C167.001 169.999 151.999 182 128 182C92 182 87.5 155 69.5 150.5C57.4991 147.499 47 151.999 38 164Z" clip-rule="evenodd"/><defs><linearGradient id="paint0_linear_2_119" x1="86.5" x2="163.5" y1="74" y2="185.5" gradientUnits="userSpaceOnUse"><stop stop-color="#32B1C1"/><stop offset="1" stop-color="#14C6B7"/></linearGradient></defs></svg>
         </g>
+        
+  </svg>
     </svg>
   </g>
+
+  <!-- Title Label -->
+  <text x="48" y="75" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#EDE6D8" letter-spacing="0.2">Tailwind</text>
+
+  <!-- Status Dot -->
+  
+    <circle cx="48" cy="89" r="3.2" fill="#6FCF97"/>
+    <circle cx="48" cy="89" r="5" fill="none" stroke="#6FCF97" stroke-opacity="0.5" stroke-width="0.8"/>
+
 </svg>

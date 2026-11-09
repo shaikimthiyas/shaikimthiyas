@@ -1,19 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="110" viewBox="0 0 96 110">
   <defs>
-    <filter id="shadow-figma" x="-10%" y="-10%" width="120%" height="120%">
-      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000000" flood-opacity="0.45"/>
+    <filter id="shadow-figma" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3.5" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+    <radialGradient id="bg-figma" cx="50%" cy="36%" r="65%">
+      <stop offset="0%" stop-color="#1B212A"/>
+      <stop offset="65%" stop-color="#101419"/>
+      <stop offset="100%" stop-color="#080B0E"/>
+    </radialGradient>
+    <filter id="blur-figma" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8"/>
     </filter>
   </defs>
-  <!-- Hexagon Outer Shape -->
-  <polygon points="62,32 47,58 17,58 2,32 17,6 47,6" fill="#1E1E1E" stroke="#2A2F25" stroke-width="1.5" filter="url(#shadow-figma)"/>
-  <!-- Inner Hexagon Accent Border -->
-  <polygon points="60,32 46,56 18,56 4,32 18,8 46,8" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
-  <!-- Centered Official Vector Logo -->
-  <g transform="translate(16, 16)">
-    <svg viewBox="0 0 256 256" width="32" height="32">
-      <g transform="translate(0, 0)">
+
+  <!-- Ambient Glow Behind Logo -->
+  <circle cx="48" cy="40" r="18" fill="#F24E1E" opacity="0.18" filter="url(#blur-figma)"/>
+
+  <!-- Outer Hexagon -->
+  <polygon points="27,8 69,8 91,55 69,102 27,102 5,55" fill="url(#bg-figma)" stroke="#F24E1E" stroke-width="1.8" stroke-linejoin="round" filter="url(#shadow-figma)"/>
+
+  <!-- Inner Hairline Accent -->
+  <polygon points="29,11 67,11 87,55 67,99 29,99 9,55" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="0.8" stroke-linejoin="round"/>
+
+  <!-- Official Vector Logo -->
+  <g transform="translate(30, 21)">
+    <svg width="36" height="36" viewBox="0 0 48 48">
+      <svg width="48" height="48" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1">
+    
+        <g transform="translate(0, 0)">
           <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" fill="none" viewBox="0 0 256 256"><rect width="256" height="256" fill="#242938" rx="60"/><g clip-path="url(#clip0_4_180)"><path fill="#0ACF83" d="M94.3467 228C112.747 228 127.68 213.067 127.68 194.667V161.333H94.3467C75.9467 161.333 61.0133 176.267 61.0133 194.667C61.0133 213.067 75.9467 228 94.3467 228Z"/><path fill="#A259FF" d="M61.0133 128C61.0133 109.6 75.9467 94.6667 94.3467 94.6667H127.68V161.333H94.3467C75.9467 161.333 61.0133 146.4 61.0133 128Z"/><path fill="#F24E1E" d="M61.0133 61.3333C61.0133 42.9333 75.9467 28 94.3467 28H127.68V94.6667H94.3467C75.9467 94.6667 61.0133 79.7333 61.0133 61.3333Z"/><path fill="#FF7262" d="M127.68 28H161.013C179.413 28 194.347 42.9333 194.347 61.3333C194.347 79.7333 179.413 94.6667 161.013 94.6667H127.68V28Z"/><path fill="#1ABCFE" d="M194.347 128C194.347 146.4 179.413 161.333 161.013 161.333C142.613 161.333 127.68 146.4 127.68 128C127.68 109.6 142.613 94.6667 161.013 94.6667C179.413 94.6667 194.347 109.6 194.347 128Z"/></g><defs><clipPath id="clip0_4_180"><rect width="133.36" height="200" fill="#fff" transform="translate(61 28)"/></clipPath></defs></svg>
         </g>
+        
+  </svg>
     </svg>
   </g>
+
+  <!-- Title Label -->
+  <text x="48" y="75" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#EDE6D8" letter-spacing="0.2">Figma</text>
+
+  <!-- Status Dot -->
+  
+    <circle cx="48" cy="89" r="3.2" fill="#6FCF97"/>
+    <circle cx="48" cy="89" r="5" fill="none" stroke="#6FCF97" stroke-opacity="0.5" stroke-width="0.8"/>
+
 </svg>

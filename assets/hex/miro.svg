@@ -1,22 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="110" viewBox="0 0 96 110">
   <defs>
-    <filter id="shadow-miro" x="-10%" y="-10%" width="120%" height="120%">
-      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000000" flood-opacity="0.45"/>
+    <filter id="shadow-miro" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3.5" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+    <radialGradient id="bg-miro" cx="50%" cy="36%" r="65%">
+      <stop offset="0%" stop-color="#1B212A"/>
+      <stop offset="65%" stop-color="#101419"/>
+      <stop offset="100%" stop-color="#080B0E"/>
+    </radialGradient>
+    <filter id="blur-miro" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8"/>
     </filter>
   </defs>
-  <!-- Hexagon Outer Shape -->
-  <polygon points="62,32 47,58 17,58 2,32 17,6 47,6" fill="#FFD02F" stroke="#2A2F25" stroke-width="1.5" filter="url(#shadow-miro)"/>
-  <!-- Inner Hexagon Accent Border -->
-  <polygon points="60,32 46,56 18,56 4,32 18,8 46,8" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
-  <!-- Centered Official Vector Logo -->
-  <g transform="translate(16, 16)">
-    <svg viewBox="0 0 48 48" width="32" height="32">
-      <rect width="48" height="48" rx="10" fill="#161915" stroke="#2A2E26" stroke-width="1"/>
+
+  <!-- Ambient Glow Behind Logo -->
+  <circle cx="48" cy="40" r="18" fill="#FFD02F" opacity="0.18" filter="url(#blur-miro)"/>
+
+  <!-- Outer Hexagon -->
+  <polygon points="27,8 69,8 91,55 69,102 27,102 5,55" fill="url(#bg-miro)" stroke="#FFD02F" stroke-width="1.8" stroke-linejoin="round" filter="url(#shadow-miro)"/>
+
+  <!-- Inner Hairline Accent -->
+  <polygon points="29,11 67,11 87,55 67,99 29,99 9,55" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="0.8" stroke-linejoin="round"/>
+
+  <!-- Official Vector Logo -->
+  <g transform="translate(30, 21)">
+    <svg width="36" height="36" viewBox="0 0 48 48">
+      <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <rect width="48" height="48" rx="10" fill="#161915" stroke="#2A2E26" stroke-width="1"/>
   <g transform="translate(10, 10) scale(1.16)">
     <svg width="24" height="24" viewBox="0 0 24 24" fill="#FFD02F">
       <path d="M17.392 0H13.9L17 4.808 10.444 0H6.949l3.102 6.3L3.494 0H0l3.05 8.131L0 24h3.494L10.05 6.985 6.949 24h3.494L17 5.494 13.899 24h3.493L24 3.672 17.392 0z"/>
     </svg>
   </g>
+</svg>
     </svg>
   </g>
+
+  <!-- Title Label -->
+  <text x="48" y="75" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#EDE6D8" letter-spacing="0.2">Miro</text>
+
+  <!-- Status Dot -->
+  
+    <circle cx="48" cy="89" r="3.2" fill="#6FCF97"/>
+    <circle cx="48" cy="89" r="5" fill="none" stroke="#6FCF97" stroke-opacity="0.5" stroke-width="0.8"/>
+
 </svg>

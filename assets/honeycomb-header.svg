@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="72" viewBox="0 0 920 72" fill="none">
+  <!-- Top fine rule -->
+  <line x1="20" y1="10" x2="900" y2="10" stroke="#252A2E" stroke-width="1" />
+  
+  <!-- Left Title & Subtitle -->
+  <circle cx="28" cy="32" r="4" fill="#718765" />
+  <text x="42" y="36" font-family="'Cinzel', Georgia, serif" font-size="13" font-weight="700" fill="#EDE6D8" letter-spacing="1.5">02 // THE HONEYCOMB TECHNOLOGY MATRIX — ADAPTIVE SHAPESHIFTER LATTICE</text>
+  <text x="42" y="52" font-family="'IBM Plex Mono', monospace, sans-serif" font-size="9" fill="#77766D" letter-spacing="1.8">INTERCONNECTED CAPABILITY HIVE • SEAMLESS PARADIGM MOBILITY ACROSS CONSTRAINTS</text>
+  
+  <!-- Right Status Legend Pill -->
+  <rect x="650" y="22" width="250" height="28" rx="4" fill="#12161A" stroke="#252A2E" stroke-width="1" />
+  <circle cx="668" cy="36" r="3.2" fill="#6FCF97" />
+  <circle cx="668" cy="36" r="5" fill="none" stroke="#6FCF97" stroke-opacity="0.4" stroke-width="0.8" />
+  <text x="678" y="39" font-family="'IBM Plex Mono', monospace" font-size="9" fill="#EDE6D8" letter-spacing="0.5">USED</text>
+  
+  <circle cx="738" cy="36" r="3.2" fill="#F2994A" />
+  <circle cx="738" cy="36" r="5" fill="none" stroke="#F2994A" stroke-opacity="0.4" stroke-width="0.8" />
+  <text x="748" y="39" font-family="'IBM Plex Mono', monospace" font-size="9" fill="#EDE6D8" letter-spacing="0.5">FAMILIAR</text>
+  
+  <circle cx="826" cy="36" r="3.2" fill="none" stroke="#8A8880" stroke-width="1.2" />
+  <text x="836" y="39" font-family="'IBM Plex Mono', monospace" font-size="9" fill="#EDE6D8" letter-spacing="0.5">EXPLORING</text>
+  
+  <!-- Bottom fine rule -->
+  <line x1="20" y1="66" x2="900" y2="66" stroke="#252A2E" stroke-width="1" />
+</svg>
