@@ -74,33 +74,285 @@
 
 ## 02 — THE TECHNOLOGY MATRIX
 
-A classified honeycomb capability lattice: not isolated technical silos, but an adaptive hexagonal mesh where core programming, intelligent retrieval, distributed data stores, and synthesis tools interlock into a unified engineering practice.
+A live, interactive honeycomb capability lattice: not isolated technical silos, but an adaptive hexagonal mesh where core programming, intelligent retrieval, distributed data stores, and spatial synthesis tools interlock into a unified engineering practice.
 
 <p align="right">
   <sub><code>● USED</code> Active Production &amp; Projects &nbsp;|&nbsp; <code>◐ FAMILIAR</code> Studied &amp; Integrated in Capstones &nbsp;|&nbsp; <code>○ EXPLORING</code> Active Learning &amp; Inquiry</sub>
 </p>
 
-<div align="center">
-  <img src="assets/honeycomb-matrix.svg" alt="The Honeycomb Technology Matrix — Adaptive Shapeshifter Lattice" width="100%">
-</div>
+### A // PROGRAMMING LANGUAGES &amp; CORE LOGIC
+
+<table width="100%">
+  <tr>
+    <td align="center" width="20%">
+      <a href="https://www.python.org">
+        <img src="assets/hex/python.svg" width="56" height="56" alt="Python" />
+      </a><br>
+      <strong>Python</strong><br>
+      <sub style="color: #718765;"><code>● USED</code></sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://www.typescriptlang.org">
+        <img src="assets/hex/typescript.svg" width="56" height="56" alt="TypeScript" />
+      </a><br>
+      <strong>TypeScript</strong><br>
+      <sub style="color: #718765;"><code>● USED</code></sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
+        <img src="assets/hex/javascript.svg" width="56" height="56" alt="JavaScript" />
+      </a><br>
+      <strong>JavaScript</strong><br>
+      <sub style="color: #718765;"><code>● USED</code></sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://dev.java">
+        <img src="assets/hex/java.svg" width="56" height="56" alt="Java" />
+      </a><br>
+      <strong>Java</strong><br>
+      <sub style="color: #718765;"><code>● USED</code></sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://en.wikipedia.org/wiki/SQL">
+        <img src="assets/hex/sql.svg" width="56" height="56" alt="SQL" />
+      </a><br>
+      <strong>SQL</strong><br>
+      <sub style="color: #718765;"><code>● USED</code></sub>
+    </td>
+  </tr>
+</table>
 
 <br>
 
-<details open>
-<summary><strong style="color: #EDE6D8; cursor: pointer;">View Categorical Inventory &amp; Status Index</strong></summary>
+### B // FRONTEND &amp; INTERFACE ARCHITECTURE
+
+<table width="100%">
+  <tr>
+    <td align="center" width="20%">
+      <a href="https://react.dev">
+        <img src="assets/hex/react.svg" width="56" height="56" alt="React" />
+      </a><br>
+      <strong>React</strong><br>
+      <sub style="color: #718765;"><code>● USED</code></sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://nextjs.org">
+        <img src="assets/hex/nextjs.svg" width="56" height="56" alt="Next.js" />
+      </a><br>
+      <strong>Next.js</strong><br>
+      <sub style="color: #718765;"><code>● USED</code></sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://tailwindcss.com">
+        <img src="assets/hex/tailwind.svg" width="56" height="56" alt="Tailwind CSS" />
+      </a><br>
+      <strong>Tailwind CSS</strong><br>
+      <sub style="color: #718765;"><code>● USED</code></sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
+        <img src="assets/hex/html5.svg" width="56" height="56" alt="HTML5" />
+      </a><br>
+      <strong>HTML5</strong><br>
+      <sub style="color: #718765;"><code>● USED</code></sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://developer.mozilla.org/en-US/docs/Web/CSS">
+        <img src="assets/hex/css3.svg" width="56" height="56" alt="CSS3" />
+      </a><br>
+      <strong>CSS3</strong><br>
+      <sub style="color: #718765;"><code>● USED</code></sub>
+    </td>
+  </tr>
+</table>
 
 <br>
 
-| Discipline | Instruments, Frameworks &amp; Tooling | Status Classification |
-| :--- | :--- | :--- |
-| **01 · Programming Languages** | Python · TypeScript · JavaScript (ES6+) · Java · SQL | `● USED` |
-| **02 · AI, Reasoning &amp; Agents** | LLM / RAG Pipelines (`● USED`) · LangChain (`◐ FAMILIAR`) · scikit-learn (`◐ FAMILIAR`) · PyTorch (`○ EXPLORING`) · Hugging Face (`○ EXPLORING`) | Multi-tier |
-| **03 · Backend &amp; Runtimes** | FastAPI (`● USED`) · Node.js (`● USED`) · NestJS (`◐ FAMILIAR`) | Multi-tier |
-| **04 · Data Stores &amp; Vectors** | PostgreSQL (`● USED`) · Redis (`◐ FAMILIAR`) · MySQL (`◐ FAMILIAR`) · pgvector (`○ EXPLORING`) | Multi-tier |
-| **05 · Interface &amp; Experiential** | React · Next.js · Tailwind CSS · HTML5 · CSS3 | `● USED` |
-| **06 · Knowledge, Synthesis &amp; Tools** | VS Code · Obsidian · Notion · Figma · Miro · Git · GitHub · Antigravity (`● USED`) · Docker (`◐ FAMILIAR`) | Multi-tier |
+### C // BACKEND ARCHITECTURE &amp; RUNTIME
 
-</details>
+<table width="100%">
+  <tr>
+    <td align="center" width="33.3%">
+      <a href="https://fastapi.tiangolo.com">
+        <img src="assets/hex/fastapi.svg" width="56" height="56" alt="FastAPI" />
+      </a><br>
+      <strong>FastAPI</strong><br>
+      <sub style="color: #718765;"><code>● USED</code></sub>
+    </td>
+    <td align="center" width="33.3%">
+      <a href="https://nodejs.org">
+        <img src="assets/hex/nodejs.svg" width="56" height="56" alt="Node.js" />
+      </a><br>
+      <strong>Node.js</strong><br>
+      <sub style="color: #718765;"><code>● USED</code></sub>
+    </td>
+    <td align="center" width="33.3%">
+      <a href="https://nestjs.com">
+        <img src="assets/hex/nestjs.svg" width="56" height="56" alt="NestJS" />
+      </a><br>
+      <strong>NestJS</strong><br>
+      <sub style="color: #A27C50;"><code>◐ FAMILIAR</code></sub>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+### D // DATA STRUCTURES &amp; VECTORS
+
+<table width="100%">
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://www.postgresql.org">
+        <img src="assets/hex/postgresql.svg" width="56" height="56" alt="PostgreSQL" />
+      </a><br>
+      <strong>PostgreSQL</strong><br>
+      <sub style="color: #718765;"><code>● USED</code></sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://redis.io">
+        <img src="assets/hex/redis.svg" width="56" height="56" alt="Redis" />
+      </a><br>
+      <strong>Redis</strong><br>
+      <sub style="color: #A27C50;"><code>◐ FAMILIAR</code></sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.mysql.com">
+        <img src="assets/hex/mysql.svg" width="56" height="56" alt="MySQL" />
+      </a><br>
+      <strong>MySQL</strong><br>
+      <sub style="color: #A27C50;"><code>◐ FAMILIAR</code></sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://github.com/pgvector/pgvector">
+        <img src="assets/hex/pgvector.svg" width="56" height="56" alt="pgvector" />
+      </a><br>
+      <strong>pgvector</strong><br>
+      <sub style="color: #77766D;"><code>○ EXPLORING</code></sub>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+### E // AI, REASONING &amp; EMBEDDINGS
+
+<table width="100%">
+  <tr>
+    <td align="center" width="20%">
+      <a href="https://github.com/kalviumcommunity/S92_Imthiyas_Capstone_Cambium">
+        <img src="assets/hex/llmrag.svg" width="56" height="56" alt="LLM / RAG" />
+      </a><br>
+      <strong>LLM / RAG</strong><br>
+      <sub style="color: #718765;"><code>● USED</code></sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://www.langchain.com">
+        <img src="assets/hex/langchain.svg" width="56" height="56" alt="LangChain" />
+      </a><br>
+      <strong>LangChain</strong><br>
+      <sub style="color: #A27C50;"><code>◐ FAMILIAR</code></sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://scikit-learn.org">
+        <img src="assets/hex/scikitlearn.svg" width="56" height="56" alt="scikit-learn" />
+      </a><br>
+      <strong>scikit-learn</strong><br>
+      <sub style="color: #A27C50;"><code>◐ FAMILIAR</code></sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://pytorch.org">
+        <img src="assets/hex/pytorch.svg" width="56" height="56" alt="PyTorch" />
+      </a><br>
+      <strong>PyTorch</strong><br>
+      <sub style="color: #77766D;"><code>○ EXPLORING</code></sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://huggingface.co">
+        <img src="assets/hex/huggingface.svg" width="56" height="56" alt="Hugging Face" />
+      </a><br>
+      <strong>Hugging Face</strong><br>
+      <sub style="color: #77766D;"><code>○ EXPLORING</code></sub>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+### F // KNOWLEDGE, SYNTHESIS &amp; SPATIAL TOOLS
+
+<table width="100%">
+  <tr>
+    <td align="center" width="20%">
+      <a href="https://code.visualstudio.com">
+        <img src="assets/hex/vscode.svg" width="56" height="56" alt="VS Code" />
+      </a><br>
+      <strong>VS Code</strong><br>
+      <sub style="color: #718765;"><code>● USED</code></sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://obsidian.md">
+        <img src="assets/hex/obsidian.svg" width="56" height="56" alt="Obsidian" />
+      </a><br>
+      <strong>Obsidian</strong><br>
+      <sub style="color: #718765;"><code>● USED</code></sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://www.notion.so">
+        <img src="assets/hex/notion.svg" width="56" height="56" alt="Notion" />
+      </a><br>
+      <strong>Notion</strong><br>
+      <sub style="color: #718765;"><code>● USED</code></sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://www.figma.com">
+        <img src="assets/hex/figma.svg" width="56" height="56" alt="Figma" />
+      </a><br>
+      <strong>Figma</strong><br>
+      <sub style="color: #718765;"><code>● USED</code></sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://miro.com">
+        <img src="assets/hex/miro.svg" width="56" height="56" alt="Miro" />
+      </a><br>
+      <strong>Miro</strong><br>
+      <sub style="color: #718765;"><code>● USED</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="20%">
+      <a href="https://git-scm.com">
+        <img src="assets/hex/git.svg" width="56" height="56" alt="Git" />
+      </a><br>
+      <strong>Git</strong><br>
+      <sub style="color: #718765;"><code>● USED</code></sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://github.com">
+        <img src="assets/hex/github.svg" width="56" height="56" alt="GitHub" />
+      </a><br>
+      <strong>GitHub</strong><br>
+      <sub style="color: #718765;"><code>● USED</code></sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://www.docker.com">
+        <img src="assets/hex/docker.svg" width="56" height="56" alt="Docker" />
+      </a><br>
+      <strong>Docker</strong><br>
+      <sub style="color: #A27C50;"><code>◐ FAMILIAR</code></sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://github.com/shaikimthiyas">
+        <img src="assets/hex/antigravity.svg" width="56" height="56" alt="Antigravity" />
+      </a><br>
+      <strong>Antigravity</strong><br>
+      <sub style="color: #718765;"><code>● USED</code></sub>
+    </td>
+    <td align="center" width="20%">
+      <!-- Empty balancing cell -->
+    </td>
+  </tr>
+</table>
 
 ---
 

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <filter id="shadow-miro" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <!-- Hexagon Outer Shape -->
+  <polygon points="62,32 47,58 17,58 2,32 17,6 47,6" fill="#FFD02F" stroke="#2A2F25" stroke-width="1.5" filter="url(#shadow-miro)"/>
+  <!-- Inner Hexagon Accent Border -->
+  <polygon points="60,32 46,56 18,56 4,32 18,8 46,8" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+  <!-- Centered Official Vector Logo -->
+  <g transform="translate(16, 16)">
+    <svg viewBox="0 0 48 48" width="32" height="32">
+      <rect width="48" height="48" rx="10" fill="#161915" stroke="#2A2E26" stroke-width="1"/>
+  <g transform="translate(10, 10) scale(1.16)">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="#FFD02F">
+      <path d="M17.392 0H13.9L17 4.808 10.444 0H6.949l3.102 6.3L3.494 0H0l3.05 8.131L0 24h3.494L10.05 6.985 6.949 24h3.494L17 5.494 13.899 24h3.493L24 3.672 17.392 0z"/>
+    </svg>
+  </g>
+    </svg>
+  </g>
+</svg>
