@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/shaikimthiyas">
-  <img src="assets/angel-pointing-tight.png" alt="Classical Winged Sculpture" width="165">
+  <img src="assets/angel-pointing-tight.png" alt="Classical Winged Sculpture — The Guardian of Inquiry" width="260">
 </a>
 
 <br><br>
@@ -281,9 +281,9 @@ Three systems exploring how people, information, and time behave under real-worl
       </p>
     </td>
     <td width="24%" align="center" valign="middle" style="border: none;">
-      <img src="assets/falling-figure-tight.png" alt="Classical Airborne Figure — Ascent of Inquiry" width="145">
+      <img src="assets/beard-fragment-tight.png" alt="Classical Bearded Philosopher Bust Fragment" width="140">
       <br>
-      <sub style="color: #77766D; font-family: monospace;">ASCENT OF INQUIRY</sub>
+      <sub style="color: #77766D; font-family: monospace;">OBJECT 002 · SYNTHESIS</sub>
     </td>
   </tr>
 </table>
@@ -524,6 +524,9 @@ Recognized engineering hubs, open research ecosystems, and publication platforms
 <div align="center">
   <img src="assets/closing-inscription.svg" alt="The work is the argument. Build honestly. Think deeply. Keep refining. Human × Nature × Beyond." width="100%">
   
-  <br><br>
-  <sub style="color: #77766D; font-family: monospace; letter-spacing: 2px;">ARCHIVE STATUS: ACTIVE · FOLIO 001 · CRAFTED BY IMTHIYAS</sub>
+  <br><br><br>
+
+  <a href="https://github.com/shaikimthiyas">
+    <img src="assets/falling-figure-tight.png" alt="Classical Airborne Figure — The Descent into Matter" width="260">
+  </a>
 </div>
