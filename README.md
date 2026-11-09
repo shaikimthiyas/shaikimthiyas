@@ -1,13 +1,13 @@
 <div align="center">
 
 <a href="https://github.com/shaikimthiyas">
-  <img src="assets/angel-pointing-tight.png" alt="Classical Winged Sculpture — The Guardian of Inquiry" width="560">
+  <img src="assets/angel-pointing-tight.png" alt="Classical Winged Sculpture · Guardian of Inquiry" width="560">
 </a>
 
 <br><br>
 
 <a href="https://github.com/shaikimthiyas">
-  <img src="assets/hero-archive.png" alt="The Archaeology of Intelligence — Imthiyas: Human × Nature × Beyond" width="100%">
+  <img src="assets/hero-archive.png" alt="The Archaeology of Intelligence: Imthiyas · Human × Nature × Beyond" width="100%">
 </a>
 
 <br>
@@ -27,13 +27,13 @@
 <br>
 
 <sub>EXPLORE</sub><br>
-[01 — Working Territory](#01--the-working-territory) · [02 — Technology](#02--the-technology-matrix) · [03 — Live Systems](#03--live-systems) · [04 — Selected Works](#04--things-under-construction) · [05 — How I Think](#05--a-way-of-thinking) · [06 — Notes](#06--notes-from-the-workbench) · [07 — Communities](#07--developer-platforms--communities) · [08 — Correspondence](#08--correspondence)
+[01 // Working Territory](#01--the-working-territory) · [02 // Technology](#02--the-technology-matrix) · [03 // Live Systems](#03--live-systems) · [04 // Selected Works](#04--things-under-construction) · [05 // How I Think](#05--a-way-of-thinking) · [06 // Notes](#06--notes-from-the-workbench) · [07 // Communities](#07--developer-platforms--communities) · [08 // Correspondence](#08--correspondence)
 
 </div>
 
 ---
 
-## 01 — THE WORKING TERRITORY
+## 01 // THE WORKING TERRITORY
 
 *The four core disciplines that structure how I build and evaluate software.*
 
@@ -75,14 +75,14 @@
 
 ---
 
-## 02 — THE TECHNOLOGY MATRIX
+## 02 // THE TECHNOLOGY MATRIX
 
 *A map of the tools and technologies behind the things I build.*
 
-From programming languages and intelligent systems to databases, backend infrastructure, and interface engineering — each technology has a place in how I explore problems, design systems, and turn ideas into working products.
+From programming languages and machine learning frameworks to databases, backend infrastructure, and interface design: every tool has a defined place in how I model problems, construct services, and evaluate systems.
 
 <div align="center">
-  <img src="assets/tech-matrix-honeycomb.png" alt="02 // Tech Stack &amp; Tools — Languages, Frameworks, Databases &amp; Workspace" width="100%">
+  <img src="assets/tech-matrix-honeycomb.png" alt="02 // Tech Stack &amp; Tools: Languages, Frameworks, Databases &amp; Workspace" width="100%">
 </div>
 
 <br>
@@ -105,11 +105,11 @@ From programming languages and intelligent systems to databases, backend infrast
 
 ---
 
-## 03 — LIVE SYSTEMS
+## 03 // LIVE SYSTEMS
 
 *A live view of the engineering activity behind my work.*
 
-Tracking repository activity, build status, development progress, and connected project services — bringing the state of my ongoing work into one place.
+Live telemetry tracking repository commits, test suites, container builds, and external API pipelines across active projects.
 
 <br>
 
@@ -184,7 +184,7 @@ Tracking repository activity, build status, development progress, and connected 
 
 ---
 
-## 04 — THINGS UNDER CONSTRUCTION
+## 04 // THINGS UNDER CONSTRUCTION
 
 Three systems exploring how people, information, and time behave under real-world constraints.
 
@@ -195,7 +195,7 @@ Three systems exploring how people, information, and time behave under real-worl
   <tr>
     <td colspan="2" style="padding: 0; border-bottom: 1px solid #30363d;">
       <a href="https://github.com/kalviumcommunity/S92_Imthiyas_Capstone_Cambium">
-        <img src="assets/artifact-cambium.png" alt="Cambium Research — Academic Discovery Platform" width="100%" style="display: block;">
+        <img src="assets/artifact-cambium.png" alt="Cambium Research · Academic Discovery Platform" width="100%" style="display: block;">
       </a>
     </td>
   </tr>
@@ -205,7 +205,7 @@ Three systems exploring how people, information, and time behave under real-worl
         <a href="https://github.com/kalviumcommunity/S92_Imthiyas_Capstone_Cambium" style="color: #58A6FF; text-decoration: none;">04.1 / CAMBIUM RESEARCH</a>
       </h3>
       <p style="margin: 0 0 10px 0; color: #8BA37E; font-family: monospace; font-size: 12px; letter-spacing: 0.5px;">
-        Research Intelligence — Knowledge Systems &amp; Grounded Retrieval
+        Research Intelligence · Knowledge Systems &amp; Grounded Retrieval
       </p>
       <blockquote style="margin: 0 0 12px 0; padding-left: 12px; border-left: 2px solid #718765; color: #D9D2C2; font-style: italic; font-size: 13.5px;">
         "Your research deserves a home. Build your academic identity. Discover what's next. Connect your ideas, people, and opportunities."
@@ -241,13 +241,13 @@ Three systems exploring how people, information, and time behave under real-worl
   <tr>
     <td colspan="2" style="padding: 0; border-bottom: 1px solid #30363d;">
       <a href="https://github.com/shaikimthiyas/horologium">
-        <img src="assets/artifact-horologium.png" alt="Horologium &amp; Meridian Sync — Temporal Telemetry Platform" width="100%" style="display: block;">
+        <img src="assets/artifact-horologium.png" alt="Horologium &amp; Meridian Sync · Temporal Telemetry Platform" width="100%" style="display: block;">
       </a>
     </td>
   </tr>
   <tr>
     <td width="24%" align="center" valign="middle">
-      <img src="assets/temple-ruins-tight.png" alt="Roman Corinthian Temple Ruins — Temporal Invariance" width="120">
+      <img src="assets/temple-ruins-tight.png" alt="Roman Corinthian Temple Ruins · Temporal Invariance" width="120">
       <br>
       <sub style="color: #77766D; font-family: monospace;">TEMPORAL INVARIANCE</sub>
     </td>
@@ -256,7 +256,7 @@ Three systems exploring how people, information, and time behave under real-worl
         <a href="https://github.com/shaikimthiyas/horologium" style="color: #58A6FF; text-decoration: none;">04.2 / MERIDIAN SYNC (Horologium)</a>
       </h3>
       <p style="margin: 0 0 10px 0; color: #A27C50; font-family: monospace; font-size: 12px; letter-spacing: 0.5px;">
-        Temporal Coordination — Distributed Systems &amp; Chronometry
+        Temporal Coordination · Distributed Systems &amp; Chronometry
       </p>
       <blockquote style="margin: 0 0 12px 0; padding-left: 12px; border-left: 2px solid #A27C50; color: #D9D2C2; font-style: italic; font-size: 13.5px;">
         "Time is local. Coordination isn't."
@@ -287,7 +287,7 @@ Three systems exploring how people, information, and time behave under real-worl
   <tr>
     <td colspan="2" style="padding: 0; border-bottom: 1px solid #30363d;">
       <a href="https://github.com/shaikimthiyas/mycelium">
-        <img src="assets/artifact-mycelium.png" alt="Mycelium — Community and Learning Ecosystem" width="100%" style="display: block;">
+        <img src="assets/artifact-mycelium.png" alt="Mycelium · Community and Learning Ecosystem" width="100%" style="display: block;">
       </a>
     </td>
   </tr>
@@ -297,7 +297,7 @@ Three systems exploring how people, information, and time behave under real-worl
         <a href="https://github.com/shaikimthiyas/mycelium" style="color: #58A6FF; text-decoration: none;">04.3 / MYCELIUM</a>
       </h3>
       <p style="margin: 0 0 10px 0; color: #8BA37E; font-family: monospace; font-size: 12px; letter-spacing: 0.5px;">
-        Human-Centered Learning — Peer Mentorship &amp; Architectural Specification
+        Human-Centered Learning · Peer Mentorship &amp; Architectural Specification
       </p>
       <blockquote style="margin: 0 0 12px 0; padding-left: 12px; border-left: 2px solid #718765; color: #D9D2C2; font-style: italic; font-size: 13.5px;">
         "Share a root. Grow a forest."
@@ -319,7 +319,7 @@ Three systems exploring how people, information, and time behave under real-worl
       </p>
     </td>
     <td width="24%" align="center" valign="middle">
-      <img src="assets/crowned-bust-tight.png" alt="Classical Crowned Scholar Bust — Collective Memory" width="115">
+      <img src="assets/crowned-bust-tight.png" alt="Classical Crowned Scholar Bust · Collective Memory" width="115">
       <br>
       <sub style="color: #77766D; font-family: monospace;">OBJECT 003 · ECOSYSTEM</sub>
     </td>
@@ -328,10 +328,10 @@ Three systems exploring how people, information, and time behave under real-worl
 
 ---
 
-## 05 — A WAY OF THINKING
+## 05 // A WAY OF THINKING
 
 <div align="center">
-  <img src="assets/convergence-engine.png" alt="The Convergence Engine — Nine Signals of Inquiry from Perspective to Calibration" width="100%">
+  <img src="assets/convergence-engine.png" alt="The Convergence Engine: Nine Signals of Inquiry from Perspective to Calibration" width="100%">
 
   <br><br>
 
@@ -355,7 +355,7 @@ Three systems exploring how people, information, and time behave under real-worl
         <img src="assets/hand-left.png" alt="Human Architectural Intent" width="115">
       </td>
       <td width="70%" align="center" valign="middle">
-        <img src="assets/connection-engine.png" alt="Methodological and Project Topology — Connecting Thinking to Evidence, Engineering, and Projects" width="100%">
+        <img src="assets/connection-engine.png" alt="Methodological and Project Topology: Connecting Thinking to Evidence, Engineering, and Projects" width="100%">
       </td>
       <td width="15%" align="center" valign="middle">
         <img src="assets/hand-right.png" alt="Systemic Computational Execution" width="110">
@@ -366,7 +366,7 @@ Three systems exploring how people, information, and time behave under real-worl
 
 ---
 
-## 06 — NOTES FROM THE WORKBENCH
+## 06 // NOTES FROM THE WORKBENCH
 
 *A record of the questions I'm exploring, the systems I'm studying, and the ideas I'm working to understand.*
 
@@ -378,7 +378,7 @@ Three systems exploring how people, information, and time behave under real-worl
 
 ---
 
-## 07 — DEVELOPER PLATFORMS & COMMUNITIES
+## 07 // DEVELOPER PLATFORMS & COMMUNITIES
 
 *The platforms, tools, and communities that support how I learn, build, collaborate, and share my work.*
 
@@ -473,7 +473,7 @@ A space for the open-source projects I contribute to, the technical communities 
 
 ---
 
-## 08 — CORRESPONDENCE
+## 08 // CORRESPONDENCE
 
 *Good work often begins with a conversation.*
 
@@ -516,6 +516,6 @@ A space for the open-source projects I contribute to, the technical communities 
   <br><br><br>
 
   <a href="https://github.com/shaikimthiyas">
-    <img src="assets/falling-figure-tight.png" alt="Classical Airborne Figure — The Descent into Matter" width="280">
+    <img src="assets/falling-figure-tight.png" alt="Classical Airborne Figure · The Descent into Matter" width="280">
   </a>
 </div>
