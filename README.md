@@ -403,24 +403,22 @@ They frame the problem, state a guess, test it against other views, move the sys
   </a>
 </div>
 
-### 08.1 TOP TRACKS
+### 08.1 SOUNDTRACK LAYOUT
 
-*My most played tracks. Replace the cover images, titles, artists, and links with your own. Keep 5 to 10 rows.*
+*Left: Spotify profile embed (30-40%). Right: playlist embed (60-70%).*
 
-| # | Cover | Track | Artist | Link |
-|---|-------|-------|--------|------|
-| 01 | `cover` | Your Top Track 1 | Artist 1 | [Open on Spotify](https://open.spotify.com/track/TRACK_ID_1) |
-| 02 | `cover` | Your Top Track 2 | Artist 2 | [Open on Spotify](https://open.spotify.com/track/TRACK_ID_2) |
-| 03 | `cover` | Your Top Track 3 | Artist 3 | [Open on Spotify](https://open.spotify.com/track/TRACK_ID_3) |
-| 04 | `cover` | Your Top Track 4 | Artist 4 | [Open on Spotify](https://open.spotify.com/track/TRACK_ID_4) |
-| 05 | `cover` | Your Top Track 5 | Artist 5 | [Open on Spotify](https://open.spotify.com/track/TRACK_ID_5) |
-
-### 08.2 EMBEDDED PLAYLIST
-
-<!-- Optional: embed a public playlist. Replace PLAYLIST_ID. -->
-<div align="center">
-  <iframe src="https://open.spotify.com/embed/playlist/PLAYLIST_ID" width="100%" height="380" frameborder="0" allowtransparency="true" allow="encrypted-media"></iframe>
-</div>
+<table width="100%">
+  <tr>
+    <td width="35%" valign="top">
+      <!-- Spotify profile embed. Replace YOUR_SPOTIFY_USER_ID. -->
+      <iframe src="https://open.spotify.com/embed/user/YOUR_SPOTIFY_USER_ID" width="100%" height="380" frameborder="0" allowtransparency="true" allow="encrypted-media"></iframe>
+    </td>
+    <td width="65%" valign="top">
+      <!-- Playlist embed. Replace PLAYLIST_ID. -->
+      <iframe src="https://open.spotify.com/embed/playlist/PLAYLIST_ID" width="100%" height="380" frameborder="0" allowtransparency="true" allow="encrypted-media"></iframe>
+    </td>
+  </tr>
+</table>
 
 <div align="center">
   <a href="https://open.spotify.com/user/YOUR_SPOTIFY_USER_ID">
