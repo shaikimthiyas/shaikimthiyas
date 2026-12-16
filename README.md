@@ -388,21 +388,21 @@ Five movements turn a question into code and evidence.
   </a>
 </div>
 
-### 08.1 SOUNDTRACK LAYOUT
-
-*Left: Spotify profile embed (30-40%). Right: playlist embed (60-70%).*
+### 08.1 SOUNDTRACK LINKS
 
 <table width="100%">
   <tr>
-    <td width="35%" valign="top">
-      <!-- Spotify profile embed. Replace YOUR_SPOTIFY_USER_ID. -->
-      <iframe src="https://open.spotify.com/embed/user/31mq4c2cktlgclqy7rdhn5bkasjm" width="100%" height="380" frameborder="0" allowtransparency="true" allow="encrypted-media"></iframe>
-      <p><a href="https://open.spotify.com/user/31mq4c2cktlgclqy7rdhn5bkasjm">Open profile on Spotify</a></p>
+    <td width="50%" align="center" valign="middle">
+      <a href="https://open.spotify.com/user/31mq4c2cktlgclqy7rdhn5bkasjm">
+        <img src="https://img.shields.io/badge/Spotify-Open%20Profile-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="">
+      </a>
+      <p><a href="https://open.spotify.com/user/31mq4c2cktlgclqy7rdhn5bkasjm">Open my Spotify profile</a></p>
     </td>
-    <td width="65%" valign="top">
-      <!-- Playlist embed. Replace 6r6AAvxsvqJdn6MR3mUQ68?utm_source=generator&theme=0&si=86f0134bc1f04e13. -->
-      <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/6r6AAvxsvqJdn6MR3mUQ68?utm_source=generator&theme=0&si=86f0134bc1f04e13" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-      <p><a href="https://open.spotify.com/playlist/6r6AAvxsvqJdn6MR3mUQ68">Open playlist on Spotify</a></p>
+    <td width="50%" align="center" valign="middle">
+      <a href="https://open.spotify.com/playlist/6r6AAvxsvqJdn6MR3mUQ68">
+        <img src="https://img.shields.io/badge/Spotify-Open%20Playlist-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="">
+      </a>
+      <p><a href="https://open.spotify.com/playlist/6r6AAvxsvqJdn6MR3mUQ68">Open the playlist</a></p>
     </td>
   </tr>
 </table>
