@@ -272,6 +272,10 @@ I build software where grounded AI, backend systems, and time data meet. Current
 </div>
 
 <div align="center">
+  <img src="https://ghchart.rshah.org/718878/shaikimthiyas" alt="" width="100%">
+</div>
+
+<div align="center">
   <img src="https://raw.githubusercontent.com/shaikimthiyas/shaikimthiyas/pacman-output/bomberman-contribution-graph-dark.svg" alt="" width="100%">
 </div>
 
@@ -362,10 +366,6 @@ Five movements turn a question into code and evidence.
 ### 08.1 SOUNDTRACK LINKS
 
 *Live interactive players are on the [GitHub Pages exhibit](https://shaikimthiyas.github.io/shaikimthiyas/#soundtrack). Click the covers below to open Spotify.*
-
-<div align="center">
-  <img src="assets/spotify-top-tracks.svg" alt="" width="600">
-</div>
 
 <table width="100%">
   <tr>
