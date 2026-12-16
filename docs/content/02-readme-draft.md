@@ -359,13 +359,6 @@ Five movements turn a question into code and evidence.
 
 *Music I work to. Live data from Spotify.*
 
-<div align="center">
-  <!-- Live now-playing badge. Replace YOUR_SPOTIFY_USER_ID with your Spotify user id. -->
-  <a href="https://open.spotify.com/embed/user/31mq4c2cktlgclqy7rdhn5bkasjm">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31mq4c2cktlgclqy7rdhn5bkasjm&cover_image=true&theme=default&show_offline=false&background_color=14130f&intercept=true" alt="" width="420">
-  </a>
-</div>
-
 ### 08.1 SOUNDTRACK LINKS
 
 *Live interactive players are on the [GitHub Pages exhibit](https://shaikimthiyas.github.io/shaikimthiyas/#soundtrack). Click the covers below to open Spotify.*
