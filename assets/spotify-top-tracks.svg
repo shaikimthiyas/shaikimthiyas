@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="60" viewBox="0 0 600 60" role="img" aria-label="Spotify top tracks">
-  <title>Spotify Top Tracks</title>
-  <rect width="600" height="60" rx="5" fill="#141518"/>
-  <rect x="0.5" y="0.5" width="599" height="59" rx="4.5" fill="none" stroke="#30353B" stroke-width="1"/>
-  <text x="14" y="24" style="font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:700;fill:#ECEFF1;">SPOTIFY TOP TRACKS</text>
-  <text x="14" y="44" style="font-family:'Inter',sans-serif;font-size:11px;fill:#A9B2BA;">Run the Spotify Top Tracks workflow to populate this image.</text>
-</svg>
