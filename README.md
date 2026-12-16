@@ -283,29 +283,26 @@ I build software where grounded AI, backend systems, and time data meet. Current
 <table border="0" width="100%" style="border:1px solid #30363d;border-radius:8px;background:#161b22;padding:4px;">
   <tr>
     <td width="44%" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/shaikimthiyas/shaikimthiyas/languages-output/languages.svg" alt="Most used languages in public repositories" width="100%">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shaikimthiyas&layout=compact&theme=dark" alt="Most used languages in public repositories" width="100%">
     </td>
     <td width="56%" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/shaikimthiyas/shaikimthiyas/stats-output/stats.svg" alt="GitHub stats: total commits, pull requests, and repositories contributed to" width="100%">
+      <img src="https://github-readme-stats.vercel.app/api?username=shaikimthiyas&show_icons=true&theme=dark" alt="GitHub stats: total commits, pull requests, and repositories contributed to" width="100%">
     </td>
   </tr>
 </table>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/shaikimthiyas/shaikimthiyas/streak-output/streak.svg" alt="Contribution streak: current streak, longest streak, and total contributions" width="100%">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shaikimthiyas&theme=dark" alt="Contribution streak: current streak, longest streak, and total contributions" width="100%">
 
-  <img src="https://raw.githubusercontent.com/shaikimthiyas/shaikimthiyas/trophy-output/trophy.svg" alt="GitHub profile trophy cards" width="100%">
+  <img src="https://github-profile-trophy.vercel.app/?username=shaikimthiyas&theme=dark" alt="GitHub profile trophy cards" width="100%">
 
-  <img src="https://raw.githubusercontent.com/shaikimthiyas/shaikimthiyas/activity-graph-output/activity-graph.svg" alt="Contribution activity graph over the last year" width="100%">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shaikimthiyas&theme=dark" alt="Contribution activity graph over the last year" width="100%">
 </div>
 
 ### 04.2 CONTRIBUTION ARCADE
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/shaikimthiyas/shaikimthiyas/pacman-output/bomberman-contribution-graph.svg" alt="Bomberman arcade animation from the GitHub contribution graph" width="100%">
-
-  <br>
-
+  <!-- Arcade animation requires the repo to be public. -->
   <img src="https://visitor-badge.laobi.icu/badge?page_id=shaikimthiyas.shaikimthiyas&amp;left_color=141518&amp;right_color=AEB8C1" alt="Profile views">
 </div>
 
