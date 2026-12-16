@@ -20,7 +20,7 @@
       <p><strong>"I study connections. Then I build what they make possible."</strong></p>
       <p>Student · open to opportunities, work, and open source</p>
       <p><sub>EXPLORE</sub><br>
-      <a href="#00--about">00 // About</a> · <a href="#01--projects">01 // Projects</a> · <a href="#02--skills">02 // Skills</a> · <a href="#03--technology">03 // Technology</a> · <a href="#04--github-activity">04 // GitHub Activity</a> · <a href="#05--engineering-method">05 // Method</a> · <a href="#06--research">06 // Research</a> · <a href="#07--contact">07 // Contact</a> · <a href="#08--soundtrack">08 // Soundtrack</a></p>
+      <a href="#01--about">01 // About</a> · <a href="#02--selected-projects">02 // Selected Projects</a> · <a href="#03--engineering-domains">03 // Engineering Domains</a> · <a href="#04--technology-matrix">04 // Technology Matrix</a> · <a href="#05--github-activity">05 // GitHub Activity</a> · <a href="#06--engineering-method">06 // Engineering Method</a> · <a href="#07--research--investigations">07 // Research &amp; Investigations</a> · <a href="#08--contact">08 // Contact</a> · <a href="#09--soundtrack">09 // Soundtrack</a></p>
     </td>
     <td width="38%" align="center" valign="middle">
       <div align="center">
@@ -34,13 +34,13 @@
 
 ---
 
-## 00 // ABOUT
+## 01 // ABOUT
 
 I build software where grounded AI, backend systems, and time data meet. Current work ships **Cambium Research** (research discovery and grant intelligence) and **Horologium** (time coordination). I care about evidence over claims, testable code, and honest limits.
 
 ---
 
-## 01 // PROJECTS
+## 02 // SELECTED PROJECTS
 
 <table class="card" width="100%" style="border:1px solid #30363d;border-radius:8px;background:#161b22;padding:4px;">
 <tr>
@@ -82,7 +82,7 @@ I build software where grounded AI, backend systems, and time data meet. Current
 
 ---
 
-## 02 // SKILLS
+## 03 // ENGINEERING DOMAINS
 
 <table border="0" width="100%" style="border:1px solid #30363d;border-radius:8px;background:#161b22;padding:4px;">
 <tr>
@@ -123,7 +123,7 @@ I build software where grounded AI, backend systems, and time data meet. Current
 
 ---
 
-## 03 // TECHNOLOGY
+## 04 // TECHNOLOGY MATRIX
 
 *Verified tools only.*
 
@@ -246,10 +246,7 @@ I build software where grounded AI, backend systems, and time data meet. Current
 
 ---
 
-### 03.1 TECHNOLOGY INDICES
-
-| Index | Discipline | Verified instruments and tooling | Evidence status |
-|---|---|---|---|
+---|---|---|---|
 | 01 | **Languages** | TypeScript, JavaScript, SQL, Go | ● Verified in source |
 | 02 | **AI & Retrieval** | LLM/RAG modules, citation verifier, evaluation harness, pgvector | ● Verified in source |
 | 03 | **Backend & Data** | Node.js, NestJS 12, Express, TypeORM, PostgreSQL, Redis, BullMQ, Zod, Socket.IO | ● Verified in source |
@@ -260,7 +257,7 @@ I build software where grounded AI, backend systems, and time data meet. Current
 
 ---
 
-## 04 // GITHUB ACTIVITY
+## 05 // GITHUB ACTIVITY
 
 *Live commits, CI runs, health checks, and public GitHub activity.*
 
@@ -289,17 +286,9 @@ I build software where grounded AI, backend systems, and time data meet. Current
   <img src="https://ghchart.rshah.org/shaikimthiyas" alt="" width="100%">
 </div>
 
-### 04.2 CONTRIBUTION ARCADE
-
-<div align="center">
-  <!-- Arcade animation requires the repo to be public. -->
-</div>
-
-*Cards, trophies, the activity graph, and the arcade are rebuilt twice a day. The telemetry plate is rendered from `assets/data/engineering-data.json`.*
-
 ---
 
-## 05 // ENGINEERING METHOD
+## 06 // ENGINEERING METHOD
 
 Five movements turn a question into code and evidence.
 
@@ -327,7 +316,7 @@ Five movements turn a question into code and evidence.
 
 ---
 
-## 06 // RESEARCH
+## 07 // RESEARCH & INVESTIGATIONS
 
 <table class="card" width="100%" style="border:1px solid #30363d;border-radius:8px;background:#161b22;padding:4px;">
 <tr>
@@ -346,7 +335,7 @@ Five movements turn a question into code and evidence.
 
 ---
 
-## 07 // CONTACT
+## 08 // CONTACT
 
 <table class="card" width="100%" style="border:1px solid #30363d;border-radius:8px;background:#161b22;padding:4px;">
 <tr>
@@ -377,7 +366,7 @@ Five movements turn a question into code and evidence.
 
 ---
 
-## 08 // SOUNDTRACK
+## 09 // SOUNDTRACK
 
 *Music I work to. Live data from Spotify.*
 
