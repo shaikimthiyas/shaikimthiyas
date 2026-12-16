@@ -294,16 +294,15 @@ I build software where grounded AI, backend systems, and time data meet. Current
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=shaikimthiyas&theme=dark" alt="Contribution streak: current streak, longest streak, and total contributions" width="100%">
 
-  <img src="https://github-profile-trophy.vercel.app/?username=shaikimthiyas&theme=dark" alt="GitHub profile trophy cards" width="100%">
+  <img src="https://github-trophies.vercel.app/?username=shaikimthiyas" alt="GitHub profile trophy cards" width="100%">
 
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shaikimthiyas&theme=dark" alt="Contribution activity graph over the last year" width="100%">
+  <img src="https://ghchart.rshah.org/shaikimthiyas" alt="Contribution activity graph over the last year" width="100%">
 </div>
 
 ### 04.2 CONTRIBUTION ARCADE
 
 <div align="center">
   <!-- Arcade animation requires the repo to be public. -->
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=shaikimthiyas.shaikimthiyas&amp;left_color=141518&amp;right_color=AEB8C1" alt="Profile views">
 </div>
 
 *Cards, trophies, the activity graph, and the arcade are rebuilt twice a day. The telemetry plate is rendered from `assets/data/engineering-data.json`.*
