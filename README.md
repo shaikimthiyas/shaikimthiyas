@@ -8,7 +8,7 @@
 
 </div>
 
-<hr>
+<p align="center"><img src="assets/balcony-divider.svg" alt="" width="100%"></p>
 
 <table border="0" width="100%">
   <tr>
@@ -23,10 +23,11 @@
       <a href="#00--about">00 // About</a> · <a href="#01--projects">01 // Projects</a> · <a href="#02--skills">02 // Skills</a> · <a href="#03--technology">03 // Technology</a> · <a href="#04--github-activity">04 // GitHub Activity</a> · <a href="#05--engineering-method">05 // Method</a> · <a href="#06--research">06 // Research</a> · <a href="#07--contact">07 // Contact</a> · <a href="#08--soundtrack">08 // Soundtrack</a></p>
     </td>
     <td width="38%" align="center" valign="middle">
-      <a href="#01--system-register" title="Open the System Register">
-        <img src="assets/portrait-bust.png" alt="" style="display:block;margin:0 auto;" width="255">
-      </a>
-      
+      <div align="center">
+        <a href="#01--projects">
+          <img src="assets/portrait-bust.png" alt="" style="display:block;margin:0 auto;" width="255">
+        </a>
+      </div>
     </td>
   </tr>
 </table>
@@ -86,7 +87,7 @@ I build software where grounded AI, backend systems, and time data meet. Current
 <table border="0" width="100%" style="border:1px solid #30363d;border-radius:8px;background:#161b22;padding:4px;">
 <tr>
 <td width="18%" align="center" valign="middle">
-<img src="assets/face-fragment-tight.png" alt="" style="display:block;margin:0 auto;" width="100">
+<img src="assets/face-fragment-tight.png" alt="" style="display:block;margin:0 auto;" width="120">
 </td>
 <td width="82%" valign="top">
 <div style="overflow-x:auto;">
@@ -147,7 +148,7 @@ I build software where grounded AI, backend systems, and time data meet. Current
         <a href="https://go.dev" style="color: #77766D; text-decoration: none;">Go</a>
       </p>
     </td>
-    <td width="33%" valign="top" align="center" style="padding: 14px; border: 1px solid #30363d; background: #262B31;">
+    <td width="33%" valign="top" align="center" style="padding: 14px; border: 1px solid #30363d; background: #15181B;">
       <p style="margin: 0 0 8px 0; font-family: 'Cinzel', Georgia, serif; font-size: 16px; color: #A27C50;">&#9813;</p>
       <p style="margin: 0 0 2px 0; font-family: 'Cinzel', Georgia, serif; font-size: 13px; color: #EDE6D8; letter-spacing: 1px;">QUEEN / INTELLIGENCE</p>
       <hr style="border: none; border-top: 1px solid #A27C50; margin: 8px 20px;">
@@ -198,7 +199,7 @@ I build software where grounded AI, backend systems, and time data meet. Current
         <a href="https://github.com/taskforcesh/bullmq" style="color: #77766D; text-decoration: none;">BullMQ</a>
       </p>
     </td>
-    <td width="33%" valign="top" align="center" style="padding: 14px; border: 1px solid #30363d; background: #15181B;">
+    <td width="33%" valign="top" align="center" style="padding: 14px; border: 1px solid #30363d; background: #262B31;">
       <p style="margin: 0 0 8px 0; font-family: 'Cinzel', Georgia, serif; font-size: 16px; color: #A27C50;">&#9816;</p>
       <p style="margin: 0 0 2px 0; font-family: 'Cinzel', Georgia, serif; font-size: 13px; color: #EDE6D8; letter-spacing: 1px;">KNIGHT / INTERFACES</p>
       <hr style="border: none; border-top: 1px solid #A27C50; margin: 8px 20px;">
@@ -304,8 +305,8 @@ Five movements turn a question into code and evidence.
 
 <table border="0" width="100%">
   <tr>
-    <td width="15%" align="center" valign="middle"><img src="assets/hand-left.png" alt="" width="115"></td>
-    <td width="70%" valign="middle">
+    <td width="20%" align="center" valign="middle"><img src="assets/hand-left.png" alt="" style="display:block;margin:0 auto;" width="160"></td>
+    <td width="60%" valign="middle">
 <table border="0" width="100%" style="border:1px solid #30363d;border-radius:8px;background:#161b22;padding:4px;">
 <tr style="border-bottom:1px solid #30363d;">
 <th align="left" style="padding:6px;font-family:monospace;font-size:11px;">#</th>
@@ -320,7 +321,7 @@ Five movements turn a question into code and evidence.
 <tr><td style="padding:6px;">05</td><td style="padding:6px;"><strong>Calibration</strong></td><td style="padding:6px;">—</td><td style="padding:6px;">Correct the work when evidence disagrees</td></tr>
 </table>
     </td>
-    <td width="15%" align="center" valign="middle"><img src="assets/hand-right.png" alt="" width="110"></td>
+    <td width="20%" align="center" valign="middle"><img src="assets/hand-right.png" alt="" style="display:block;margin:0 auto;" width="150"></td>
   </tr>
 </table>
 
@@ -395,11 +396,11 @@ Five movements turn a question into code and evidence.
   <tr>
     <td width="35%" valign="top">
       <!-- Spotify profile embed. Replace YOUR_SPOTIFY_USER_ID. -->
-      <iframe src="https://open.spotify.com/embed/user/YOUR_SPOTIFY_USER_ID" width="100%" height="380" frameborder="0" allowtransparency="true" allow="encrypted-media"></iframe>
+      <iframe src="https://open.spotify.com/embed/user/31mq4c2cktlgclqy7rdhn5bkasjm" width="100%" height="380" frameborder="0" allowtransparency="true" allow="encrypted-media"></iframe>
     </td>
     <td width="65%" valign="top">
       <!-- Playlist embed. Replace 6r6AAvxsvqJdn6MR3mUQ68?utm_source=generator&theme=0&si=86f0134bc1f04e13. -->
-      <iframe src="https://open.spotify.com/embed/playlist/6r6AAvxsvqJdn6MR3mUQ68?utm_source=generator&theme=0&si=86f0134bc1f04e13" width="100%" height="380" frameborder="0" allowtransparency="true" allow="encrypted-media"></iframe>
+      <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/6r6AAvxsvqJdn6MR3mUQ68?utm_source=generator&theme=0&si=86f0134bc1f04e13" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
     </td>
   </tr>
 </table>
