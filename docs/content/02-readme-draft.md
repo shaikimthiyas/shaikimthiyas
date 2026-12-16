@@ -272,6 +272,10 @@ I build software where grounded AI, backend systems, and time data meet. Current
 </div>
 
 <div align="center">
+  <img src="https://raw.githubusercontent.com/shaikimthiyas/shaikimthiyas/activity-graph-output/activity-graph.svg" alt="" width="100%">
+</div>
+
+<div align="center">
   <img src="https://ghchart.rshah.org/718878/shaikimthiyas" alt="" width="100%">
 </div>
 
