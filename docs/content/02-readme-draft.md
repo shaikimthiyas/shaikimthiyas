@@ -24,7 +24,7 @@
     </td>
     <td width="38%" align="center" valign="middle">
       <div align="center">
-        <a href="#01--projects">
+        <a href="#02--selected-projects">
           <img src="assets/portrait-bust.png" alt="" style="display:block;margin:0 auto;" width="255">
         </a>
       </div>
