@@ -368,7 +368,7 @@ Five movements turn a question into code and evidence.
 
 ### 08.1 SOUNDTRACK LINKS
 
-*Click the covers below to open Spotify.*
+*Live interactive players are on the [GitHub Pages exhibit](https://shaikimthiyas.github.io/shaikimthiyas/#soundtrack). Click the covers below to open Spotify.*
 
 <table width="100%">
   <tr>
