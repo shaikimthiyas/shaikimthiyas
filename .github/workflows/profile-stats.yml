@@ -1,0 +1,95 @@
+name: Profile Stats Cards
+
+on:
+  schedule:
+    # Twice per day, off the top of the hour.
+    - cron: '17 5,17 * * *'
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/profile-stats.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-stats
+  cancel-in-progress: false
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Prepare stats output directory
+        run: mkdir -p dist/stats
+
+      - name: Generate stats.svg
+        uses: readme-tools/github-readme-stats-action@v2.1.1
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&count_private=false&hide_rank=true&hide=stars,issues&bg_color=141518&title_color=ECEFF1&text_color=B8C0C8&icon_color=AEB8C1&border_color=3A3F45&border_radius=6&locale=en
+          path: dist/stats/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Check stats.svg
+        run: test -s dist/stats/stats.svg && grep -q "<svg" dist/stats/stats.svg
+
+      - name: Push stats.svg to the output branch
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: stats-output
+          build_dir: dist/stats
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  languages:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Prepare languages output directory
+        run: mkdir -p dist/languages
+
+      - name: Generate languages.svg
+        uses: readme-tools/github-readme-stats-action@v2.1.1
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=5&bg_color=141518&title_color=ECEFF1&text_color=B8C0C8&icon_color=AEB8C1&border_color=3A3F45&border_radius=6&locale=en
+          path: dist/languages/languages.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Check languages.svg
+        run: test -s dist/languages/languages.svg && grep -q "<svg" dist/languages/languages.svg
+
+      - name: Push languages.svg to the output branch
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: languages-output
+          build_dir: dist/languages
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  streak:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Generate streak.svg
+        run: |
+          mkdir -p dist/streak
+          curl -fsSL --retry 3 --max-time 30 \
+            "https://streak-stats.demolab.com?user=${GITHUB_REPOSITORY_OWNER}&background=141518&border=3A3F45&stroke=3A3F45&ring=B9C3CC&fire=B9C3CC&currStreakNum=ECEFF1&currStreakLabel=AEB8C1&sideNums=ECEFF1&sideLabels=B8C0C8&dates=7E8790&border_radius=6" \
+            -o dist/streak/streak.svg
+          test -s dist/streak/streak.svg
+          grep -q "<svg" dist/streak/streak.svg
+
+      - name: Push streak.svg to the output branch
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: streak-output
+          build_dir: dist/streak
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

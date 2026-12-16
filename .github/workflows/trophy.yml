@@ -1,0 +1,53 @@
+name: Profile Trophy Card
+
+on:
+  schedule:
+    # Twice per day, off the top of the hour.
+    - cron: '27 5,17 * * *'
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/trophy.yml'
+      - '.github/scripts/recolor_trophy.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-trophy
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Generate trophy.svg
+        uses: Erik-Donath/github-profile-trophy@feature/generate-svg
+        with:
+          username: ${{ github.repository_owner }}
+          file: dist/trophy/trophy.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          # Base preset; the next step recolours every value to silver-grey stone.
+          theme: gruvbox
+          max-rows: '1'
+          margin-width: '8'
+          margin-height: '8'
+          no-background: 'false'
+          no-frame: 'false'
+
+      - name: Recolour trophy to silver-grey stone
+        run: python .github/scripts/recolor_trophy.py dist/trophy/trophy.svg
+
+      - name: Check trophy.svg
+        run: test -s dist/trophy/trophy.svg && grep -q "<svg" dist/trophy/trophy.svg
+
+      - name: Push trophy.svg to the output branch
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: trophy-output
+          build_dir: dist/trophy
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

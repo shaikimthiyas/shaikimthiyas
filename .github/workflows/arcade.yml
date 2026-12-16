@@ -1,0 +1,50 @@
+name: Profile Contribution Arcade
+
+on:
+  schedule:
+    # Twice per day, off the top of the hour.
+    - cron: '47 5,17 * * *'
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/arcade.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-arcade
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Prepare arcade output directory
+        run: mkdir -p dist/arcade
+
+      - name: Generate bomberman contribution graph
+        uses: abozanona/pacman-contribution-graph@main
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          games: 'bomberman'
+
+      - name: Check and move arcade SVGs
+        run: |
+          test -s dist/bomberman-contribution-graph.svg
+          test -s dist/bomberman-contribution-graph-dark.svg
+          mv dist/bomberman-contribution-graph.svg dist/bomberman-contribution-graph-dark.svg dist/arcade/
+          grep -q "<svg" dist/arcade/bomberman-contribution-graph.svg
+          grep -q "<svg" dist/arcade/bomberman-contribution-graph-dark.svg
+
+      - name: Push bomberman SVGs to the output branch
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: pacman-output
+          build_dir: dist/arcade
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

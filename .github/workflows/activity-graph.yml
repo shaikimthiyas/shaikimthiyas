@@ -1,0 +1,49 @@
+name: Profile Activity Graph
+
+on:
+  schedule:
+    # Twice per day, off the top of the hour.
+    - cron: '37 5,17 * * *'
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/activity-graph.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity-graph
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Prepare activity graph output directory
+        run: mkdir -p dist/activity-graph
+
+      - name: Generate activity-graph.svg
+        uses: maurodesouza/github-readme-activity-graph-action@v1
+        with:
+          username: ${{ github.repository_owner }}
+          options: bg_color=141518&color=B8C0C8&title_color=ECEFF1&line=AEB8C1&point=ECEFF1&area=true&area_color=2B3035&radius=16&custom_title=Contribution%20Activity
+          output_path: dist/activity-graph/activity-graph.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Check activity-graph.svg
+        run: test -s dist/activity-graph/activity-graph.svg && grep -q "<svg" dist/activity-graph/activity-graph.svg
+
+      - name: Push activity-graph.svg to the output branch
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: activity-graph-output
+          build_dir: dist/activity-graph
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

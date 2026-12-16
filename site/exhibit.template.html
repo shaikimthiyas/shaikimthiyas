@@ -1,0 +1,1053 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exhibit — The Archaeology of Intelligence</title>
+<meta name="description" content="Interactive technology matrix and live engineering telemetry for Shaik Mohamed Imthiyas T.">
+<style>
+:root {
+  --bg: #14130F;
+  --bg-soft: #191812;
+  --panel: #1A1813;
+  --panel-2: #211E17;
+  --line: #544B3C;
+  --line-soft: #332E25;
+  --title: #EDE6D8;
+  --text: #C9C2B4;
+  --muted: #9E9789;
+  --dim: #8C8578;
+  --icon: #C6A15B;
+  --accent: #B08955;
+  --warn: #C46A55;
+  --ok: #C6A15B;
+  --radius: 10px;
+  --serif: Georgia, "Times New Roman", "Noto Serif", serif;
+  --sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background:
+    radial-gradient(1100px 520px at 82% -8%, rgba(176, 137, 85, 0.10), transparent 62%),
+    radial-gradient(900px 500px at 0% 12%, rgba(198, 161, 91, 0.07), transparent 60%),
+    var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 15px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--title); text-decoration-color: rgba(176, 137, 85, 0.65); text-underline-offset: 3px; }
+a:hover { color: var(--accent); }
+button, input { font: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.wrap { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
+
+/* Top bar */
+.topbar {
+  border-bottom: 1px solid var(--line-soft);
+  background: rgba(20, 19, 15, 0.86);
+  backdrop-filter: blur(8px);
+  position: sticky; top: 0; z-index: 20;
+}
+.topbar .wrap { display: flex; align-items: center; gap: 18px; min-height: 58px; flex-wrap: wrap; padding: 9px 0; }
+.brand { display: flex; align-items: baseline; gap: 10px; text-decoration: none; }
+.brand-mark { font-family: var(--serif); font-size: 15px; letter-spacing: 0.12em; color: var(--title); text-transform: uppercase; }
+.brand-sub { font-family: var(--mono); font-size: 9.5px; letter-spacing: 1.3px; color: var(--icon); text-transform: uppercase; }
+.nav { margin-left: auto; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.nav a {
+  font-family: var(--mono); font-size: 10px; letter-spacing: 1.1px; text-transform: uppercase;
+  text-decoration: none; color: var(--text); padding: 7px 10px; border-radius: 6px; border: 1px solid transparent;
+}
+.nav a:hover { border-color: var(--line); color: var(--title); background: rgba(255,255,255,0.02); }
+.nav a.nav-cta { border-color: var(--line); color: var(--title); }
+.nav a.nav-cta:hover { border-color: var(--accent); }
+
+/* Hero */
+.hero { padding: 58px 0 26px; display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.65fr); gap: 36px; align-items: end; }
+.eyebrow { font-family: var(--mono); font-size: 10px; letter-spacing: 1.8px; color: var(--icon); text-transform: uppercase; display: flex; align-items: center; gap: 9px; margin: 0 0 14px; }
+.eyebrow::before { content: ""; width: 26px; height: 1px; background: var(--accent); display: inline-block; }
+h1 { margin: 0 0 14px; color: var(--title); font-family: var(--serif); font-weight: 500; font-size: clamp(32px, 5vw, 52px); line-height: 1.06; letter-spacing: 0.005em; }
+h1 em { font-style: normal; color: var(--accent); }
+.hero-copy { margin: 0; max-width: 62ch; color: var(--text); font-size: 16px; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+.btn {
+  display: inline-flex; align-items: center; gap: 8px; cursor: pointer;
+  font-family: var(--mono); font-size: 10.5px; letter-spacing: 1.1px; text-transform: uppercase;
+  padding: 10px 14px; border-radius: 6px; border: 1px solid var(--line);
+  background: transparent; color: var(--title); text-decoration: none;
+}
+.btn:hover { border-color: var(--accent); color: var(--title); background: rgba(176, 137, 85, 0.08); }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #15130E; font-weight: 700; }
+.btn.primary:hover { background: #D2B16F; border-color: #D2B16F; color: #15130E; }
+.btn[disabled] { opacity: 0.55; cursor: wait; }
+.hero-note {
+  border: 1px solid var(--line-soft); border-radius: var(--radius); padding: 16px 18px;
+  background: linear-gradient(180deg, rgba(33, 30, 23, 0.9), rgba(26, 24, 19, 0.75));
+}
+.hero-note dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 7px 14px; }
+.hero-note dt { font-family: var(--mono); font-size: 9px; letter-spacing: 1.2px; color: var(--icon); text-transform: uppercase; align-self: center; }
+.hero-note dd { margin: 0; font-family: var(--mono); font-size: 10.5px; color: var(--text); text-align: right; }
+
+/* Section scaffolding */
+section { padding: 44px 0 10px; }
+.section-head { display: flex; align-items: flex-start; gap: 20px; flex-wrap: wrap; margin-bottom: 20px; }
+.section-title { margin: 0; font-family: var(--serif); font-weight: 500; color: var(--title); font-size: clamp(24px, 3vw, 34px); line-height: 1.12; }
+.section-kicker { margin: 0 0 8px; font-family: var(--mono); font-size: 10px; letter-spacing: 1.6px; color: var(--accent); text-transform: uppercase; }
+.section-desc { margin: 8px 0 0; max-width: 70ch; color: var(--muted); font-size: 14px; }
+.section-meta { margin-left: auto; text-align: right; font-family: var(--mono); font-size: 10px; letter-spacing: 0.9px; color: var(--dim); padding-top: 4px; }
+.rule { height: 1px; background: linear-gradient(90deg, var(--accent), var(--line-soft) 18%, var(--line-soft) 82%, transparent); margin: 0; border: 0; opacity: 0.85; }
+
+/* Matrix controls */
+.controls { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin: 0 0 16px; }
+.search-box { display: flex; align-items: center; gap: 8px; border: 1px solid var(--line); border-radius: 7px; padding: 0 11px; background: var(--bg-soft); flex: 1 1 250px; max-width: 360px; }
+.search-box span { color: var(--icon); font-size: 14px; }
+.search-box input { border: 0; background: transparent; color: var(--title); padding: 9px 0; width: 100%; outline: none; }
+.search-box input::placeholder { color: var(--dim); }
+.chips { display: flex; gap: 7px; flex-wrap: wrap; }
+.chip {
+  cursor: pointer; border: 1px solid var(--line); background: transparent; color: var(--text);
+  border-radius: 999px; padding: 6px 11px; font-family: var(--mono); font-size: 9.5px;
+  letter-spacing: 0.9px; text-transform: uppercase; display: inline-flex; align-items: center; gap: 6px;
+}
+.chip .n { color: var(--dim); }
+.chip:hover { border-color: var(--icon); color: var(--title); }
+.chip[aria-pressed="true"] { background: rgba(176, 137, 85, 0.15); border-color: var(--accent); color: var(--title); }
+.chip[aria-pressed="true"] .n { color: var(--accent); }
+.icon-btn { border: 1px solid var(--line); background: transparent; color: var(--dim); border-radius: 6px; padding: 6px 9px; cursor: pointer; font-family: var(--mono); font-size: 9.5px; letter-spacing: 0.8px; text-transform: uppercase; }
+.icon-btn:hover { color: var(--title); border-color: var(--accent); }
+.result-line { display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap; margin: 0 0 12px; font-family: var(--mono); font-size: 9.5px; letter-spacing: 1px; text-transform: uppercase; color: var(--dim); }
+.result-line strong { color: var(--icon); font-weight: 600; }
+
+/* Working Territory — horizontal scroll */
+.territory { display: grid; grid-template-columns: 172px minmax(0, 1fr); gap: 14px; align-items: stretch; }
+.object-plate {
+  border: 1px solid var(--line-soft); border-radius: var(--radius);
+  background: linear-gradient(180deg, rgba(33, 30, 23, 0.9), rgba(20, 19, 15, 0.85));
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 7px;
+  padding: 16px 10px; text-align: center;
+}
+.object-plate img { max-width: 118px; width: 100%; height: auto; display: block; filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.6)); }
+.object-plate .object-code { font-family: var(--mono); font-size: 9px; letter-spacing: 1.5px; color: var(--icon); text-transform: uppercase; }
+.object-plate .object-name { font-family: var(--serif); font-size: 16px; color: var(--title); }
+.territory-track {
+  display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth;
+  padding: 0 2px 13px; scrollbar-width: thin; scrollbar-color: var(--line) transparent;
+}
+.territory-track::-webkit-scrollbar { height: 8px; }
+.territory-track::-webkit-scrollbar-track { background: transparent; }
+.territory-track::-webkit-scrollbar-thumb { background: var(--line); border-radius: 99px; border: 2px solid var(--bg); }
+.domain-card {
+  flex: 0 0 min(430px, 82vw); scroll-snap-align: start;
+  border: 1px solid var(--line); border-radius: var(--radius);
+  background: linear-gradient(180deg, var(--panel-2), var(--panel));
+  padding: 18px; display: flex; flex-direction: column; gap: 10px;
+}
+.domain-card .dc-num { font-family: var(--mono); font-size: 9.5px; letter-spacing: 1.4px; color: var(--icon); text-transform: uppercase; }
+.domain-card h3 { margin: 0; font-family: var(--serif); font-weight: 500; font-size: 23px; line-height: 1.15; color: var(--title); }
+.domain-card p { margin: 0; font-size: 14px; color: var(--text); }
+.domain-card .dc-evidence { color: var(--muted); font-size: 12.5px; border-left: 2px solid var(--line-soft); padding-left: 10px; }
+.domain-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 4px; }
+.domain-tag { font-family: var(--mono); font-size: 8.6px; letter-spacing: 0.8px; text-transform: uppercase; padding: 4px 7px; border-radius: 5px; border: 1px solid var(--line); color: var(--muted); }
+.territory-hint { margin: 4px 0 0; font-family: var(--mono); font-size: 9px; letter-spacing: 1px; color: var(--dim); text-transform: uppercase; }
+
+/* Matrix grid — clean developer tiles with real logo marks */
+.matrix-layout { display: grid; grid-template-columns: minmax(0, 1fr) 310px; gap: 18px; align-items: start; }
+.matrix-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(126px, 1fr)); gap: 10px; }
+.tool-card {
+  cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 8px;
+  background: #161b22; border: 1px solid #2d333b; border-radius: 8px;
+  padding: 14px 8px 11px; color: var(--text); text-align: center; transition: border-color .16s ease, transform .16s ease, background .16s ease;
+}
+.tool-card img { width: 52px; height: 52px; max-width: 52px; display: block; }
+.tool-card .tool-name { font-family: var(--sans); font-size: 12px; letter-spacing: 0; color: #e6edf3; font-weight: 600; }
+.tool-card .tool-group { font-family: var(--mono); font-size: 8px; letter-spacing: 0.9px; color: #8b949e; text-transform: uppercase; }
+.tool-card:hover { border-color: #8b949e; transform: translateY(-2px); background: #1c2128; }
+.tool-card[aria-pressed="true"] { border-color: #c9d1d9; box-shadow: 0 0 0 1px rgba(201, 209, 217, 0.28), 0 10px 26px rgba(0, 0, 0, 0.4); background: #1c2128; }
+.tool-card[hidden] { display: none; }
+.empty-state { border: 1px dashed var(--line); border-radius: var(--radius); padding: 26px; color: var(--muted); font-family: var(--mono); font-size: 11px; grid-column: 1 / -1; }
+
+/* Detail panel */
+.detail-panel {
+  position: sticky; top: 76px; border: 1px solid var(--line); border-radius: var(--radius);
+  background: linear-gradient(180deg, var(--panel-2), var(--panel)); padding: 18px;
+}
+.detail-panel .detail-kicker { font-family: var(--mono); font-size: 9px; letter-spacing: 1.4px; color: var(--icon); text-transform: uppercase; margin: 0 0 6px; }
+.detail-panel h3 { margin: 0 0 2px; font-family: var(--serif); font-weight: 500; font-size: 25px; color: var(--title); line-height: 1.1; }
+.detail-panel .detail-meta { font-family: var(--mono); font-size: 9.5px; letter-spacing: 1px; color: var(--dim); text-transform: uppercase; margin: 0 0 14px; }
+.detail-panel p.evidence { margin: 0 0 14px; color: var(--text); font-size: 13.5px; }
+.detail-panel .detail-icon { width: 78px; margin: 0 0 12px; display: block; }
+.status-badge { display: inline-flex; align-items: center; gap: 6px; font-family: var(--mono); font-size: 8.8px; letter-spacing: 1px; text-transform: uppercase; border: 1px solid var(--line); border-radius: 999px; padding: 4px 8px; color: var(--icon); }
+.status-badge.confirmed { color: var(--accent); border-color: rgba(176, 137, 85, 0.45); }
+.legend { margin: 14px 0 0; color: var(--dim); font-size: 11.5px; line-height: 1.6; }
+.legend b { color: var(--icon); font-weight: 600; }
+.legend .half { color: var(--accent); }
+
+/* Indices table */
+.table-wrap { margin-top: 22px; border: 1px solid var(--line-soft); border-radius: var(--radius); overflow-x: auto; background: var(--panel); }
+table.indices { width: 100%; border-collapse: collapse; min-width: 720px; }
+table.indices th {
+  text-align: left; font-family: var(--mono); font-size: 9px; letter-spacing: 1.3px; text-transform: uppercase;
+  color: var(--icon); font-weight: 600; padding: 12px 14px; border-bottom: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.015);
+}
+table.indices td { padding: 12px 14px; border-bottom: 1px solid var(--line-soft); vertical-align: top; font-size: 13.5px; }
+table.indices tr:last-child td { border-bottom: 0; }
+table.indices tbody tr { cursor: pointer; }
+table.indices tbody tr:hover td { background: rgba(176, 137, 85, 0.055); }
+table.indices tbody tr.active td { background: rgba(176, 137, 85, 0.09); }
+table.indices td.idx { font-family: var(--mono); font-size: 10px; color: var(--accent); letter-spacing: 1px; width: 58px; }
+table.indices td.disc { font-family: var(--mono); font-size: 10px; letter-spacing: 1px; color: var(--title); text-transform: uppercase; white-space: nowrap; }
+table.indices td.status { font-family: var(--mono); font-size: 9.5px; letter-spacing: 0.6px; color: var(--icon); white-space: nowrap; }
+table.indices td.status .half { color: var(--accent); }
+table.indices tr[hidden] { display: none; }
+
+/* Telemetry */
+.telemetry-bar { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 0 0 14px; }
+.pill { display: inline-flex; align-items: center; gap: 7px; border: 1px solid var(--line); border-radius: 999px; padding: 5px 10px; font-family: var(--mono); font-size: 9.5px; letter-spacing: 0.8px; text-transform: uppercase; color: var(--text); background: var(--bg-soft); }
+.pill .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--icon); display: inline-block; }
+.pill.live .dot { background: var(--ok); box-shadow: 0 0 0 4px rgba(198, 161, 91, 0.16); }
+.pill.embedded .dot { background: var(--accent); }
+.pill.warn .dot { background: var(--warn); }
+.pill.idle .dot { background: var(--dim); }
+.auto-toggle { display: inline-flex; align-items: center; gap: 7px; font-family: var(--mono); font-size: 9.5px; letter-spacing: 0.8px; text-transform: uppercase; color: var(--muted); cursor: pointer; }
+.auto-toggle input { accent-color: var(--accent); }
+.refresh-note { margin: 0 0 16px; font-size: 12px; color: var(--muted); border-left: 2px solid var(--line); padding-left: 10px; min-height: 18px; }
+.refresh-note.warn { border-left-color: var(--warn); color: #E2B4A0; }
+.refresh-note.ok { border-left-color: var(--ok); color: #D8C9A4; }
+
+.plate-frame { border: 1px solid var(--line-soft); border-radius: var(--radius); overflow: hidden; background: #14130F; margin-bottom: 18px; }
+.plate-frame img { display: block; width: 100%; height: auto; }
+
+.summary-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 18px; }
+.summary-card { border: 1px solid var(--line-soft); border-radius: var(--radius); padding: 14px 15px; background: linear-gradient(180deg, var(--panel-2), var(--panel)); position: relative; overflow: hidden; }
+.summary-card::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 2px; background: var(--line); }
+.summary-card.ok::before { background: var(--ok); }
+.summary-card.warn::before { background: var(--warn); }
+.summary-card .lbl { font-family: var(--mono); font-size: 8.8px; letter-spacing: 1.2px; text-transform: uppercase; color: var(--icon); margin: 0 0 8px; display: flex; align-items: center; gap: 7px; }
+.summary-card .lbl .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--dim); margin-left: auto; }
+.summary-card.ok .lbl .dot { background: var(--ok); animation: pulse-dot 2.8s ease-in-out infinite; }
+.summary-card.warn .lbl .dot { background: var(--warn); animation: pulse-dot 2.8s ease-in-out infinite; }
+.summary-card .val { font-family: var(--mono); font-size: 21px; font-weight: 700; color: var(--title); margin: 0 0 4px; line-height: 1.15; overflow-wrap: anywhere; }
+.summary-card .sub { font-size: 11px; color: var(--muted); margin: 0; overflow-wrap: anywhere; }
+
+.projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.project { border: 1px solid var(--line); border-radius: var(--radius); background: linear-gradient(180deg, var(--panel-2), var(--panel)); padding: 18px; display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.project-head { display: flex; align-items: flex-start; gap: 10px; flex-wrap: wrap; }
+.project-head h3 { margin: 0; font-family: var(--serif); font-weight: 500; font-size: 25px; color: var(--title); line-height: 1.1; }
+.project-head .repo-link { font-family: var(--mono); font-size: 10px; letter-spacing: 0.5px; color: var(--muted); display: block; margin-top: 4px; overflow-wrap: anywhere; }
+.badges { margin-left: auto; display: flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
+.badge { font-family: var(--mono); font-size: 8.6px; letter-spacing: 0.9px; text-transform: uppercase; padding: 4px 7px; border-radius: 5px; border: 1px solid var(--line); color: var(--muted); white-space: nowrap; }
+.badge.ok { color: var(--ok); border-color: rgba(198, 161, 91, 0.45); background: rgba(198, 161, 91, 0.08); }
+.badge.warn { color: #E8B7A5; border-color: rgba(196, 106, 85, 0.55); background: rgba(196, 106, 85, 0.10); }
+.badge.idle { color: var(--dim); }
+.project-desc { margin: -4px 0 0; font-size: 12.5px; color: var(--muted); }
+.stat-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.stat { border: 1px solid var(--line-soft); border-radius: 7px; padding: 8px 9px; background: rgba(18, 17, 14, 0.45); min-width: 0; }
+.stat .k { font-family: var(--mono); font-size: 8px; letter-spacing: 1px; color: var(--dim); text-transform: uppercase; margin: 0 0 3px; }
+.stat .v { font-family: var(--mono); font-size: 14px; color: var(--title); font-weight: 700; margin: 0; overflow-wrap: anywhere; }
+.stat .v.ok { color: var(--ok); }
+.stat .v.warn { color: #E8B7A5; }
+.stat .v.idle { color: var(--dim); }
+.block { border-top: 1px solid var(--line-soft); padding-top: 12px; }
+.block-title { font-family: var(--mono); font-size: 8.8px; letter-spacing: 1.2px; color: var(--icon); text-transform: uppercase; margin: 0 0 8px; }
+.lang-row { display: grid; grid-template-columns: 92px minmax(0, 1fr) 52px; align-items: center; gap: 8px; margin: 5px 0; font-family: var(--mono); font-size: 9.5px; color: var(--text); }
+.lang-row .bar { height: 5px; border-radius: 99px; background: #2A251D; overflow: hidden; }
+.lang-row .bar i { display: block; height: 100%; background: linear-gradient(90deg, var(--icon), var(--accent)); border-radius: 99px; }
+.lang-row .pct { text-align: right; color: var(--muted); }
+.check-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.check-list li { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 12px; }
+.check-list .code { font-family: var(--mono); font-size: 10px; color: var(--title); }
+.check-list .when { font-family: var(--mono); font-size: 9px; color: var(--dim); margin-left: auto; }
+.small-note { font-size: 12px; color: var(--muted); margin: 0; }
+.small-note a { overflow-wrap: anywhere; }
+details.raw { border-top: 1px solid var(--line-soft); padding-top: 11px; }
+details.raw summary { cursor: pointer; font-family: var(--mono); font-size: 9px; letter-spacing: 1.1px; text-transform: uppercase; color: var(--muted); }
+details.raw summary:hover { color: var(--title); }
+details.raw pre { margin: 10px 0 0; padding: 11px; border: 1px solid var(--line-soft); border-radius: 7px; background: #0F0E0B; color: #C9C2B4; font-family: var(--mono); font-size: 10px; line-height: 1.5; overflow: auto; max-height: 300px; }
+
+.exhibit-foot { margin-top: 42px; border-top: 1px solid var(--line-soft); padding: 20px 0 46px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-family: var(--mono); font-size: 9.5px; letter-spacing: 0.8px; color: var(--dim); text-transform: uppercase; }
+.exhibit-foot a { color: var(--muted); }
+.exhibit-foot a:hover { color: var(--accent); }
+
+@keyframes pulse-dot { 0%, 100% { opacity: .4; } 50% { opacity: 1; } }
+
+@media (max-width: 920px) {
+  .hero { grid-template-columns: 1fr; gap: 22px; padding-top: 38px; }
+  .matrix-layout { grid-template-columns: 1fr; }
+  .detail-panel { position: static; }
+  .territory { grid-template-columns: 132px minmax(0, 1fr); }
+  .object-plate img { max-width: 92px; }
+  .projects { grid-template-columns: 1fr; }
+  .summary-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .section-meta { margin-left: 0; text-align: left; }
+}
+@media (max-width: 560px) {
+  .wrap { width: min(1120px, calc(100% - 26px)); }
+  .summary-grid { grid-template-columns: 1fr; }
+  .stat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hero-actions .btn { flex: 1 1 auto; justify-content: center; }
+  .nav { margin-left: 0; width: 100%; }
+  .territory { grid-template-columns: 1fr; }
+  .object-plate { flex-direction: row; justify-content: flex-start; padding: 12px 14px; }
+  .object-plate img { max-width: 48px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <span class="brand-mark">The Archaeology of Intelligence</span>
+      <span class="brand-sub">// Exhibit</span>
+    </a>
+    <nav class="nav" aria-label="Exhibit sections">
+      <a href="#territory">01 // Domains</a>
+      <a href="#matrix">02 // Matrix</a>
+      <a href="#telemetry">03 // Telemetry</a>
+      <a class="nav-cta" href="https://github.com/shaikimthiyas" target="_blank" rel="noopener">GitHub Profile &#8599;</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div>
+        <p class="eyebrow">Field Record · Gilded Stone</p>
+        <h1 id="hero-title">Verified tools.<br><em>Live</em> engineering evidence.</h1>
+        <p class="hero-copy">This exhibit shows four engineering domains as a sideways record, an Engineer's Chessboard of verified tool marks, and project telemetry as live data. Every value comes from the audited source code, the GitHub API, or a configured health endpoint. Unverified tools are left out.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#matrix">Open the matrix</a>
+          <a class="btn" href="#telemetry">Open live telemetry</a>
+        </div>
+      </div>
+      <aside class="hero-note" aria-label="Exhibit facts">
+        <dl>
+          <dt>Indices</dt><dd id="hero-indices">5</dd>
+          <dt>Tools</dt><dd id="hero-tools">26</dd>
+          <dt>Snapshot</dt><dd id="hero-snapshot">Loading…</dd>
+          <dt>Schema</dt><dd>v1</dd>
+          <dt>Sync</dt><dd>2× daily / Actions</dd>
+        </dl>
+      </aside>
+    </section>
+
+    <hr class="rule">
+
+    <section id="territory" aria-labelledby="territory-title">
+      <div class="section-head">
+        <div>
+          <p class="section-kicker">01 // Engineering Domains</p>
+          <h2 class="section-title" id="territory-title">The Working Territory</h2>
+          <p class="section-desc">Four disciplines that structure how I build and evaluate software. Swipe or scroll sideways through the record.</p>
+        </div>
+        <div class="section-meta">Object 003 · Scrutiny<br>Swipe / drag sideways &#8594;</div>
+      </div>
+
+      <div class="territory">
+        <aside class="object-plate" aria-label="Object 003, Scrutiny">
+          <img src="assets/face-fragment-tight.png" alt="Classical sculpted face fragment">
+          <span class="object-code">Object 003</span>
+          <span class="object-name">Scrutiny</span>
+        </aside>
+        <div>
+          <div class="territory-track" id="territory-track" tabindex="0" aria-label="Engineering domains, scroll sideways">
+            <article class="domain-card">
+              <span class="dc-num">01 / Domain</span>
+              <h3>Intelligence &amp; Retrieval</h3>
+              <p>Designing verifiable AI systems: retrieval, structured prompt work, and deterministic evaluation so answers stay tied to real sources.</p>
+              <p class="dc-evidence">Cambium: AI module, citation verifier, evaluation harness with a golden dataset, and pgvector storage.</p>
+              <div class="domain-tags"><span class="domain-tag">RAG</span><span class="domain-tag">Citation verifier</span><span class="domain-tag">Evaluation harness</span><span class="domain-tag">pgvector</span></div>
+            </article>
+            <article class="domain-card">
+              <span class="dc-num">02 / Domain</span>
+              <h3>Backend &amp; Platform</h3>
+              <p>Modular services, typed API contracts, asynchronous job queues, and relational data models that stay easy to reason about.</p>
+              <p class="dc-evidence">Cambium: NestJS 12, TypeORM, Redis, BullMQ. Horologium: Express, PostgreSQL, Redis, Zod.</p>
+              <div class="domain-tags"><span class="domain-tag">NestJS 12</span><span class="domain-tag">TypeORM</span><span class="domain-tag">Redis</span><span class="domain-tag">BullMQ</span><span class="domain-tag">Express</span><span class="domain-tag">PostgreSQL</span></div>
+            </article>
+            <article class="domain-card">
+              <span class="dc-num">03 / Domain</span>
+              <h3>Distributed Systems &amp; Time</h3>
+              <p>Keeping time correct at the edges: ambiguous local times, daylight-saving changes, and agreement between clock sources.</p>
+              <p class="dc-evidence">Horologium: Marzullo truechimer consensus, pure timezone and DST math, and a Go Stratum-1 NTP service.</p>
+              <div class="domain-tags"><span class="domain-tag">Marzullo consensus</span><span class="domain-tag">Timezone / DST math</span><span class="domain-tag">Go NTP</span><span class="domain-tag">WebSocket</span></div>
+            </article>
+            <article class="domain-card">
+              <span class="dc-num">04 / Domain</span>
+              <h3>Product &amp; Interface</h3>
+              <p>Clear research and scheduling interfaces with typed clients, fast builds, and honest data states.</p>
+              <p class="dc-evidence">Cambium: Next.js 16, React 19, Tailwind CSS 3. Horologium: Vite multi-page client and a small typed JavaScript SDK.</p>
+              <div class="domain-tags"><span class="domain-tag">Next.js 16</span><span class="domain-tag">React 19</span><span class="domain-tag">Tailwind CSS 3</span><span class="domain-tag">Vite</span><span class="domain-tag">TypeScript</span></div>
+            </article>
+          </div>
+          <p class="territory-hint">04 domains · scroll or swipe sideways to read all</p>
+        </div>
+      </div>
+    </section>
+
+    <hr class="rule">
+
+    <section id="matrix" aria-labelledby="matrix-title">
+      <div class="section-head">
+        <div>
+          <p class="section-kicker">02 // Technology Inventory</p>
+          <h2 class="section-title" id="matrix-title">Technology Matrix &amp; Indices</h2>
+          <p class="section-desc">Filter by index or search a tool. Select a tile to see its evidence. Real brand marks keep their original colours. <b>●</b> marks tools verified in the audited source. <b>◐</b> marks Antigravity, which the author confirmed but the audited source does not show.</p>
+        </div>
+        <div class="section-meta" id="overview-meta"></div>
+      </div>
+
+      <div class="controls">
+        <label class="search-box">
+          <span aria-hidden="true">&#8981;</span>
+          <input id="matrix-search" type="search" placeholder="Search a tool, index, or evidence…" autocomplete="off" aria-label="Search the technology matrix">
+        </label>
+        <div class="chips" id="matrix-filters" role="group" aria-label="Filter by index"></div>
+        <button class="icon-btn" id="clear-filters" type="button" hidden>Clear</button>
+      </div>
+
+      <div class="result-line">
+        <span id="matrix-count" aria-live="polite">Showing all entries</span>
+        <span>Source: audited Cambium &amp; Horologium repositories</span>
+      </div>
+
+      <div class="matrix-layout">
+        <div class="matrix-grid" id="matrix-grid"></div>
+        <aside class="detail-panel" id="tool-detail" aria-live="polite" aria-label="Selected tool evidence"></aside>
+      </div>
+
+      <div class="table-wrap">
+        <table class="indices" aria-label="Technology indices">
+          <thead>
+            <tr>
+              <th scope="col">Index</th>
+              <th scope="col">Discipline</th>
+              <th scope="col">Verified instruments &amp; tooling</th>
+              <th scope="col">Evidence status</th>
+            </tr>
+          </thead>
+          <tbody id="indices-body"></tbody>
+        </table>
+      </div>
+      <p class="legend">
+        <b>● Verified in audited source</b> &nbsp;·&nbsp; <span class="half">◐ Confirmed by the author, not found in audited source</span><br>
+        Real brand marks use original colours; Express, Socket.IO, Next.js, and GitHub use light ink for contrast. Neutral marks where no official logo exists: SQL, LLM/RAG, pgvector, BullMQ, Antigravity.
+      </p>
+    </section>
+
+    <section id="telemetry" aria-labelledby="telemetry-title">
+      <div class="section-head">
+        <div>
+          <p class="section-kicker">03 // Engineering Telemetry</p>
+          <h2 class="section-title" id="telemetry-title">Live Project Evidence</h2>
+          <p class="section-desc">Tracked commits, latest completed CI runs, repository facts, and live health checks for Cambium Research and Horologium. A failure stays visible. Missing data reads as unavailable, not as success.</p>
+        </div>
+        <div class="section-meta">Source: <a href="assets/data/engineering-data.json">engineering-data.json</a></div>
+      </div>
+
+      <div class="telemetry-bar">
+        <span class="pill embedded" id="source-pill"><span class="dot" aria-hidden="true"></span><span id="source-text">Embedded snapshot</span></span>
+        <span class="pill idle" id="snapshot-pill"><span class="dot" aria-hidden="true"></span><span id="snapshot-time">—</span></span>
+        <button class="btn" id="refresh-btn" type="button">Refresh data</button>
+        <label class="auto-toggle"><input type="checkbox" id="auto-refresh"> Auto-refresh / 5 min</label>
+      </div>
+      <p class="refresh-note" id="refresh-note" role="status" aria-live="polite"></p>
+
+      <div class="plate-frame">
+        <img src="assets/engineering-telemetry.svg" alt="Animated engineering telemetry plate: tracked projects, commits in the last 30 days, latest CI runs, and live health checks" width="1000" height="142">
+      </div>
+
+      <div class="summary-grid" id="summary-grid"></div>
+      <div class="projects" id="projects"></div>
+
+      <p class="legend">
+        Commits come from the GitHub commits API over a rolling 30-day and 12-month window. CI shows the latest completed workflow run per project. Health checks show the HTTP response at check time only. The snapshot time is the last time the data changed.
+      </p>
+    </section>
+
+    <footer class="exhibit-foot">
+      <span>The Archaeology of Intelligence / Exhibit / Schema v1</span>
+      <span><a href="https://github.com/shaikimthiyas" target="_blank" rel="noopener">github.com/shaikimthiyas</a></span>
+    </footer>
+  </div>
+</main>
+
+<script>
+/*__EXHIBIT_BOOTSTRAP__*/
+(function () {
+  "use strict";
+
+  var BOOT = window.__EXHIBIT_BOOTSTRAP__ || { icons: {}, telemetry: { projects: [] } };
+
+  var TOOLS = [
+    { slug: "typescript", label: "TypeScript", code: "L01", group: "languages", groupName: "Languages", status: "verified", evidence: "Cambium client and server (.ts / .tsx). Not used in the Horologium app." },
+    { slug: "javascript", label: "JavaScript", code: "L02", group: "languages", groupName: "Languages", status: "verified", evidence: "Horologium client and API gateway. Also used in the smaller practice repositories." },
+    { slug: "sql", label: "SQL", code: "L03", group: "languages", groupName: "Languages", status: "verified", evidence: "Cambium schema and eight SQL migrations, including the pgvector RAG schema." },
+    { slug: "go", label: "Go", code: "L04", group: "languages", groupName: "Languages", status: "verified", evidence: "Stratum-1 NTP service in Horologium (server/ntp-stratum1, four Go files)." },
+    { slug: "llm-rag", label: "LLM / RAG", code: "A01", group: "ai", groupName: "AI & Retrieval", status: "verified", evidence: "Cambium AI module, RAG engine, citation verifier, evaluation harness, and golden dataset." },
+    { slug: "pgvector", label: "pgvector", code: "A02", group: "ai", groupName: "AI & Retrieval", status: "verified", evidence: "Cambium dependency and migrations for vector storage inside PostgreSQL." },
+    { slug: "nodejs", label: "Node.js", code: "B01", group: "backend", groupName: "Backend & Data", status: "verified", evidence: "JavaScript runtime for Cambium and Horologium." },
+    { slug: "nestjs", label: "NestJS", code: "B02", group: "backend", groupName: "Backend & Data", status: "verified", evidence: "Cambium server framework (NestJS 12)." },
+    { slug: "express", label: "Express", code: "B03", group: "backend", groupName: "Backend & Data", status: "verified", evidence: "Horologium API gateway." },
+    { slug: "typeorm", label: "TypeORM", code: "B04", group: "backend", groupName: "Backend & Data", status: "verified", evidence: "Cambium data access layer." },
+    { slug: "postgresql", label: "PostgreSQL", code: "B05", group: "backend", groupName: "Backend & Data", status: "verified", evidence: "Relational database in Cambium (PostgreSQL 16, with pgvector) and Horologium (pg)." },
+    { slug: "redis", label: "Redis", code: "B06", group: "backend", groupName: "Backend & Data", status: "verified", evidence: "Cache and queue backend in both projects (ioredis in Horologium)." },
+    { slug: "bullmq", label: "BullMQ", code: "B07", group: "backend", groupName: "Backend & Data", status: "verified", evidence: "Cambium external-ingestion queues, backed by Redis." },
+    { slug: "zod", label: "Zod", code: "B08", group: "backend", groupName: "Backend & Data", status: "verified", evidence: "Request and schema validation in Cambium and Horologium." },
+    { slug: "socketio", label: "Socket.IO", code: "B09", group: "backend", groupName: "Backend & Data", status: "verified", evidence: "Live events in the Cambium server." },
+    { slug: "nextjs", label: "Next.js", code: "F01", group: "frontend", groupName: "Frontend", status: "verified", evidence: "Cambium client framework (Next.js 16)." },
+    { slug: "react", label: "React", code: "F02", group: "frontend", groupName: "Frontend", status: "verified", evidence: "Cambium client UI library (React 19)." },
+    { slug: "tailwind", label: "Tailwind CSS", code: "F03", group: "frontend", groupName: "Frontend", status: "verified", evidence: "Cambium client styling (Tailwind CSS 3)." },
+    { slug: "html5", label: "HTML5", code: "F04", group: "frontend", groupName: "Frontend", status: "verified", evidence: "Horologium multi-page client." },
+    { slug: "css3", label: "CSS3", code: "F05", group: "frontend", groupName: "Frontend", status: "verified", evidence: "Horologium multi-page client styling." },
+    { slug: "vite", label: "Vite", code: "F06", group: "frontend", groupName: "Frontend", status: "verified", evidence: "Build tool for the Horologium client." },
+    { slug: "docker", label: "Docker", code: "D01", group: "devops", groupName: "DevOps & Tooling", status: "verified", evidence: "Multi-stage builds in Cambium and Horologium, plus image builds in CI." },
+    { slug: "git", label: "Git", code: "D02", group: "devops", groupName: "DevOps & Tooling", status: "verified", evidence: "Version control for the tracked repositories." },
+    { slug: "github", label: "GitHub", code: "D03", group: "devops", groupName: "DevOps & Tooling", status: "verified", evidence: "Repository hosting, pull requests, and issues." },
+    { slug: "githubactions", label: "GitHub Actions", code: "D04", group: "devops", groupName: "DevOps & Tooling", status: "verified", evidence: "CI workflows in Cambium and Horologium; also runs this telemetry pipeline." },
+    { slug: "antigravity", label: "Antigravity", code: "D05", group: "devops", groupName: "DevOps & Tooling", status: "confirmed", evidence: "Confirmed by the author as a working tool. It was not found in the audited source code." }
+  ];
+
+  var GROUPS = [
+    { id: "languages", index: "01", name: "Languages", list: "TypeScript, JavaScript, SQL, Go", status: "verified", statusText: "Verified in source" },
+    { id: "ai", index: "02", name: "AI & Retrieval", list: "LLM / RAG modules, citation verifier, evaluation harness, pgvector", status: "verified", statusText: "Verified in source" },
+    { id: "backend", index: "03", name: "Backend & Data", list: "Node.js, NestJS 12, Express, TypeORM, PostgreSQL, Redis, BullMQ, Zod, Socket.IO", status: "verified", statusText: "Verified in source" },
+    { id: "frontend", index: "04", name: "Frontend", list: "Next.js 16, React 19, Tailwind CSS 3, HTML5, CSS3, Vite", status: "verified", statusText: "Verified in source" },
+    { id: "devops", index: "05", name: "DevOps & Tooling", list: "Docker, Git, GitHub, GitHub Actions, Antigravity", status: "mixed", statusText: "Verified in source · Antigravity is user-confirmed" }
+  ];
+
+  var state = { group: "all", query: "", selected: "typescript" };
+  var currentSource = "Embedded snapshot";
+  var currentSnapshot = BOOT.telemetry || { projects: [] };
+  var autoTimer = null;
+
+  function $(sel, root) { return (root || document).querySelector(sel); }
+  function make(tag, cls, text) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text !== undefined && text !== null) n.textContent = text;
+    return n;
+  }
+  function safeUrl(u) {
+    return (typeof u === "string" && /^https?:\/\//i.test(u)) ? u : null;
+  }
+  function link(url, text, cls) {
+    var href = safeUrl(url);
+    var a = make("a", cls || "", text);
+    if (href) {
+      a.href = href;
+      a.target = "_blank";
+      a.rel = "noopener";
+    }
+    return a;
+  }
+  function pad(n) { return String(n).padStart(2, "0"); }
+  var MONTHS = ["JAN","FEB","MAR","APR","MAY","JUN","JUL","AUG","SEP","OCT","NOV","DEC"];
+  function fmtTs(iso) {
+    if (!iso) return "UNKNOWN TIME";
+    var d = new Date(iso);
+    if (isNaN(d.getTime())) return String(iso).toUpperCase();
+    return pad(d.getUTCDate()) + " " + MONTHS[d.getUTCMonth()] + " " + d.getUTCFullYear() + " / " + pad(d.getUTCHours()) + ":" + pad(d.getUTCMinutes()) + " UTC";
+  }
+  function shorten(text, limit) {
+    limit = limit || 38;
+    text = String(text || "");
+    return text.length <= limit ? text : text.slice(0, limit - 1).replace(/\s+$/, "") + "…";
+  }
+  function num(v) { return (typeof v === "number" && isFinite(v)) ? String(v) : "—"; }
+  function isInt(v) { return typeof v === "number" && isFinite(v) && Math.floor(v) === v; }
+
+  /* ---------- Matrix ---------- */
+  function buildFilters() {
+    var wrap = $("#matrix-filters");
+    wrap.replaceChildren();
+    var all = [{ id: "all", name: "All", count: TOOLS.length }];
+    GROUPS.forEach(function (g) {
+      all.push({ id: g.id, name: g.name, count: TOOLS.filter(function (t) { return t.group === g.id; }).length });
+    });
+    all.forEach(function (f) {
+      var b = make("button", "chip");
+      b.type = "button";
+      b.setAttribute("data-group", f.id);
+      b.setAttribute("aria-pressed", state.group === f.id ? "true" : "false");
+      b.appendChild(make("span", "", f.name));
+      b.appendChild(make("span", "n", String(f.count)));
+      b.addEventListener("click", function () {
+        state.group = f.id;
+        syncFilterControls();
+        renderMatrix();
+        renderIndices();
+      });
+      wrap.appendChild(b);
+    });
+  }
+
+  function syncFilterControls() {
+    var chips = document.querySelectorAll("#matrix-filters .chip");
+    chips.forEach(function (c) { c.setAttribute("aria-pressed", c.getAttribute("data-group") === state.group ? "true" : "false"); });
+    var hasFilter = state.group !== "all" || state.query.trim() !== "";
+    $("#clear-filters").hidden = !hasFilter;
+  }
+
+  function filteredTools() {
+    var q = state.query.trim().toLowerCase();
+    return TOOLS.filter(function (t) {
+      if (state.group !== "all" && t.group !== state.group) return false;
+      if (!q) return true;
+      return (t.label + " " + t.code + " " + t.groupName + " " + t.evidence + " " + t.slug).toLowerCase().indexOf(q) !== -1;
+    });
+  }
+
+  function selectTool(slug) {
+    state.selected = slug;
+    renderMatrix();
+    renderDetail();
+  }
+
+  function renderMatrix() {
+    var grid = $("#matrix-grid");
+    var list = filteredTools();
+    grid.replaceChildren();
+    if (!list.length) {
+      grid.appendChild(make("div", "empty-state", "No tools match this filter. Clear the search or pick another index."));
+    }
+    list.forEach(function (t) {
+      var b = make("button", "tool-card");
+      b.type = "button";
+      b.setAttribute("aria-pressed", state.selected === t.slug ? "true" : "false");
+      b.setAttribute("data-tool", t.slug);
+      b.title = t.label + " — " + t.evidence;
+      var img = document.createElement("img");
+      img.src = BOOT.icons[t.slug] || "";
+      img.alt = "";
+      img.width = 52;
+      img.height = 52;
+      img.loading = "lazy";
+      b.appendChild(img);
+      b.appendChild(make("span", "tool-name", t.label));
+      b.appendChild(make("span", "tool-group", t.code + " · " + t.groupName));
+      b.addEventListener("click", function () { selectTool(t.slug); });
+      grid.appendChild(b);
+    });
+    var label = "Showing " + list.length + " of " + TOOLS.length + " entries";
+    if (state.group !== "all") {
+      var g = GROUPS.filter(function (x) { return x.id === state.group; })[0];
+      if (g) label += " in index " + g.index + " / " + g.name;
+    }
+    if (state.query.trim()) label += " for “" + state.query.trim() + "”";
+    $("#matrix-count").textContent = label;
+    syncFilterControls();
+  }
+
+  function renderDetail() {
+    var panel = $("#tool-detail");
+    var t = TOOLS.filter(function (x) { return x.slug === state.selected; })[0] || TOOLS[0];
+    panel.replaceChildren();
+    panel.appendChild(make("p", "detail-kicker", "Selected entry / " + t.code));
+    var img = document.createElement("img");
+    img.className = "detail-icon";
+    img.src = BOOT.icons[t.slug] || "";
+    img.alt = t.label + " logo";
+    img.width = 68;
+    img.height = 68;
+    panel.appendChild(img);
+    panel.appendChild(make("h3", "", t.label));
+    panel.appendChild(make("p", "detail-meta", "Index " + (GROUPS.filter(function (g) { return g.id === t.group; })[0] || {}).index + " / " + t.groupName));
+    panel.appendChild(make("p", "evidence", t.evidence));
+    var badge = make("span", "status-badge" + (t.status === "confirmed" ? " confirmed" : ""), t.status === "confirmed" ? "◐ Confirmed by author" : "● Verified in source");
+    panel.appendChild(badge);
+    var legend = make("p", "legend", "");
+    legend.appendChild(document.createTextNode("Only verified tools appear in this exhibit. "));
+    var linkEl = make("a", "", "Jump to the indices table");
+    linkEl.href = "#matrix";
+    legend.appendChild(linkEl);
+    panel.appendChild(legend);
+  }
+
+  function renderIndices() {
+    var body = $("#indices-body");
+    var q = state.query.trim().toLowerCase();
+    body.replaceChildren();
+    GROUPS.forEach(function (g) {
+      var hay = (g.index + " " + g.name + " " + g.list + " " + g.statusText).toLowerCase();
+      if (q && hay.indexOf(q) === -1) return;
+      var tr = make("tr");
+      if (state.group === g.id) tr.className = "active";
+      tr.appendChild(make("td", "idx", g.index));
+      tr.appendChild(make("td", "disc", g.name));
+      tr.appendChild(make("td", "", g.list));
+      var td = make("td", "status");
+      if (g.status === "mixed") {
+        td.appendChild(document.createTextNode("● Verified in source · "));
+        td.appendChild(make("span", "half", "◐ Antigravity user-confirmed"));
+      } else {
+        td.textContent = "● " + g.statusText;
+      }
+      tr.appendChild(td);
+      tr.title = "Click to filter the matrix by this index";
+      tr.addEventListener("click", function () {
+        state.group = g.id;
+        renderMatrix();
+        renderIndices();
+      });
+      body.appendChild(tr);
+    });
+    if (!body.children.length) {
+      var tr = make("tr");
+      var td = make("td", "", "No index matches this search.");
+      td.colSpan = 4;
+      tr.appendChild(td);
+      body.appendChild(tr);
+    }
+  }
+
+  /* ---------- Telemetry ---------- */
+  function summarize(snapshot) {
+    var projects = (snapshot && Array.isArray(snapshot.projects)) ? snapshot.projects : [];
+    var names = projects.map(function (p) { return String(p.name || p.id || "?"); });
+
+    var counts = [], truncated = false, missing = 0;
+    projects.forEach(function (p) {
+      var c = (((p || {}).commits || {}).last_30d) || {};
+      if (c.state === "ok" && isInt(c.count)) {
+        counts.push(c.count);
+        if (c.truncated) truncated = true;
+      } else {
+        missing += 1;
+      }
+    });
+    var commitsValue, commitsSub;
+    if (counts.length) {
+      var total = counts.reduce(function (a, b) { return a + b; }, 0);
+      commitsValue = String(total) + (truncated ? "+" : "");
+      commitsSub = "LAST 30 DAYS" + (missing ? " / " + missing + " UNAVAILABLE" : "");
+    } else {
+      commitsValue = "UNAVAILABLE";
+      commitsSub = "GITHUB COMMIT API";
+    }
+
+    var passed = 0, failed = 0, unknown = 0;
+    projects.forEach(function (p) {
+      var ci = (p || {}).ci || {};
+      var c = ci.state === "ok" ? ci.conclusion : null;
+      if (c === "success") passed += 1;
+      else if (["failure","cancelled","timed_out","startup_failure","action_required"].indexOf(c) !== -1) failed += 1;
+      else unknown += 1;
+    });
+    var ciValue, ciSub, ciStatus;
+    if (passed + failed === 0) {
+      ciValue = "UNAVAILABLE";
+      ciSub = "NO COMPLETED CI RUNS";
+      ciStatus = "idle";
+    } else {
+      ciValue = passed + " PASS / " + failed + " FAIL";
+      ciSub = "LATEST COMPLETED RUNS" + (unknown ? " / " + unknown + " UNKNOWN" : "");
+      ciStatus = failed ? "warn" : "ok";
+    }
+
+    var checks = [];
+    projects.forEach(function (p) { (p.health || []).forEach(function (h) { checks.push(h); }); });
+    var healthValue, healthSub, healthStatus;
+    if (checks.length) {
+      var okCount = checks.filter(function (h) { return h.state === "ok"; }).length;
+      healthValue = okCount + " / " + checks.length + " OK";
+      healthSub = "CONFIGURED ENDPOINTS";
+      healthStatus = okCount === checks.length ? "ok" : "warn";
+    } else {
+      healthValue = "NOT CONFIGURED";
+      healthSub = "NO HEALTH ENDPOINTS";
+      healthStatus = "idle";
+    }
+
+    return {
+      projectsValue: String(projects.length),
+      projectsSub: names.length ? shorten(names.join(" / "), 38) : "NO TRACKED PROJECTS",
+      projectsStatus: projects.length ? "ok" : "idle",
+      commitsValue: commitsValue, commitsSub: commitsSub,
+      commitsStatus: commitsValue !== "UNAVAILABLE" ? "ok" : "idle",
+      ciValue: ciValue, ciSub: ciSub, ciStatus: ciStatus,
+      healthValue: healthValue, healthSub: healthSub, healthStatus: healthStatus
+    };
+  }
+
+  function summaryCard(label, value, sub, status) {
+    var card = make("div", "summary-card " + status);
+    var lbl = make("p", "lbl");
+    lbl.appendChild(make("span", "", label));
+    lbl.appendChild(make("span", "dot"));
+    card.appendChild(lbl);
+    card.appendChild(make("p", "val", value));
+    card.appendChild(make("p", "sub", sub));
+    return card;
+  }
+
+  function badgeFor(kind, text) {
+    return make("span", "badge " + kind, text);
+  }
+
+  function ciState(ci) {
+    if (!ci || ci.state !== "ok") return { cls: "idle", label: "CI UNAVAILABLE" };
+    var c = ci.conclusion;
+    if (c === "success") return { cls: "ok", label: "CI PASS" };
+    if (["failure","cancelled","timed_out","startup_failure","action_required"].indexOf(c) !== -1) return { cls: "warn", label: "CI " + String(c || "FAIL").toUpperCase() };
+    return { cls: "idle", label: "CI " + String(c || "UNKNOWN").toUpperCase() };
+  }
+
+  function statBox(label, value, cls) {
+    var box = make("div", "stat");
+    box.appendChild(make("p", "k", label));
+    box.appendChild(make("p", "v " + (cls || ""), value));
+    return box;
+  }
+
+  function sectionBlock(title) {
+    var b = make("div", "block");
+    b.appendChild(make("p", "block-title", title));
+    return b;
+  }
+
+  function renderProject(p) {
+    var article = make("article", "project");
+    var repo = p.repository || {};
+    var ci = p.ci || {};
+    var langs = p.languages || {};
+    var commits = p.commits || {};
+    var c30 = commits.last_30d || {};
+    var c12 = commits.last_12m || {};
+
+    var head = make("div", "project-head");
+    var titleWrap = make("div", "");
+    titleWrap.appendChild(make("h3", "", p.name || p.id || "Project"));
+    var repoUrl = repo.url || ("https://github.com/" + (repo.full_name || ""));
+    titleWrap.appendChild(link(repoUrl, repo.full_name || "repository", "repo-link"));
+    head.appendChild(titleWrap);
+    var badges = make("div", "badges");
+    if (repo.state === "ok") {
+      badges.appendChild(badgeFor("ok", repo.primary_language || "REPO OK"));
+    } else {
+      badges.appendChild(badgeFor("idle", "REPO UNAVAILABLE"));
+    }
+    var cs = ciState(ci);
+    badges.appendChild(badgeFor(cs.cls, cs.label));
+    head.appendChild(badges);
+    article.appendChild(head);
+
+    if (repo.description) article.appendChild(make("p", "project-desc", repo.description));
+
+    var stats = make("div", "stat-grid");
+    stats.appendChild(statBox("Commits / 30d", c30.state === "ok" && isInt(c30.count) ? String(c30.count) + (c30.truncated ? "+" : "") : "UNAVAILABLE"));
+    stats.appendChild(statBox("Commits / 12m", c12.state === "ok" && isInt(c12.count) ? String(c12.count) + (c12.truncated ? "+" : "") : "UNAVAILABLE"));
+    stats.appendChild(statBox("Stars", num(repo.stars)));
+    stats.appendChild(statBox("Forks", num(repo.forks)));
+    stats.appendChild(statBox("Open issues / PRs", num(repo.open_issues_and_prs)));
+    stats.appendChild(statBox("Last push", repo.pushed_at ? fmtTs(repo.pushed_at) : "—"));
+    article.appendChild(stats);
+
+    var langBlock = sectionBlock("Languages / byte share");
+    if (langs.state === "ok" && Array.isArray(langs.top) && langs.top.length) {
+      langs.top.forEach(function (l) {
+        var row = make("div", "lang-row");
+        row.appendChild(make("span", "", l.language));
+        var bar = make("span", "bar");
+        var fill = document.createElement("i");
+        var pct = Math.max(0, Math.min(100, Number(l.share_percent) || 0));
+        fill.style.width = pct + "%";
+        bar.appendChild(fill);
+        row.appendChild(bar);
+        row.appendChild(make("span", "pct", pct.toFixed(1) + "%"));
+        langBlock.appendChild(row);
+      });
+    } else {
+      langBlock.appendChild(make("p", "small-note", "Language data unavailable." + (langs.error ? " " + langs.error : "")));
+    }
+    article.appendChild(langBlock);
+
+    var ciBlock = sectionBlock("Latest completed CI run");
+    if (ci.state === "ok") {
+      var runLine = make("p", "small-note", "");
+      runLine.appendChild(badgeFor(cs.cls, cs.label));
+      runLine.appendChild(document.createTextNode(" " + (ci.name || "Workflow")));
+      ciBlock.appendChild(runLine);
+      var meta = make("p", "small-note", [
+        ci.head_branch ? "branch " + ci.head_branch : "",
+        ci.event ? "event " + ci.event : "",
+        ci.run_updated_at ? fmtTs(ci.run_updated_at) : ""
+      ].filter(Boolean).join(" · "));
+      ciBlock.appendChild(meta);
+      if (ci.url) {
+        var runLink = link(ci.url, "Open CI run ↗", "repo-link");
+        runLink.style.display = "inline-block";
+        runLink.style.marginTop = "6px";
+        ciBlock.appendChild(runLink);
+      }
+    } else {
+      ciBlock.appendChild(make("p", "small-note", "CI data unavailable." + (ci.error ? " " + ci.error : "")));
+    }
+    article.appendChild(ciBlock);
+
+    var healthBlock = sectionBlock("Live health checks");
+    var checks = Array.isArray(p.health) ? p.health : [];
+    if (!checks.length) {
+      healthBlock.appendChild(make("p", "small-note", "No health endpoint is configured for this project."));
+    } else {
+      var ul = make("ul", "check-list");
+      checks.forEach(function (h) {
+        var li = make("li", "");
+        var ok = h.state === "ok";
+        li.appendChild(badgeFor(ok ? "ok" : "warn", ok ? "OK" : "UNAVAILABLE"));
+        li.appendChild(make("span", "code", (h.name || "Endpoint") + (h.http_status ? " · HTTP " + h.http_status : "")));
+        li.appendChild(link(h.url, "open ↗", "repo-link"));
+        li.appendChild(make("span", "when", fmtTs(h.checked_at)));
+        if (h.error) {
+          var err = make("span", "small-note", h.error);
+          err.style.flexBasis = "100%";
+          li.appendChild(err);
+        }
+        ul.appendChild(li);
+      });
+      healthBlock.appendChild(ul);
+    }
+    article.appendChild(healthBlock);
+
+    if (Array.isArray(p.related_repositories) && p.related_repositories.length) {
+      var relBlock = sectionBlock("Related repository");
+      p.related_repositories.forEach(function (full) {
+        relBlock.appendChild(link("https://github.com/" + full, full + " ↗", "repo-link"));
+      });
+      article.appendChild(relBlock);
+    }
+
+    var details = make("details", "raw");
+    details.appendChild(make("summary", "", "Raw evidence / JSON"));
+    var pre = make("pre", "", JSON.stringify(p, null, 2));
+    details.appendChild(pre);
+    article.appendChild(details);
+
+    return article;
+  }
+
+  function applySnapshot(snapshot, sourceLabel, pillClass) {
+    currentSnapshot = snapshot || { projects: [] };
+    currentSource = sourceLabel;
+    var s = summarize(currentSnapshot);
+    var grid = $("#summary-grid");
+    grid.replaceChildren();
+    grid.appendChild(summaryCard("01 / Tracked projects", s.projectsValue, s.projectsSub, s.projectsStatus));
+    grid.appendChild(summaryCard("02 / Commits / 30d", s.commitsValue, s.commitsSub, s.commitsStatus));
+    grid.appendChild(summaryCard("03 / CI latest completed", s.ciValue, s.ciSub, s.ciStatus));
+    grid.appendChild(summaryCard("04 / Live checks", s.healthValue, s.healthSub, s.healthStatus));
+
+    var wrap = $("#projects");
+    wrap.replaceChildren();
+    var projects = Array.isArray(currentSnapshot.projects) ? currentSnapshot.projects : [];
+    if (!projects.length) {
+      wrap.appendChild(make("div", "empty-state", "No tracked projects in this snapshot."));
+    } else {
+      projects.forEach(function (p) { wrap.appendChild(renderProject(p)); });
+    }
+
+    var stamp = fmtTs(currentSnapshot.generated_at);
+    $("#snapshot-time").textContent = "Snapshot " + stamp;
+    $("#hero-snapshot").textContent = stamp;
+    var pill = $("#source-pill");
+    pill.className = "pill " + (pillClass || "embedded");
+    $("#source-text").textContent = sourceLabel;
+    $("#source-pill").setAttribute("aria-label", sourceLabel + " · snapshot " + stamp);
+  }
+
+  function setNote(text, kind) {
+    var note = $("#refresh-note");
+    note.textContent = text;
+    note.className = "refresh-note" + (kind ? " " + kind : "");
+  }
+
+  function isLocalPreview() {
+    return location.protocol === "file:" || location.hostname === "localhost" || location.hostname === "127.0.0.1" || location.hostname === "";
+  }
+
+  function refreshData(manual) {
+    var btn = $("#refresh-btn");
+    var oldLabel = btn.textContent;
+    btn.disabled = true;
+    btn.textContent = "Refreshing…";
+    var url = "assets/data/engineering-data.json?t=" + Date.now();
+    fetch(url, { cache: "no-store" })
+      .then(function (res) {
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        return res.json();
+      })
+      .then(function (snap) {
+        if (!snap || !Array.isArray(snap.projects)) throw new Error("unexpected data shape");
+        applySnapshot(snap, "Live data loaded", "live");
+        setNote("Data refreshed from assets/data/engineering-data.json at " + new Date().toISOString().replace(/\.\d+Z$/, "Z") + ".", "ok");
+      })
+      .catch(function (err) {
+        if (isLocalPreview()) {
+          setNote("Local preview: showing the embedded snapshot. Refresh from assets/data/engineering-data.json works on the published GitHub Pages site.", "idle");
+        } else {
+          setNote("Refresh failed (" + (err && err.message ? err.message : "network error") + "). Still showing the " + currentSource.toLowerCase() + ".", "warn");
+        }
+      })
+      .finally(function () {
+        btn.disabled = false;
+        btn.textContent = oldLabel || "Refresh data";
+        if (manual) btn.blur();
+      });
+  }
+
+  function setupAutoRefresh() {
+    var box = $("#auto-refresh");
+    box.addEventListener("change", function () {
+      if (autoTimer) { clearInterval(autoTimer); autoTimer = null; }
+      if (box.checked) {
+        autoTimer = setInterval(function () { refreshData(false); }, 5 * 60 * 1000);
+        setNote("Auto-refresh is on. The page will re-read the telemetry JSON every 5 minutes.", "idle");
+      } else {
+        setNote("Auto-refresh is off.", "idle");
+      }
+    });
+  }
+
+  /* ---------- Init ---------- */
+  $("#hero-indices").textContent = String(GROUPS.length);
+  $("#hero-tools").textContent = String(TOOLS.length);
+  $("#overview-meta").textContent = GROUPS.length + " indices · " + TOOLS.length + " tools · " + (TOOLS.filter(function (t) { return t.status === "verified"; }).length) + " verified in source";
+
+  buildFilters();
+  renderMatrix();
+  renderDetail();
+  renderIndices();
+
+  applySnapshot(currentSnapshot, "Embedded snapshot", "embedded");
+  setNote("Showing the embedded telemetry snapshot. Use Refresh data to re-read the live JSON.", "idle");
+  $("#refresh-btn").addEventListener("click", function () { refreshData(true); });
+  setupAutoRefresh();
+
+  $("#matrix-search").addEventListener("input", function (e) {
+    state.query = e.target.value || "";
+    renderMatrix();
+    renderIndices();
+  });
+  $("#clear-filters").addEventListener("click", function () {
+    state.group = "all";
+    state.query = "";
+    $("#matrix-search").value = "";
+    renderMatrix();
+    renderIndices();
+  });
+
+  if (!isLocalPreview()) refreshData(false);
+})();
+</script>
+</body>
+</html>

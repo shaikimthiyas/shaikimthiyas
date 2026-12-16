@@ -1,0 +1,64 @@
+name: Deploy Interactive Exhibit
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'site/**'
+      - 'assets/matrix/**'
+      - 'assets/data/engineering-data.json'
+      - 'assets/engineering-telemetry.svg'
+      - '.github/scripts/build_exhibit.py'
+      - '.github/workflows/pages.yml'
+  schedule:
+    # After the telemetry and card jobs, twice per day.
+    - cron: '47 6,18 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Build exhibit page
+        run: python .github/scripts/build_exhibit.py --out _site/index.html
+
+      - name: Copy telemetry data into the site
+        run: |
+          mkdir -p _site/assets/data
+          cp assets/data/engineering-data.json _site/assets/data/engineering-data.json
+          cp assets/engineering-telemetry.svg _site/assets/engineering-telemetry.svg
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

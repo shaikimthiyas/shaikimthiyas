@@ -1,0 +1,210 @@
+"""Unit tests for the profile telemetry collector and SVG renderer."""
+
+import importlib.util
+import json
+import unittest
+import xml.etree.ElementTree as ET
+from datetime import datetime, timezone
+from pathlib import Path
+
+SCRIPT_PATH = Path(__file__).resolve().parents[1] / ".github" / "scripts" / "update_telemetry.py"
+spec = importlib.util.spec_from_file_location("update_telemetry", SCRIPT_PATH)
+telemetry = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(telemetry)
+
+
+def make_fetcher(fail=False):
+    def fetcher(url, token=None, timeout=10):
+        if fail:
+            return None, "HTTP 503 for test: service unavailable"
+        if url.endswith("/repos/shaikimthiyas/cambium-research"):
+            return {
+                "description": "Cambium test repo",
+                "pushed_at": "2026-12-15T10:00:00Z",
+                "created_at": "2026-11-12T06:28:01Z",
+                "default_branch": "main",
+                "language": "TypeScript",
+                "stargazers_count": 1,
+                "forks_count": 0,
+                "open_issues_count": 2,
+            }, None
+        if url.endswith("/repos/shaikimthiyas/horologium"):
+            return {
+                "description": "Horologium test repo",
+                "pushed_at": "2026-11-10T09:05:48Z",
+                "created_at": "2025-05-05T05:15:44Z",
+                "default_branch": "main",
+                "language": "HTML",
+                "stargazers_count": 0,
+                "forks_count": 0,
+                "open_issues_count": 0,
+            }, None
+        if url.endswith("/languages"):
+            if "cambium" in url:
+                return {"TypeScript": 800, "CSS": 200}, None
+            return {"JavaScript": 900, "HTML": 100}, None
+        if "/actions/runs" in url:
+            if "cambium" in url:
+                return {"workflow_runs": [{
+                    "name": "Cambium CI",
+                    "conclusion": "failure",
+                    "status": "completed",
+                    "event": "push",
+                    "head_branch": "main",
+                    "updated_at": "2026-12-15T15:10:00Z",
+                    "html_url": "https://example.test/run/1",
+                }]}, None
+            return {"workflow_runs": [{
+                "name": "Horologium CI",
+                "conclusion": "success",
+                "status": "completed",
+                "event": "push",
+                "head_branch": "main",
+                "updated_at": "2026-11-10T09:10:00Z",
+                "html_url": "https://example.test/run/2",
+            }]}, None
+        if "/commits?" in url:
+            return [{"sha": "a"}, {"sha": "b"}, {"sha": "c"}], None
+        return None, "Unexpected test URL: " + url
+    return fetcher
+
+
+def make_status_getter(ok=True):
+    def getter(url, timeout=10):
+        if ok:
+            return 200, None
+        return None, "TimeoutError: timed out"
+    return getter
+
+
+NOW = datetime(2026, 12, 15, 16, 0, 0, tzinfo=timezone.utc)
+
+
+class TelemetryTests(unittest.TestCase):
+    def test_build_snapshot_parses_valid_data(self):
+        snapshot = telemetry.build_snapshot(
+            now=NOW,
+            json_get=make_fetcher(),
+            status_get=make_status_getter(ok=True),
+        )
+        self.assertEqual(snapshot["schema_version"], 1)
+        self.assertEqual(snapshot["generated_at"], "2026-12-15T16:00:00Z")
+        self.assertEqual(len(snapshot["projects"]), 2)
+
+        cambium = snapshot["projects"][0]
+        self.assertEqual(cambium["repository"]["state"], "ok")
+        self.assertEqual(cambium["repository"]["primary_language"], "TypeScript")
+        self.assertEqual(cambium["languages"]["top"][0]["language"], "TypeScript")
+        self.assertEqual(cambium["languages"]["top"][0]["share_percent"], 80.0)
+        self.assertEqual(cambium["commits"]["last_30d"]["count"], 3)
+        self.assertEqual(cambium["ci"]["conclusion"], "failure")
+        self.assertTrue(all(h["state"] == "ok" for h in cambium["health"]))
+
+        horologium = snapshot["projects"][1]
+        self.assertEqual(horologium["ci"]["conclusion"], "success")
+        self.assertEqual(horologium["health"], [])
+
+    def test_unavailable_sources_do_not_crash_or_show_success(self):
+        snapshot = telemetry.build_snapshot(
+            now=NOW,
+            json_get=make_fetcher(fail=True),
+            status_get=make_status_getter(ok=False),
+        )
+        for project in snapshot["projects"]:
+            self.assertEqual(project["repository"]["state"], "unavailable")
+            self.assertIsNone(project["repository"]["description"])
+            self.assertEqual(project["commits"]["last_30d"]["state"], "unavailable")
+            self.assertEqual(project["commits"]["last_12m"]["state"], "unavailable")
+            self.assertEqual(project["ci"]["state"], "unavailable")
+        self.assertTrue(all(h["state"] == "unavailable" for h in snapshot["projects"][0]["health"]))
+
+        svg = telemetry.render_svg(snapshot)
+        self.assertIn("UNAVAILABLE", svg)
+        self.assertNotIn("PASS /", svg)
+        self.assertIn("0 / 2 OK", svg)
+        summary = telemetry.summarize(snapshot)
+        self.assertEqual(summary["ci_status"], "idle")
+        self.assertEqual(summary["health_status"], "warn")
+
+    def test_same_state_ignores_timestamps(self):
+        first = telemetry.build_snapshot(
+            now=NOW,
+            json_get=make_fetcher(),
+            status_get=make_status_getter(ok=True),
+        )
+        later = telemetry.build_snapshot(
+            now=datetime(2026, 12, 16, 16, 0, 0, tzinfo=timezone.utc),
+            json_get=make_fetcher(),
+            status_get=make_status_getter(ok=True),
+        )
+        self.assertTrue(telemetry.same_telemetry_state(first, later))
+
+        later["projects"][0]["commits"]["last_30d"]["count"] = 4
+        self.assertFalse(telemetry.same_telemetry_state(first, later))
+
+    def test_render_svg_is_deterministic_and_valid_looking(self):
+        snapshot = telemetry.build_snapshot(
+            now=NOW,
+            json_get=make_fetcher(),
+            status_get=make_status_getter(ok=True),
+        )
+        first = telemetry.render_svg(snapshot)
+        second = telemetry.render_svg(snapshot)
+        self.assertEqual(first, second)
+        self.assertTrue(first.startswith('<svg xmlns="http://www.w3.org/2000/svg"'))
+        self.assertIn('viewBox="0 0 1000 160"', first)
+        self.assertIn("1 PASS / 1 FAIL", first)
+        self.assertIn("2 / 2 OK", first)
+        self.assertIn("LAST UPDATED 15 DEC 2026 / 16:00 UTC", first)
+        self.assertIn('fill="#141518"', first)
+        self.assertIn('#B9C3CC', first)
+        self.assertNotIn('#C6A15B', first)
+        self.assertIn("@keyframes pulse", first)
+        self.assertIn("prefers-reduced-motion", first)
+        self.assertIn('class="scan"', first)
+        self.assertIn("05 / LAST SYNC", first)
+        self.assertIn("SILVER STONE PLATE", first)
+        ET.fromstring(first)
+        self.assertNotIn("98 PASSING", first)
+        self.assertNotIn("21 SUITES", first)
+        self.assertNotIn("PASSING (100%)", first)
+
+    def test_svg_escapes_xml_text(self):
+        snapshot = telemetry.build_snapshot(
+            now=NOW,
+            json_get=make_fetcher(),
+            status_get=make_status_getter(ok=True),
+        )
+        snapshot["projects"][0]["name"] = '<script>&"bad"'
+        svg = telemetry.render_svg(snapshot)
+        self.assertNotIn("<script>", svg)
+        self.assertIn("&lt;script&gt;", svg)
+
+    def test_token_is_redacted_from_errors_and_output(self):
+        token = "supersecret-token-value"
+
+        def failing_fetcher(url, token=None, timeout=10):
+            return None, "request failed with token supersecret-token-value"
+
+        snapshot = telemetry.build_snapshot(
+            now=NOW,
+            token=token,
+            json_get=failing_fetcher,
+            status_get=make_status_getter(ok=False),
+        )
+        self.assertNotIn(token, json.dumps(snapshot))
+        self.assertNotIn(token, telemetry.render_svg(snapshot))
+        self.assertEqual(
+            telemetry.sanitize_error("bad supersecret-token-value", token),
+            "bad [redacted]",
+        )
+
+    def test_summarize_handles_missing_projects(self):
+        snapshot = {"schema_version": 1, "generated_at": "2026-12-15T16:00:00Z", "projects": []}
+        rendered = telemetry.render_svg(snapshot)
+        self.assertIn("NO TRACKED PROJECTS", rendered)
+        self.assertIn("NOT CONFIGURED", rendered)
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="160" viewBox="0 0 1000 160" role="img" aria-label="Engineering telemetry: 2 tracked projects, 140 commits in the last 30 days, 1 PASS / 1 FAIL latest CI, 1 / 2 OK live checks. Last updated 16 DEC 2026 / 05:28 UTC.">
+  <title>Engineering Telemetry</title>
+  <defs>
+    <style>
+      .lbl { font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 7.8px; font-weight: 600; fill: #A9B2BA; letter-spacing: 1.05px; }
+      .val { font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 18.5px; font-weight: 700; fill: #ECEFF1; }
+      .sub { font-family: 'Inter', -apple-system, 'Segoe UI', Roboto, sans-serif; font-size: 8.8px; fill: #87909A; letter-spacing: 0.25px; }
+      .foot { font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 8.2px; fill: #737C85; letter-spacing: 0.6px; }
+      .core { transform-box: fill-box; transform-origin: center; animation: pulse 2.8s ease-in-out infinite; }
+      .ring { transform-box: fill-box; transform-origin: center; animation: ripple 2.8s ease-out infinite; }
+      .ok { color: #B9C3CC; }
+      .warn { color: #C46A55; }
+      .idle { color: #6E767E; animation: none; }
+      .scan { animation: scan 8s linear infinite; }
+      .blink { animation: blink 2.2s steps(1, end) infinite; }
+      @keyframes scan { 0% { transform: translateX(-220px); } 100% { transform: translateX(1040px); } }
+      @keyframes pulse { 0%, 100% { opacity: .45; transform: scale(.8); } 50% { opacity: 1; transform: scale(1.15); } }
+      @keyframes ripple { 0% { opacity: .55; transform: scale(.6); } 100% { opacity: 0; transform: scale(2.5); } }
+      @keyframes blink { 0%, 55% { opacity: 1; } 56%, 100% { opacity: .25; } }
+      @media (prefers-reduced-motion: reduce) { .core, .ring, .scan, .blink { animation: none; } }
+    </style>
+    <clipPath id="plate-clip"><rect width="1000" height="160" rx="5"/></clipPath>
+    <linearGradient id="scan-grad" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#D7DDE2" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#D7DDE2" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#D7DDE2" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="silver-top" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#69727B"/>
+      <stop offset=".45" stop-color="#DCE1E6"/>
+      <stop offset="1" stop-color="#7F8891"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1000" height="160" rx="5" fill="#141518"/>
+  <rect x="0.5" y="0.5" width="999" height="159" rx="4.5" fill="none" stroke="#30353B" stroke-width="1"/>
+  <g clip-path="url(#plate-clip)"><rect class="scan" x="-220" y="0" width="220" height="160" fill="url(#scan-grad)"/></g>
+  <g transform="translate(8, 8)">
+    <rect width="192" height="122" rx="5" fill="#181B1F" stroke="#2D3238" stroke-width="0.9"/>
+    <rect x="0.5" y="0.5" width="191" height="2" rx="1" fill="url(#silver-top)" opacity="0.85"/>
+    <text x="14" y="25" class="lbl">01 / TRACKED PROJECTS</text>
+    <circle class="ring ok" cx="176" cy="21" r="4" fill="none" stroke="currentColor" stroke-width="1"/><circle class="core ok" cx="176" cy="21" r="3" fill="currentColor"/>
+    <text x="14" y="61" class="val">2</text>
+    <text x="14" y="84" class="sub">Cambium Research / Horologium</text>
+    <line x1="14" y1="101" x2="178" y2="101" stroke="#252A2F" stroke-width="0.8"/>
+    <rect x="14" y="108" width="52" height="2" rx="1" fill="#3B4249"/>
+    <rect x="70" y="108" width="16" height="2" rx="1" fill="url(#silver-top)" opacity="0.9"/>
+    <rect x="90" y="108" width="6" height="2" rx="1" fill="#3B4249"/>
+  </g>
+  <g transform="translate(206, 8)">
+    <rect width="192" height="122" rx="5" fill="#181B1F" stroke="#2D3238" stroke-width="0.9"/>
+    <rect x="0.5" y="0.5" width="191" height="2" rx="1" fill="url(#silver-top)" opacity="0.85"/>
+    <text x="14" y="25" class="lbl">02 / COMMITS / 30D</text>
+    <circle class="ring ok" cx="176" cy="21" r="4" fill="none" stroke="currentColor" stroke-width="1"/><circle class="core ok" cx="176" cy="21" r="3" fill="currentColor"/>
+    <text x="14" y="61" class="val">140</text>
+    <text x="14" y="84" class="sub">LAST 30 DAYS</text>
+    <line x1="14" y1="101" x2="178" y2="101" stroke="#252A2F" stroke-width="0.8"/>
+    <rect x="14" y="108" width="52" height="2" rx="1" fill="#3B4249"/>
+    <rect x="70" y="108" width="16" height="2" rx="1" fill="url(#silver-top)" opacity="0.9"/>
+    <rect x="90" y="108" width="6" height="2" rx="1" fill="#3B4249"/>
+  </g>
+  <g transform="translate(404, 8)">
+    <rect width="192" height="122" rx="5" fill="#181B1F" stroke="#2D3238" stroke-width="0.9"/>
+    <rect x="0.5" y="0.5" width="191" height="2" rx="1" fill="url(#silver-top)" opacity="0.85"/>
+    <text x="14" y="25" class="lbl">03 / CI LATEST COMPLETED</text>
+    <circle class="ring warn" cx="176" cy="21" r="4" fill="none" stroke="currentColor" stroke-width="1"/><circle class="core warn" cx="176" cy="21" r="3" fill="currentColor"/>
+    <text x="14" y="61" class="val">1 PASS / 1 FAIL</text>
+    <text x="14" y="84" class="sub">LATEST COMPLETED RUNS</text>
+    <line x1="14" y1="101" x2="178" y2="101" stroke="#252A2F" stroke-width="0.8"/>
+    <rect x="14" y="108" width="52" height="2" rx="1" fill="#3B4249"/>
+    <rect x="70" y="108" width="16" height="2" rx="1" fill="url(#silver-top)" opacity="0.9"/>
+    <rect x="90" y="108" width="6" height="2" rx="1" fill="#3B4249"/>
+  </g>
+  <g transform="translate(602, 8)">
+    <rect width="192" height="122" rx="5" fill="#181B1F" stroke="#2D3238" stroke-width="0.9"/>
+    <rect x="0.5" y="0.5" width="191" height="2" rx="1" fill="url(#silver-top)" opacity="0.85"/>
+    <text x="14" y="25" class="lbl">04 / LIVE CHECKS</text>
+    <circle class="ring warn" cx="176" cy="21" r="4" fill="none" stroke="currentColor" stroke-width="1"/><circle class="core warn" cx="176" cy="21" r="3" fill="currentColor"/>
+    <text x="14" y="61" class="val">1 / 2 OK</text>
+    <text x="14" y="84" class="sub">CONFIGURED ENDPOINTS</text>
+    <line x1="14" y1="101" x2="178" y2="101" stroke="#252A2F" stroke-width="0.8"/>
+    <rect x="14" y="108" width="52" height="2" rx="1" fill="#3B4249"/>
+    <rect x="70" y="108" width="16" height="2" rx="1" fill="url(#silver-top)" opacity="0.9"/>
+    <rect x="90" y="108" width="6" height="2" rx="1" fill="#3B4249"/>
+  </g>
+  <g transform="translate(800, 8)">
+    <rect width="192" height="122" rx="5" fill="#181B1F" stroke="#2D3238" stroke-width="0.9"/>
+    <rect x="0.5" y="0.5" width="191" height="2" rx="1" fill="url(#silver-top)" opacity="0.85"/>
+    <text x="14" y="25" class="lbl">05 / LAST SYNC</text>
+    <circle class="ring ok" cx="176" cy="21" r="4" fill="none" stroke="currentColor" stroke-width="1"/><circle class="core ok" cx="176" cy="21" r="3" fill="currentColor"/>
+    <text x="14" y="61" class="val">16 DEC 2026</text>
+    <text x="14" y="84" class="sub">05:28 UTC / AUTO 2X DAILY</text>
+    <line x1="14" y1="101" x2="178" y2="101" stroke="#252A2F" stroke-width="0.8"/>
+    <rect x="14" y="108" width="52" height="2" rx="1" fill="#3B4249"/>
+    <rect x="70" y="108" width="16" height="2" rx="1" fill="url(#silver-top)" opacity="0.9"/>
+    <rect x="90" y="108" width="6" height="2" rx="1" fill="#3B4249"/>
+  </g>
+  <line x1="8" y1="140" x2="992" y2="140" stroke="#282D32" stroke-width="0.9" stroke-dasharray="2 8" stroke-linecap="round"/>
+  <circle class="core ok" cx="13" cy="151" r="2.2" fill="currentColor"/>
+  <text x="22" y="154" class="foot">SILVER STONE PLATE / SCHEMA V1 / LAST UPDATED 16 DEC 2026 / 05:28 UTC / SOURCE: assets/data/engineering-data.json</text>
+  <text x="992" y="154" text-anchor="end" class="foot">AUTO / 2X DAILY</text>
+</svg>

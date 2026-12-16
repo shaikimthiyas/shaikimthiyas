@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="54" viewBox="0 0 1000 54" role="presentation">
+  <title>Ancient stone balustrade rule in silver grey</title>
+  <defs>
+    <linearGradient id="rail-silver" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6F6A60"/>
+      <stop offset="0.18" stop-color="#A9A294"/>
+      <stop offset="0.5" stop-color="#E8E2D6"/>
+      <stop offset="0.82" stop-color="#A9A294"/>
+      <stop offset="1" stop-color="#6F6A60"/>
+    </linearGradient>
+    <linearGradient id="rail-stone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#EDE6D8" stop-opacity="0.85"/>
+      <stop offset="0.35" stop-color="#B9B4A8" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#6F6A60" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="baluster-silver" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7C766B"/>
+      <stop offset="0.45" stop-color="#D9D4C8"/>
+      <stop offset="1" stop-color="#7C766B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- faint shadow lines keep the rail readable on light and dark themes -->
+  <line x1="34" y1="16.2" x2="966" y2="16.2" stroke="#3F3A31" stroke-opacity="0.35" stroke-width="1"/>
+  <line x1="34" y1="44.2" x2="966" y2="44.2" stroke="#3F3A31" stroke-opacity="0.3" stroke-width="1"/>
+
+  <!-- top handrail -->
+  <rect x="30" y="11" width="940" height="4.8" rx="2" fill="url(#rail-stone)"/>
+  <line x1="38" y1="11.9" x2="962" y2="11.9" stroke="#F4EFE4" stroke-opacity="0.55" stroke-width="0.8"/>
+  <line x1="38" y1="15.2" x2="962" y2="15.2" stroke="#4A4438" stroke-opacity="0.4" stroke-width="0.8"/>
+
+  <!-- bottom plinth -->
+  <rect x="56" y="39.5" width="888" height="4" rx="1.8" fill="url(#rail-stone)"/>
+  <line x1="64" y1="40.3" x2="936" y2="40.3" stroke="#F4EFE4" stroke-opacity="0.45" stroke-width="0.7"/>
+
+  <!-- turned stone balusters, brightest at the centre and fading to the ends -->
+  <path d="M 287.8 17 H 296.2 V 19 C 299.2 20.4 299.2 23.6 295.6 25.3 C 299.6 27.2 299.4 31.8 296.2 33.8 C 297.0 35.6 297.2 37.2 297.2 39.5 H 286.8 C 286.8 37.2 287.0 35.6 287.8 33.8 C 284.6 31.8 284.4 27.2 288.4 25.3 C 284.8 23.6 284.8 20.4 287.8 19 Z" fill="url(#baluster-silver)" fill-opacity="0.36" stroke="#4A4438" stroke-opacity="0.3" stroke-width="0.55"/>
+  <path d="M 313.8 17 H 322.2 V 19 C 325.2 20.4 325.2 23.6 321.6 25.3 C 325.6 27.2 325.4 31.8 322.2 33.8 C 323.0 35.6 323.2 37.2 323.2 39.5 H 312.8 C 312.8 37.2 313.0 35.6 313.8 33.8 C 310.6 31.8 310.4 27.2 314.4 25.3 C 310.8 23.6 310.8 20.4 313.8 19 Z" fill="url(#baluster-silver)" fill-opacity="0.43" stroke="#4A4438" stroke-opacity="0.3" stroke-width="0.55"/>
+  <path d="M 339.8 17 H 348.2 V 19 C 351.2 20.4 351.2 23.6 347.6 25.3 C 351.6 27.2 351.4 31.8 348.2 33.8 C 349.0 35.6 349.2 37.2 349.2 39.5 H 338.8 C 338.8 37.2 339.0 35.6 339.8 33.8 C 336.6 31.8 336.4 27.2 340.4 25.3 C 336.8 23.6 336.8 20.4 339.8 19 Z" fill="url(#baluster-silver)" fill-opacity="0.50" stroke="#4A4438" stroke-opacity="0.3" stroke-width="0.55"/>
+  <path d="M 365.8 17 H 374.2 V 19 C 377.2 20.4 377.2 23.6 373.6 25.3 C 377.6 27.2 377.4 31.8 374.2 33.8 C 375.0 35.6 375.2 37.2 375.2 39.5 H 364.8 C 364.8 37.2 365.0 35.6 365.8 33.8 C 362.6 31.8 362.4 27.2 366.4 25.3 C 362.8 23.6 362.8 20.4 365.8 19 Z" fill="url(#baluster-silver)" fill-opacity="0.57" stroke="#4A4438" stroke-opacity="0.3" stroke-width="0.55"/>
+  <path d="M 391.8 17 H 400.2 V 19 C 403.2 20.4 403.2 23.6 399.6 25.3 C 403.6 27.2 403.4 31.8 400.2 33.8 C 401.0 35.6 401.2 37.2 401.2 39.5 H 390.8 C 390.8 37.2 391.0 35.6 391.8 33.8 C 388.6 31.8 388.4 27.2 392.4 25.3 C 388.8 23.6 388.8 20.4 391.8 19 Z" fill="url(#baluster-silver)" fill-opacity="0.64" stroke="#4A4438" stroke-opacity="0.3" stroke-width="0.55"/>
+  <path d="M 417.8 17 H 426.2 V 19 C 429.2 20.4 429.2 23.6 425.6 25.3 C 429.6 27.2 429.4 31.8 426.2 33.8 C 427.0 35.6 427.2 37.2 427.2 39.5 H 416.8 C 416.8 37.2 417.0 35.6 417.8 33.8 C 414.6 31.8 414.4 27.2 418.4 25.3 C 414.8 23.6 414.8 20.4 417.8 19 Z" fill="url(#baluster-silver)" fill-opacity="0.71" stroke="#4A4438" stroke-opacity="0.3" stroke-width="0.55"/>
+  <path d="M 443.8 17 H 452.2 V 19 C 455.2 20.4 455.2 23.6 451.6 25.3 C 455.6 27.2 455.4 31.8 452.2 33.8 C 453.0 35.6 453.2 37.2 453.2 39.5 H 442.8 C 442.8 37.2 443.0 35.6 443.8 33.8 C 440.6 31.8 440.4 27.2 444.4 25.3 C 440.8 23.6 440.8 20.4 443.8 19 Z" fill="url(#baluster-silver)" fill-opacity="0.78" stroke="#4A4438" stroke-opacity="0.3" stroke-width="0.55"/>
+  <path d="M 469.8 17 H 478.2 V 19 C 481.2 20.4 481.2 23.6 477.6 25.3 C 481.6 27.2 481.4 31.8 478.2 33.8 C 479.0 35.6 479.2 37.2 479.2 39.5 H 468.8 C 468.8 37.2 469.0 35.6 469.8 33.8 C 466.6 31.8 466.4 27.2 470.4 25.3 C 466.8 23.6 466.8 20.4 469.8 19 Z" fill="url(#baluster-silver)" fill-opacity="0.85" stroke="#4A4438" stroke-opacity="0.3" stroke-width="0.55"/>
+  <path d="M 495.8 17 H 504.2 V 19 C 507.2 20.4 507.2 23.6 503.6 25.3 C 507.6 27.2 507.4 31.8 504.2 33.8 C 505.0 35.6 505.2 37.2 505.2 39.5 H 494.8 C 494.8 37.2 495.0 35.6 495.8 33.8 C 492.6 31.8 492.4 27.2 496.4 25.3 C 492.8 23.6 492.8 20.4 495.8 19 Z" fill="url(#baluster-silver)" fill-opacity="0.92" stroke="#4A4438" stroke-opacity="0.3" stroke-width="0.55"/>
+  <path d="M 521.8 17 H 530.2 V 19 C 533.2 20.4 533.2 23.6 529.6 25.3 C 533.6 27.2 533.4 31.8 530.2 33.8 C 531.0 35.6 531.2 37.2 531.2 39.5 H 520.8 C 520.8 37.2 521.0 35.6 521.8 33.8 C 518.6 31.8 518.4 27.2 522.4 25.3 C 518.8 23.6 518.8 20.4 521.8 19 Z" fill="url(#baluster-silver)" fill-opacity="0.85" stroke="#4A4438" stroke-opacity="0.3" stroke-width="0.55"/>
+  <path d="M 547.8 17 H 556.2 V 19 C 559.2 20.4 559.2 23.6 555.6 25.3 C 559.6 27.2 559.4 31.8 556.2 33.8 C 557.0 35.6 557.2 37.2 557.2 39.5 H 546.8 C 546.8 37.2 547.0 35.6 547.8 33.8 C 544.6 31.8 544.4 27.2 548.4 25.3 C 544.8 23.6 544.8 20.4 547.8 19 Z" fill="url(#baluster-silver)" fill-opacity="0.78" stroke="#4A4438" stroke-opacity="0.3" stroke-width="0.55"/>
+  <path d="M 573.8 17 H 582.2 V 19 C 585.2 20.4 585.2 23.6 581.6 25.3 C 585.6 27.2 585.4 31.8 582.2 33.8 C 583.0 35.6 583.2 37.2 583.2 39.5 H 572.8 C 572.8 37.2 573.0 35.6 573.8 33.8 C 570.6 31.8 570.4 27.2 574.4 25.3 C 570.8 23.6 570.8 20.4 573.8 19 Z" fill="url(#baluster-silver)" fill-opacity="0.71" stroke="#4A4438" stroke-opacity="0.3" stroke-width="0.55"/>
+  <path d="M 599.8 17 H 608.2 V 19 C 611.2 20.4 611.2 23.6 607.6 25.3 C 611.6 27.2 611.4 31.8 608.2 33.8 C 609.0 35.6 609.2 37.2 609.2 39.5 H 598.8 C 598.8 37.2 599.0 35.6 599.8 33.8 C 596.6 31.8 596.4 27.2 600.4 25.3 C 596.8 23.6 596.8 20.4 599.8 19 Z" fill="url(#baluster-silver)" fill-opacity="0.64" stroke="#4A4438" stroke-opacity="0.3" stroke-width="0.55"/>
+  <path d="M 625.8 17 H 634.2 V 19 C 637.2 20.4 637.2 23.6 633.6 25.3 C 637.6 27.2 637.4 31.8 634.2 33.8 C 635.0 35.6 635.2 37.2 635.2 39.5 H 624.8 C 624.8 37.2 625.0 35.6 625.8 33.8 C 622.6 31.8 622.4 27.2 626.4 25.3 C 622.8 23.6 622.8 20.4 625.8 19 Z" fill="url(#baluster-silver)" fill-opacity="0.57" stroke="#4A4438" stroke-opacity="0.3" stroke-width="0.55"/>
+  <path d="M 651.8 17 H 660.2 V 19 C 663.2 20.4 663.2 23.6 659.6 25.3 C 663.6 27.2 663.4 31.8 660.2 33.8 C 661.0 35.6 661.2 37.2 661.2 39.5 H 650.8 C 650.8 37.2 651.0 35.6 651.8 33.8 C 648.6 31.8 648.4 27.2 652.4 25.3 C 648.8 23.6 648.8 20.4 651.8 19 Z" fill="url(#baluster-silver)" fill-opacity="0.50" stroke="#4A4438" stroke-opacity="0.3" stroke-width="0.55"/>
+  <path d="M 677.8 17 H 686.2 V 19 C 689.2 20.4 689.2 23.6 685.6 25.3 C 689.6 27.2 689.4 31.8 686.2 33.8 C 687.0 35.6 687.2 37.2 687.2 39.5 H 676.8 C 676.8 37.2 677.0 35.6 677.8 33.8 C 674.6 31.8 674.4 27.2 678.4 25.3 C 674.8 23.6 674.8 20.4 677.8 19 Z" fill="url(#baluster-silver)" fill-opacity="0.43" stroke="#4A4438" stroke-opacity="0.3" stroke-width="0.55"/>
+  <path d="M 703.8 17 H 712.2 V 19 C 715.2 20.4 715.2 23.6 711.6 25.3 C 715.6 27.2 715.4 31.8 712.2 33.8 C 713.0 35.6 713.2 37.2 713.2 39.5 H 702.8 C 702.8 37.2 703.0 35.6 703.8 33.8 C 700.6 31.8 700.4 27.2 704.4 25.3 C 700.8 23.6 700.8 20.4 703.8 19 Z" fill="url(#baluster-silver)" fill-opacity="0.36" stroke="#4A4438" stroke-opacity="0.3" stroke-width="0.55"/>
+
+  <!-- end posts -->
+  <g fill="url(#baluster-silver)" stroke="#4A4438" stroke-opacity="0.35" stroke-width="0.7">
+    <rect x="24" y="17" width="9" height="25" rx="2"/>
+    <rect x="967" y="17" width="9" height="25" rx="2"/>
+  </g>
+  <g fill="none" stroke="url(#rail-silver)" stroke-width="1">
+    <circle cx="28.5" cy="8.5" r="3.4"/>
+    <circle cx="971.5" cy="8.5" r="3.4"/>
+  </g>
+  <circle cx="28.5" cy="8.5" r="1.2" fill="#C6A15B" fill-opacity="0.8"/>
+  <circle cx="971.5" cy="8.5" r="1.2" fill="#C6A15B" fill-opacity="0.8"/>
+
+  <!-- centre finial -->
+  <path d="M500 3.5 L505.2 8 L500 12.5 L494.8 8 Z" fill="#C6A15B" fill-opacity="0.9"/>
+  <path d="M500 3.5 L505.2 8 L500 12.5 L494.8 8 Z" fill="none" stroke="#F2E8D5" stroke-opacity="0.35" stroke-width="0.5"/>
+</svg>
