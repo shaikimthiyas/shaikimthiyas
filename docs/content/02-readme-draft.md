@@ -18,7 +18,7 @@
       <p><strong>"I study connections. Then I build what they make possible."</strong></p>
       <p>Student · open to opportunities, work, and open source</p>
       <p><sub>EXPLORE</sub><br>
-      <a href="#01--about">01 // About</a> · <a href="#02--selected-projects">02 // Selected Projects</a> · <a href="#03--engineering-domains">03 // Engineering Domains</a> · <a href="#04--technology-matrix">04 // Technology Matrix</a> · <a href="#05--github-activity">05 // GitHub Activity</a> · <a href="#06--engineering-method">06 // Engineering Method</a> · <a href="#07--research--investigations">07 // Research &amp; Investigations</a> · <a href="#08--contact">08 // Contact</a> · <a href="#09--soundtrack">09 // Soundtrack</a></p>
+      <a href="#01--about">01 // About</a> · <a href="#02--selected-projects">02 // Selected Projects</a> · <a href="#03--engineering-domains">03 // Engineering Domains</a> · <a href="#04--technology-matrix">04 // Technology Matrix</a> · <a href="#05--github-activity">05 // GitHub Activity</a> · <a href="#06--engineering-method">06 // Engineering Method</a> · <a href="#07--research--investigations">07 // Research &amp; Investigations</a> · <a href="#08--contact">08 // Contact</a></p>
     </td>
     <td width="38%" align="center" valign="middle">
       <div align="center">
@@ -355,33 +355,6 @@ Five movements turn a question into code and evidence.
 <img src="assets/angel-resting-tight.png" alt="" width="145">
 </td>
 </tr>
-</table>
-
----
-
-## 09 // SOUNDTRACK
-
-*Music I work to. Live data from Spotify.*
-
-### 08.1 SOUNDTRACK LINKS
-
-*Live interactive players are on the [GitHub Pages exhibit](https://shaikimthiyas.github.io/shaikimthiyas/#soundtrack). Click the covers below to open Spotify.*
-
-<table width="100%">
-  <tr>
-    <td width="50%" align="center" valign="middle">
-      <a href="https://open.spotify.com/user/31mq4c2cktlgclqy7rdhn5bkasjm">
-        <img src="https://i.scdn.co/image/ab6775700000ee858a2663b5f41ed72375308a27" alt="" width="100%">
-      </a>
-      <p><a href="https://open.spotify.com/embed/user/31mq4c2cktlgclqy7rdhn5bkasjm">Open my Spotify profile (embedded player)</a></p>
-    </td>
-    <td width="50%" align="center" valign="middle">
-      <a href="https://open.spotify.com/playlist/6r6AAvxsvqJdn6MR3mUQ68">
-        <img src="https://image-cdn-ak.spotifycdn.com/image/ab67706c0000d72c57b8f6d7411cda65d5bde120" alt="" width="100%">
-      </a>
-      <p><a href="https://open.spotify.com/embed/playlist/6r6AAvxsvqJdn6MR3mUQ68">Open the playlist (embedded player)</a></p>
-    </td>
-  </tr>
 </table>
 
 ---
