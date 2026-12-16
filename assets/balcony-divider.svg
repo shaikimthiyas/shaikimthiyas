@@ -1,30 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="60" viewBox="0 0 1200 60" preserveAspectRatio="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90" preserveAspectRatio="none">
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#3a3f47"/>
-      <stop offset="100%" stop-color="#262B31"/>
+    <linearGradient id="stone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4a5058"/>
+      <stop offset="40%" stop-color="#3a3f47"/>
+      <stop offset="100%" stop-color="#2a2f36"/>
+    </linearGradient>
+    <linearGradient id="rail" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9aa1a9"/>
+      <stop offset="100%" stop-color="#6b727a"/>
     </linearGradient>
   </defs>
-  <rect width="1200" height="60" fill="url(#g)"/>
-  <g stroke="#8a9199" stroke-width="2" fill="none">
-    <line x1="0" y1="12" x2="1200" y2="12"/>
-    <line x1="0" y1="48" x2="1200" y2="48"/>
+  <!-- stone base -->
+  <rect x="0" y="55" width="1200" height="35" fill="url(#stone)"/>
+  <rect x="0" y="50" width="1200" height="8" fill="#33383f"/>
+  <!-- top ledge -->
+  <rect x="0" y="44" width="1200" height="6" fill="#5a6068"/>
+  <!-- railing posts -->
+  <g fill="url(#rail)">
+    <rect x="30" y="8" width="6" height="42" rx="2"/>
+    <rect x="90" y="8" width="6" height="42" rx="2"/>
+    <rect x="150" y="8" width="6" height="42" rx="2"/>
+    <rect x="210" y="8" width="6" height="42" rx="2"/>
+    <rect x="270" y="8" width="6" height="42" rx="2"/>
+    <rect x="330" y="8" width="6" height="42" rx="2"/>
+    <rect x="390" y="8" width="6" height="42" rx="2"/>
+    <rect x="450" y="8" width="6" height="42" rx="2"/>
+    <rect x="510" y="8" width="6" height="42" rx="2"/>
+    <rect x="570" y="8" width="6" height="42" rx="2"/>
+    <rect x="630" y="8" width="6" height="42" rx="2"/>
+    <rect x="690" y="8" width="6" height="42" rx="2"/>
+    <rect x="750" y="8" width="6" height="42" rx="2"/>
+    <rect x="810" y="8" width="6" height="42" rx="2"/>
+    <rect x="870" y="8" width="6" height="42" rx="2"/>
+    <rect x="930" y="8" width="6" height="42" rx="2"/>
+    <rect x="990" y="8" width="6" height="42" rx="2"/>
+    <rect x="1050" y="8" width="6" height="42" rx="2"/>
+    <rect x="1110" y="8" width="6" height="42" rx="2"/>
+    <rect x="1170" y="8" width="6" height="42" rx="2"/>
   </g>
-  <g fill="#8a9199">
-    <rect x="40" y="12" width="4" height="36"/>
-    <rect x="120" y="12" width="4" height="36"/>
-    <rect x="200" y="12" width="4" height="36"/>
-    <rect x="280" y="12" width="4" height="36"/>
-    <rect x="360" y="12" width="4" height="36"/>
-    <rect x="440" y="12" width="4" height="36"/>
-    <rect x="520" y="12" width="4" height="36"/>
-    <rect x="600" y="12" width="4" height="36"/>
-    <rect x="680" y="12" width="4" height="36"/>
-    <rect x="760" y="12" width="4" height="36"/>
-    <rect x="840" y="12" width="4" height="36"/>
-    <rect x="920" y="12" width="4" height="36"/>
-    <rect x="1000" y="12" width="4" height="36"/>
-    <rect x="1080" y="12" width="4" height="36"/>
-    <rect x="1160" y="12" width="4" height="36"/>
-  </g>
+  <!-- top rail -->
+  <rect x="0" y="4" width="1200" height="8" fill="url(#rail)" rx="2"/>
+  <!-- shadow -->
+  <rect x="0" y="54" width="1200" height="2" fill="#1a1d22" opacity="0.6"/>
 </svg>
