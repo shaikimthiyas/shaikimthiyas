@@ -13,11 +13,12 @@
     <td width="62%" valign="middle">
       <h1>SHAIK MOHAMED IMTHIYAS T</h1>
       <h3><code>f(patterns, people, systems) → solutions</code></h3>
-      <p><code>AI &amp; INTELLIGENT SYSTEMS · SOFTWARE ENGINEERING · PRODUCT THINKING</code></p>
-      <p><img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&amp;size=15&amp;duration=3500&amp;pause=900&amp;color=C6A15B&amp;center=false&amp;vCenter=true&amp;width=650&amp;lines=AI+%26+Intelligent+Systems;Software+Engineering;Backend+%26+Distributed+Systems;Product+Thinking+%26+Design" alt=""></p>
-      <p><strong>"I study connections. Then I build what they make possible."</strong></p>
-      <p>Student · open to opportunities, work, and open source</p>
-      <p><sub>EXPLORE</sub><br>
+      <p><code>AI SYSTEMS · SOFTWARE ENGINEERING · SYSTEMS THINKING</code></p>
+      <p><strong>Curiosity finds the pattern. Engineering gives it form.</strong></p>
+      <p>Engineering student exploring the connections between human behaviour, intelligent systems and the structures that make technology work.</p>
+      <p><code>OPEN TO INTERNSHIPS · COLLABORATIONS · OPEN SOURCE</code></p>
+      <hr>
+      <p><strong>EXPLORE</strong><br>
       <a href="#01--about">01 // About</a> · <a href="#02--selected-projects">02 // Selected Projects</a> · <a href="#03--engineering-domains">03 // Engineering Domains</a> · <a href="#04--technology-matrix">04 // Technology Matrix</a> · <a href="#05--github-activity">05 // GitHub Activity</a> · <a href="#06--engineering-method">06 // Engineering Method</a> · <a href="#07--research--investigations">07 // Research &amp; Investigations</a> · <a href="#08--contact">08 // Contact</a></p>
     </td>
     <td width="38%" align="center" valign="middle">
@@ -34,7 +35,13 @@
 
 ## 01 // ABOUT
 
-I build software where grounded AI, backend systems, and time data meet. Current work ships **Cambium Research** (research discovery and grant intelligence) and **Horologium** (time coordination). I care about evidence over claims, testable code, and honest limits.
+Most problems look unrelated until you find the structure connecting them.
+
+I'm drawn to those connections — between people and systems, behaviour and information, abstract ideas and working software. I look for patterns, question assumptions, build mental models, and test what survives contact with reality.
+
+That curiosity finds its way into my engineering: **Cambium Research**, exploring how knowledge becomes discovery, and **Horologium**, exploring how time becomes coordination.
+
+I don't just want to make systems work. I want to understand *why* they work, where they break, and what makes them worth building.
 
 ---
 
