@@ -23,7 +23,7 @@
     <td width="38%" align="center" valign="middle">
       <div align="center">
         <a href="#02--selected-projects">
-          <img src="assets/portrait-bust.png" alt="" align="center" width="200">
+          <img src="assets/portrait-bust.png" alt="" align="center" width="240">
         </a>
       </div>
     </td>
@@ -82,27 +82,28 @@ I build software where grounded AI, backend systems, and time data meet. Current
 
 ## 03 // ENGINEERING DOMAINS
 
-<p align="center"><img src="assets/face-fragment.png" alt="" width="120"></p>
-
 <div style="overflow-x:auto;">
-<table border="0" width="100%" style="min-width:900px;border-collapse:separate;border-spacing:6px;border:1px solid #30363d;border-radius:8px;background:#161b22;padding:4px;">
+<table border="0" width="100%" style="min-width:1000px;border-collapse:separate;border-spacing:6px;border:1px solid #30363d;border-radius:8px;background:#161b22;padding:4px;">
 <tr>
-<td width="25%" valign="top" style="border:1px solid #30363d;border-radius:6px;padding:10px;background:#161b22;">
+<td width="13%" align="center" valign="middle" style="border:1px solid #30363d;border-radius:6px;padding:10px;background:#161b22;">
+<img src="assets/face-fragment.png" alt="" width="96" style="display:block;margin:0 auto;">
+</td>
+<td width="21.75%" valign="top" style="border:1px solid #30363d;border-radius:6px;padding:10px;background:#161b22;">
 <h4>01 / INTELLIGENCE &amp; RETRIEVAL</h4>
 <p>Verifiable AI: retrieval, structured prompts, deterministic eval.</p>
 <p><kbd>RAG</kbd> <kbd>Citation verifier</kbd> <kbd>pgvector</kbd></p>
 </td>
-<td width="25%" valign="top" style="border:1px solid #30363d;border-radius:6px;padding:10px;background:#161b22;">
+<td width="21.75%" valign="top" style="border:1px solid #30363d;border-radius:6px;padding:10px;background:#161b22;">
 <h4>02 / BACKEND &amp; PLATFORM</h4>
 <p>Modular services, typed APIs, async queues, relational models.</p>
 <p><kbd>NestJS 12</kbd> <kbd>TypeORM</kbd> <kbd>Redis</kbd> <kbd>BullMQ</kbd></p>
 </td>
-<td width="25%" valign="top" style="border:1px solid #30363d;border-radius:6px;padding:10px;background:#161b22;">
+<td width="21.75%" valign="top" style="border:1px solid #30363d;border-radius:6px;padding:10px;background:#161b22;">
 <h4>03 / DISTRIBUTED SYSTEMS &amp; TIME</h4>
 <p>Time correct at the edges: ambiguous local times, DST, clock agreement.</p>
 <p><kbd>Marzullo</kbd> <kbd>TZ/DST math</kbd> <kbd>Go NTP</kbd></p>
 </td>
-<td width="25%" valign="top" style="border:1px solid #30363d;border-radius:6px;padding:10px;background:#161b22;">
+<td width="21.75%" valign="top" style="border:1px solid #30363d;border-radius:6px;padding:10px;background:#161b22;">
 <h4>04 / PRODUCT &amp; INTERFACE</h4>
 <p>Clear research and scheduling interfaces with typed clients and fast builds.</p>
 <p><kbd>Next.js 16</kbd> <kbd>React 19</kbd> <kbd>Vite</kbd></p>
@@ -138,7 +139,7 @@ I build software where grounded AI, backend systems, and time data meet. Current
         <a href="https://go.dev" style="color: #77766D; text-decoration: none;">Go</a>
       </p>
     </td>
-    <td width="33%" valign="top" align="center" bgcolor="#262B31" style="padding: 14px; border: 1px solid #30363d;">
+    <td width="33%" valign="top" align="center" bgcolor="#15181B" style="padding: 14px; border: 1px solid #30363d;">
       <p style="margin: 0 0 8px 0; font-family: 'Cinzel', Georgia, serif; font-size: 16px; color: #A27C50;">&#9813;</p>
       <p style="margin: 0 0 2px 0; font-family: 'Cinzel', Georgia, serif; font-size: 13px; color: #EDE6D8; letter-spacing: 1px;">⬛ QUEEN / INTELLIGENCE</p>
       <hr style="border: none; border-top: 1px solid #A27C50; margin: 8px 20px;">
@@ -189,7 +190,7 @@ I build software where grounded AI, backend systems, and time data meet. Current
         <a href="https://github.com/taskforcesh/bullmq" style="color: #77766D; text-decoration: none;">BullMQ</a>
       </p>
     </td>
-    <td width="33%" valign="top" align="center" bgcolor="#15181B" style="padding: 14px; border: 1px solid #30363d;">
+    <td width="33%" valign="top" align="center" bgcolor="#262B31" style="padding: 14px; border: 1px solid #30363d;">
       <p style="margin: 0 0 8px 0; font-family: 'Cinzel', Georgia, serif; font-size: 16px; color: #A27C50;">&#9816;</p>
       <p style="margin: 0 0 2px 0; font-family: 'Cinzel', Georgia, serif; font-size: 13px; color: #EDE6D8; letter-spacing: 1px;">⬜ KNIGHT / INTERFACES</p>
       <hr style="border: none; border-top: 1px solid #A27C50; margin: 8px 20px;">
