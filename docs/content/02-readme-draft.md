@@ -117,52 +117,60 @@ I build software where grounded AI, backend systems, and time data meet. Current
 
 ## 04 // TECHNOLOGY MATRIX
 
-*Verified tools only.*
-
+*Verified from source code. Concepts without official logos use neutral marks.*
 
 <table border="0" width="100%" style="border-collapse: collapse; margin: 0 auto; max-width: 1200px;">
   <tr>
-    <td width="33%" valign="top" align="center" bgcolor="#15181B" style="padding: 14px; border: 1px solid #30363d;">
-      <p style="margin: 0 0 8px 0; font-family: 'Cinzel', Georgia, serif; font-size: 16px; color: #A27C50;">&#9812;</p>
-      <p style="margin: 0 0 2px 0; font-family: 'Cinzel', Georgia, serif; font-size: 13px; color: #EDE6D8; letter-spacing: 1px;">KING / FOUNDATIONS</p>
+    <td width="33%" valign="top" align="center" style="padding: 14px 10px; border: 1px solid #30363d; border-radius: 6px; background: #161b22;">
+      <p style="margin: 0 0 4px 0; font-family: 'Cinzel', Georgia, serif; font-size: 16px; color: #A27C50;">&#9812; &nbsp; I</p>
+      <p style="margin: 0 0 2px 0; font-family: 'Cinzel', Georgia, serif; font-size: 13px; color: #EDE6D8; letter-spacing: 1px;">KING / LANGUAGES &amp; FOUNDATIONS</p>
+      <p style="margin: 0 0 6px 0; font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #9A9488;">Programming and computational foundations.</p>
       <hr style="border: none; border-top: 1px solid #A27C50; margin: 8px 20px;">
-      <p style="margin: 4px 0;">
-        <a href="https://www.typescriptlang.org" target="_blank"><img src="assets/matrix/typescript.svg" alt="" width="34" height="34"></a>
-        <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="assets/matrix/javascript.svg" alt="" width="34" height="34"></a>
-        <a href="https://en.wikipedia.org/wiki/SQL" target="_blank"><img src="assets/matrix/sql.svg" alt="" width="34" height="34"></a>
-        <a href="https://go.dev" target="_blank"><img src="assets/matrix/go.svg" alt="" width="34" height="34"></a>
+      <p style="margin: 6px 0; line-height: 1.9;">
+        <a href="https://www.python.org" target="_blank"><img src="assets/matrix/python.svg" alt="Python" width="34" height="34"></a>
+        <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="assets/matrix/javascript.svg" alt="JavaScript" width="34" height="34"></a>
+        <a href="https://www.typescriptlang.org" target="_blank"><img src="assets/matrix/typescript.svg" alt="TypeScript" width="34" height="34"></a>
+        <a href="https://en.wikipedia.org/wiki/SQL" target="_blank"><img src="assets/matrix/sql.svg" alt="SQL" width="34" height="34"></a>
+        <a href="https://go.dev" target="_blank"><img src="assets/matrix/go.svg" alt="Go" width="34" height="34"></a>
       </p>
       <p style="margin: 2px 0 0 0; font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #77766D;">
-        <a href="https://www.typescriptlang.org" style="color: #77766D; text-decoration: none;">TypeScript</a> &middot;
+        <a href="https://www.python.org" style="color: #77766D; text-decoration: none;">Python</a> &middot;
         <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" style="color: #77766D; text-decoration: none;">JavaScript</a> &middot;
+        <a href="https://www.typescriptlang.org" style="color: #77766D; text-decoration: none;">TypeScript</a> &middot;
         <a href="https://en.wikipedia.org/wiki/SQL" style="color: #77766D; text-decoration: none;">SQL</a> &middot;
         <a href="https://go.dev" style="color: #77766D; text-decoration: none;">Go</a>
       </p>
     </td>
-    <td width="33%" valign="top" align="center" bgcolor="#15181B" style="padding: 14px; border: 1px solid #30363d;">
-      <p style="margin: 0 0 8px 0; font-family: 'Cinzel', Georgia, serif; font-size: 16px; color: #A27C50;">&#9813;</p>
-      <p style="margin: 0 0 2px 0; font-family: 'Cinzel', Georgia, serif; font-size: 13px; color: #EDE6D8; letter-spacing: 1px;">⬛ QUEEN / INTELLIGENCE</p>
+    <td width="33%" valign="top" align="center" style="padding: 14px 10px; border: 1px solid #30363d; border-radius: 6px; background: #262B31;">
+      <p style="margin: 0 0 4px 0; font-family: 'Cinzel', Georgia, serif; font-size: 16px; color: #A27C50;">&#9813; &nbsp; II</p>
+      <p style="margin: 0 0 2px 0; font-family: 'Cinzel', Georgia, serif; font-size: 13px; color: #EDE6D8; letter-spacing: 1px;">QUEEN / AI &amp; INTELLIGENCE</p>
+      <p style="margin: 0 0 6px 0; font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #9A9488;">Machine learning, retrieval and grounded AI.</p>
       <hr style="border: none; border-top: 1px solid #A27C50; margin: 8px 20px;">
-      <p style="margin: 4px 0;">
-        <a href="https://openai.com" target="_blank"><img src="assets/matrix/llm-rag.svg" alt="" width="34" height="34"></a>
-        <a href="https://github.com/pgvector/pgvector" target="_blank"><img src="assets/matrix/pgvector.svg" alt="" width="34" height="34"></a>
+      <p style="margin: 6px 0; line-height: 1.9;">
+        <a href="https://github.com/shaikimthiyas/cambium-research" target="_blank"><img src="assets/matrix/llm-rag.svg" alt="LLM / RAG" width="34" height="34"></a>
+        <a href="https://github.com/pgvector/pgvector" target="_blank"><img src="assets/matrix/pgvector.svg" alt="pgvector" width="34" height="34"></a>
+        <a href="https://github.com/shaikimthiyas/cambium-research" target="_blank"><img src="assets/matrix/citation-verifier.svg" alt="Citation verifier" width="34" height="34"></a>
+        <a href="https://github.com/shaikimthiyas/cambium-research" target="_blank"><img src="assets/matrix/evaluation.svg" alt="Evaluation" width="34" height="34"></a>
       </p>
       <p style="margin: 2px 0 0 0; font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #77766D;">
-        <a href="https://openai.com" style="color: #77766D; text-decoration: none;">LLM / RAG</a> &middot;
-        <a href="https://github.com/pgvector/pgvector" style="color: #77766D; text-decoration: none;">pgvector</a>
+        <a href="https://github.com/shaikimthiyas/cambium-research" style="color: #77766D; text-decoration: none;">LLM / RAG</a> &middot;
+        <a href="https://github.com/pgvector/pgvector" style="color: #77766D; text-decoration: none;">pgvector</a> &middot;
+        <a href="https://github.com/shaikimthiyas/cambium-research" style="color: #77766D; text-decoration: none;">Citation verifier</a> &middot;
+        <a href="https://github.com/shaikimthiyas/cambium-research" style="color: #77766D; text-decoration: none;">Evaluation</a>
       </p>
     </td>
-    <td width="33%" valign="top" align="center" bgcolor="#15181B" style="padding: 14px; border: 1px solid #30363d;">
-      <p style="margin: 0 0 8px 0; font-family: 'Cinzel', Georgia, serif; font-size: 16px; color: #A27C50;">&#9814;</p>
-      <p style="margin: 0 0 2px 0; font-family: 'Cinzel', Georgia, serif; font-size: 13px; color: #EDE6D8; letter-spacing: 1px;">ROOK / BACKEND</p>
+    <td width="33%" valign="top" align="center" style="padding: 14px 10px; border: 1px solid #30363d; border-radius: 6px; background: #161b22;">
+      <p style="margin: 0 0 4px 0; font-family: 'Cinzel', Georgia, serif; font-size: 16px; color: #A27C50;">&#9814; &nbsp; III</p>
+      <p style="margin: 0 0 2px 0; font-family: 'Cinzel', Georgia, serif; font-size: 13px; color: #EDE6D8; letter-spacing: 1px;">ROOK / BACKEND &amp; API ENGINEERING</p>
+      <p style="margin: 0 0 6px 0; font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #9A9488;">Services, API contracts and communication.</p>
       <hr style="border: none; border-top: 1px solid #A27C50; margin: 8px 20px;">
-      <p style="margin: 4px 0;">
-        <a href="https://nodejs.org" target="_blank"><img src="assets/matrix/nodejs.svg" alt="" width="34" height="34"></a>
-        <a href="https://nestjs.com" target="_blank"><img src="assets/matrix/nestjs.svg" alt="" width="34" height="34"></a>
-        <a href="https://expressjs.com" target="_blank"><img src="assets/matrix/express.svg" alt="" width="34" height="34"></a>
-        <a href="https://typeorm.io" target="_blank"><img src="assets/matrix/typeorm.svg" alt="" width="34" height="34"></a>
-        <a href="https://zod.dev" target="_blank"><img src="assets/matrix/zod.svg" alt="" width="34" height="34"></a>
-        <a href="https://socket.io" target="_blank"><img src="assets/matrix/socketio.svg" alt="" width="34" height="34"></a>
+      <p style="margin: 6px 0; line-height: 1.9;">
+        <a href="https://nodejs.org" target="_blank"><img src="assets/matrix/nodejs.svg" alt="Node.js" width="34" height="34"></a>
+        <a href="https://nestjs.com" target="_blank"><img src="assets/matrix/nestjs.svg" alt="NestJS" width="34" height="34"></a>
+        <a href="https://expressjs.com" target="_blank"><img src="assets/matrix/express.svg" alt="Express" width="34" height="34"></a>
+        <a href="https://typeorm.io" target="_blank"><img src="assets/matrix/typeorm.svg" alt="TypeORM" width="34" height="34"></a>
+        <a href="https://zod.dev" target="_blank"><img src="assets/matrix/zod.svg" alt="Zod" width="34" height="34"></a>
+        <a href="https://socket.io" target="_blank"><img src="assets/matrix/socketio.svg" alt="Socket.IO" width="34" height="34"></a>
       </p>
       <p style="margin: 2px 0 0 0; font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #77766D;">
         <a href="https://nodejs.org" style="color: #77766D; text-decoration: none;">Node.js</a> &middot;
@@ -175,65 +183,79 @@ I build software where grounded AI, backend systems, and time data meet. Current
     </td>
   </tr>
   <tr>
-    <td width="33%" valign="top" align="center" bgcolor="#262B31" style="padding: 14px; border: 1px solid #30363d;">
-      <p style="margin: 0 0 8px 0; font-family: 'Cinzel', Georgia, serif; font-size: 16px; color: #A27C50;">&#9815;</p>
-      <p style="margin: 0 0 2px 0; font-family: 'Cinzel', Georgia, serif; font-size: 13px; color: #EDE6D8; letter-spacing: 1px;">BISHOP / DATA</p>
+    <td width="33%" valign="top" align="center" style="padding: 14px 10px; border: 1px solid #30363d; border-radius: 6px; background: #262B31;">
+      <p style="margin: 0 0 4px 0; font-family: 'Cinzel', Georgia, serif; font-size: 16px; color: #A27C50;">&#9815; &nbsp; IV</p>
+      <p style="margin: 0 0 2px 0; font-family: 'Cinzel', Georgia, serif; font-size: 13px; color: #EDE6D8; letter-spacing: 1px;">BISHOP / DATA &amp; STORAGE</p>
+      <p style="margin: 0 0 6px 0; font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #9A9488;">Persistence, caching, queues and data movement.</p>
       <hr style="border: none; border-top: 1px solid #A27C50; margin: 8px 20px;">
-      <p style="margin: 4px 0;">
-        <a href="https://www.postgresql.org" target="_blank"><img src="assets/matrix/postgresql.svg" alt="" width="34" height="34"></a>
-        <a href="https://redis.io" target="_blank"><img src="assets/matrix/redis.svg" alt="" width="34" height="34"></a>
-        <a href="https://github.com/taskforcesh/bullmq" target="_blank"><img src="assets/matrix/bullmq.svg" alt="" width="34" height="34"></a>
+      <p style="margin: 6px 0; line-height: 1.9;">
+        <a href="https://www.postgresql.org" target="_blank"><img src="assets/matrix/postgresql.svg" alt="PostgreSQL" width="34" height="34"></a>
+        <a href="https://redis.io" target="_blank"><img src="assets/matrix/redis.svg" alt="Redis" width="34" height="34"></a>
+        <a href="https://github.com/taskforcesh/bullmq" target="_blank"><img src="assets/matrix/bullmq.svg" alt="BullMQ" width="34" height="34"></a>
+        <a href="https://www.prisma.io" target="_blank"><img src="assets/matrix/prisma.svg" alt="Prisma" width="34" height="34"></a>
       </p>
       <p style="margin: 2px 0 0 0; font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #77766D;">
         <a href="https://www.postgresql.org" style="color: #77766D; text-decoration: none;">PostgreSQL</a> &middot;
         <a href="https://redis.io" style="color: #77766D; text-decoration: none;">Redis</a> &middot;
-        <a href="https://github.com/taskforcesh/bullmq" style="color: #77766D; text-decoration: none;">BullMQ</a>
+        <a href="https://github.com/taskforcesh/bullmq" style="color: #77766D; text-decoration: none;">BullMQ</a> &middot;
+        <a href="https://www.prisma.io" style="color: #77766D; text-decoration: none;">Prisma</a>
       </p>
     </td>
-    <td width="33%" valign="top" align="center" bgcolor="#262B31" style="padding: 14px; border: 1px solid #30363d;">
-      <p style="margin: 0 0 8px 0; font-family: 'Cinzel', Georgia, serif; font-size: 16px; color: #A27C50;">&#9816;</p>
-      <p style="margin: 0 0 2px 0; font-family: 'Cinzel', Georgia, serif; font-size: 13px; color: #EDE6D8; letter-spacing: 1px;">⬜ KNIGHT / INTERFACES</p>
+    <td width="33%" valign="top" align="center" style="padding: 14px 10px; border: 1px solid #30363d; border-radius: 6px; background: #161b22;">
+      <p style="margin: 0 0 4px 0; font-family: 'Cinzel', Georgia, serif; font-size: 16px; color: #A27C50;">&#9816; &nbsp; V</p>
+      <p style="margin: 0 0 2px 0; font-family: 'Cinzel', Georgia, serif; font-size: 13px; color: #EDE6D8; letter-spacing: 1px;">KNIGHT / FRONTEND &amp; PRODUCT</p>
+      <p style="margin: 0 0 6px 0; font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #9A9488;">Interfaces, interaction and product experience.</p>
       <hr style="border: none; border-top: 1px solid #A27C50; margin: 8px 20px;">
-      <p style="margin: 4px 0;">
-        <a href="https://nextjs.org" target="_blank"><img src="assets/matrix/nextjs.svg" alt="" width="34" height="34"></a>
-        <a href="https://react.dev" target="_blank"><img src="assets/matrix/react.svg" alt="" width="34" height="34"></a>
-        <a href="https://tailwindcss.com" target="_blank"><img src="assets/matrix/tailwind.svg" alt="" width="34" height="34"></a>
-        <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank"><img src="assets/matrix/html5.svg" alt="" width="34" height="34"></a>
-        <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank"><img src="assets/matrix/css3.svg" alt="" width="34" height="34"></a>
-        <a href="https://vitejs.dev" target="_blank"><img src="assets/matrix/vite.svg" alt="" width="34" height="34"></a>
+      <p style="margin: 6px 0; line-height: 1.9;">
+        <a href="https://nextjs.org" target="_blank"><img src="assets/matrix/nextjs.svg" alt="Next.js" width="34" height="34"></a>
+        <a href="https://react.dev" target="_blank"><img src="assets/matrix/react.svg" alt="React" width="34" height="34"></a>
+        <a href="https://vitejs.dev" target="_blank"><img src="assets/matrix/vite.svg" alt="Vite" width="34" height="34"></a>
+        <a href="https://tailwindcss.com" target="_blank"><img src="assets/matrix/tailwind.svg" alt="Tailwind CSS" width="34" height="34"></a>
+        <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank"><img src="assets/matrix/html5.svg" alt="HTML5" width="34" height="34"></a>
+        <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank"><img src="assets/matrix/css3.svg" alt="CSS3" width="34" height="34"></a>
       </p>
       <p style="margin: 2px 0 0 0; font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #77766D;">
         <a href="https://nextjs.org" style="color: #77766D; text-decoration: none;">Next.js</a> &middot;
         <a href="https://react.dev" style="color: #77766D; text-decoration: none;">React</a> &middot;
+        <a href="https://vitejs.dev" style="color: #77766D; text-decoration: none;">Vite</a> &middot;
         <a href="https://tailwindcss.com" style="color: #77766D; text-decoration: none;">Tailwind CSS</a> &middot;
         <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" style="color: #77766D; text-decoration: none;">HTML5</a> &middot;
-        <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" style="color: #77766D; text-decoration: none;">CSS3</a> &middot;
-        <a href="https://vitejs.dev" style="color: #77766D; text-decoration: none;">Vite</a>
+        <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" style="color: #77766D; text-decoration: none;">CSS3</a>
       </p>
     </td>
-    <td width="33%" valign="top" align="center" bgcolor="#262B31" style="padding: 14px; border: 1px solid #30363d;">
-      <p style="margin: 0 0 8px 0; font-family: 'Cinzel', Georgia, serif; font-size: 16px; color: #A27C50;">&#9823;</p>
-      <p style="margin: 0 0 2px 0; font-family: 'Cinzel', Georgia, serif; font-size: 13px; color: #EDE6D8; letter-spacing: 1px;">PAWN / INSTRUMENTS</p>
+    <td width="33%" valign="top" align="center" style="padding: 14px 10px; border: 1px solid #30363d; border-radius: 6px; background: #262B31;">
+      <p style="margin: 0 0 4px 0; font-family: 'Cinzel', Georgia, serif; font-size: 16px; color: #A27C50;">&#9823; &nbsp; VI</p>
+      <p style="margin: 0 0 2px 0; font-family: 'Cinzel', Georgia, serif; font-size: 13px; color: #EDE6D8; letter-spacing: 1px;">PAWN / SYSTEMS &amp; ENGINEERING TOOLS</p>
+      <p style="margin: 0 0 6px 0; font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #9A9488;">Building, testing, shipping and operating software.</p>
       <hr style="border: none; border-top: 1px solid #A27C50; margin: 8px 20px;">
-      <p style="margin: 4px 0;">
-        <a href="https://www.docker.com" target="_blank"><img src="assets/matrix/docker.svg" alt="" width="34" height="34"></a>
-        <a href="https://git-scm.com" target="_blank"><img src="assets/matrix/git.svg" alt="" width="34" height="34"></a>
-        <a href="https://github.com" target="_blank"><img src="assets/matrix/github.svg" alt="" width="34" height="34"></a>
-        <a href="https://github.com/features/actions" target="_blank"><img src="assets/matrix/githubactions.svg" alt="" width="34" height="34"></a>
-        <a href="https://github.com/shaikimthiyas" target="_blank"><img src="assets/matrix/antigravity.svg" alt="" width="34" height="34"></a>
+      <p style="margin: 6px 0; line-height: 1.9;">
+        <a href="https://www.docker.com" target="_blank"><img src="assets/matrix/docker.svg" alt="Docker" width="34" height="34"></a>
+        <a href="https://git-scm.com" target="_blank"><img src="assets/matrix/git.svg" alt="Git" width="34" height="34"></a>
+        <a href="https://github.com" target="_blank"><img src="assets/matrix/github.svg" alt="GitHub" width="34" height="34"></a>
+        <a href="https://github.com/features/actions" target="_blank"><img src="assets/matrix/githubactions.svg" alt="GitHub Actions" width="34" height="34"></a>
+        <a href="https://github.com/shaikimthiyas" target="_blank"><img src="assets/matrix/antigravity.svg" alt="Antigravity" width="34" height="34"></a>
+        <a href="https://github.com/shaikimthiyas/cambium-research/actions" target="_blank"><img src="assets/matrix/testing.svg" alt="Testing" width="34" height="34"></a>
+        <a href="https://github.com/shaikimthiyas/horologium" target="_blank"><img src="assets/matrix/ntp-dst.svg" alt="NTP / DST" width="34" height="34"></a>
       </p>
       <p style="margin: 2px 0 0 0; font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #77766D;">
         <a href="https://www.docker.com" style="color: #77766D; text-decoration: none;">Docker</a> &middot;
         <a href="https://git-scm.com" style="color: #77766D; text-decoration: none;">Git</a> &middot;
         <a href="https://github.com" style="color: #77766D; text-decoration: none;">GitHub</a> &middot;
         <a href="https://github.com/features/actions" style="color: #77766D; text-decoration: none;">GitHub Actions</a> &middot;
-        <a href="https://github.com/shaikimthiyas" style="color: #77766D; text-decoration: none;">Antigravity</a>
+        <a href="https://github.com/shaikimthiyas" style="color: #77766D; text-decoration: none;">Antigravity</a> &middot;
+        <a href="https://github.com/shaikimthiyas/cambium-research/actions" style="color: #77766D; text-decoration: none;">Testing</a> &middot;
+        <a href="https://github.com/shaikimthiyas/horologium" style="color: #77766D; text-decoration: none;">NTP / DST</a>
       </p>
     </td>
   </tr>
 </table>
 
-<p align="center"><sub>26 technologies &middot; 6 disciplines &middot; each logo is independently clickable</sub></p>
+<p align="center"><sub>32 technologies &amp; concepts &middot; 6 disciplines &middot; each icon is independently clickable</sub></p>
+
+<p align="center"><sub><strong>ENGINEERING FOUNDATIONS</strong></sub></p>
+<p align="center"><sub>Data Structures &amp; Algorithms &mdash; studying &middot; Object-Oriented Programming &mdash; working with &middot; Operating Systems &mdash; studying &middot; Database Management Systems &mdash; working with &middot; Computer Networks &mdash; working with &middot; System Design &mdash; working with &middot; Distributed Systems &mdash; working with &middot; Security &amp; Authentication &mdash; working with &middot; Software Testing &mdash; working with &middot; Observability &mdash; working with</sub></p>
+
+---
 
 ## 05 // GITHUB ACTIVITY
 
@@ -279,7 +301,7 @@ Five movements turn a question into code and evidence.
 
 <table border="0" width="100%">
   <tr>
-    <td width="20%" align="center" valign="middle"><img src="assets/hand-left.png" alt="" align="center" width="240"></td>
+    <td width="20%" align="center" valign="middle"><img src="assets/hand-left.png" alt="" align="center" width="280"></td>
     <td width="60%" valign="middle">
 <table border="0" width="100%" style="border:1px solid #30363d;border-radius:8px;background:#161b22;padding:4px;">
 <tr style="border-bottom:1px solid #30363d;">
@@ -295,7 +317,7 @@ Five movements turn a question into code and evidence.
 <tr><td style="padding:6px;">05</td><td style="padding:6px;"><strong>Calibration</strong></td><td style="padding:6px;">—</td><td style="padding:6px;">Correct the work when evidence disagrees</td></tr>
 </table>
     </td>
-    <td width="20%" align="center" valign="middle"><img src="assets/hand-right.png" alt="" align="center" width="220"></td>
+    <td width="20%" align="center" valign="middle"><img src="assets/hand-right.png" alt="" align="center" width="280"></td>
   </tr>
 </table>
 
