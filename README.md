@@ -42,7 +42,7 @@ I build software where grounded AI, backend systems, and time data meet. Current
 
 <table class="card" width="100%" style="border:1px solid #30363d;border-radius:8px;background:#161b22;padding:4px;">
 <tr>
-<td width="77%" valign="top">
+<td width="720" valign="top">
 <h3>01.1 CAMBIUM RESEARCH</h3>
 <p><em>Research opportunity discovery &amp; grant intelligence for modern scholarship.</em></p>
 <blockquote><p>"Source before answer."</p></blockquote>
@@ -53,7 +53,7 @@ I build software where grounded AI, backend systems, and time data meet. Current
 <p><strong>Live:</strong> <a href="https://cambium-research.vercel.app">Web app</a> · <a href="https://cambium-api-ufj3.onrender.com/health">API health</a><br>
 <strong>Repository:</strong> <a href="https://github.com/kalviumcommunity/S92_Imthiyas_Capstone_Cambium">Institution capstone</a> (built from scratch) · <a href="https://github.com/shaikimthiyas/cambium-research">Personal parallel repo</a> (cloned after the capstone)</p>
 </td>
-<td width="23%" align="center" valign="middle">
+<td width="160" align="center" valign="middle">
 <img src="assets/beard-fragment-tight.png" alt="" style="display:block;margin:0 auto;" width="125">
 </td>
 </tr>
@@ -61,10 +61,10 @@ I build software where grounded AI, backend systems, and time data meet. Current
 
 <table class="card" width="100%" style="border:1px solid #30363d;border-radius:8px;background:#161b22;padding:4px;">
 <tr>
-<td width="23%" align="center" valign="middle">
+<td width="160" align="center" valign="middle">
 <img src="assets/temple-ruins-tight.png" alt="" style="display:block;margin:0 auto;" width="120">
 </td>
-<td width="77%" valign="top">
+<td width="720" valign="top">
 <h3>01.2 HOROLOGIUM</h3>
 <p><em>Time zone conversion, global scheduling &amp; meeting coordination.</em></p>
 <blockquote><p>"Keep time correct at the edges."</p></blockquote>
@@ -279,7 +279,7 @@ Five movements turn a question into code and evidence.
 
 <table border="0" width="100%">
   <tr>
-    <td width="20%" align="center" valign="middle"><img src="assets/hand-left.png" alt="" align="center" width="220"></td>
+    <td width="20%" align="center" valign="middle"><img src="assets/hand-left.png" alt="" align="center" width="240"></td>
     <td width="60%" valign="middle">
 <table border="0" width="100%" style="border:1px solid #30363d;border-radius:8px;background:#161b22;padding:4px;">
 <tr style="border-bottom:1px solid #30363d;">
@@ -295,7 +295,7 @@ Five movements turn a question into code and evidence.
 <tr><td style="padding:6px;">05</td><td style="padding:6px;"><strong>Calibration</strong></td><td style="padding:6px;">—</td><td style="padding:6px;">Correct the work when evidence disagrees</td></tr>
 </table>
     </td>
-    <td width="20%" align="center" valign="middle"><img src="assets/hand-right.png" alt="" align="center" width="200"></td>
+    <td width="20%" align="center" valign="middle"><img src="assets/hand-right.png" alt="" align="center" width="220"></td>
   </tr>
 </table>
 
