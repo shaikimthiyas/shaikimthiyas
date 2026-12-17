@@ -6,7 +6,7 @@
 
 </div>
 
-<p align="center"><img src="assets/balcony-divider.svg" alt="" width="100%"></p>
+<p align="center"><img src="assets/weathered-balustrade-divider.png" alt="" width="100%"></p>
 
 <table border="0" width="100%">
   <tr>
@@ -82,14 +82,10 @@ I build software where grounded AI, backend systems, and time data meet. Current
 
 ## 03 // ENGINEERING DOMAINS
 
-<table border="0" width="100%" style="border:1px solid #30363d;border-radius:8px;background:#161b22;padding:4px;">
-<tr>
-<td width="18%" align="center" valign="middle">
-<p align="center"><img src="https://raw.githubusercontent.com/shaikimthiyas/shaikimthiyas/main/assets/face-fragment-tight.png" alt="" align="center" width="120"></p>
-</td>
-<td width="82%" valign="top">
+<p align="center"><img src="assets/face-fragment.png" alt="" width="120"></p>
+
 <div style="overflow-x:auto;">
-<table border="0" width="100%" style="min-width:900px;border-collapse:separate;border-spacing:6px;">
+<table border="0" width="100%" style="min-width:900px;border-collapse:separate;border-spacing:6px;border:1px solid #30363d;border-radius:8px;background:#161b22;padding:4px;">
 <tr>
 <td width="25%" valign="top" style="border:1px solid #30363d;border-radius:6px;padding:10px;background:#161b22;">
 <h4>01 / INTELLIGENCE &amp; RETRIEVAL</h4>
@@ -115,9 +111,6 @@ I build software where grounded AI, backend systems, and time data meet. Current
 </table>
 </div>
 <p><sub>04 domains · scroll sideways to read all</sub></p>
-</td>
-</tr>
-</table>
 
 ---
 
@@ -146,7 +139,6 @@ I build software where grounded AI, backend systems, and time data meet. Current
       </p>
     </td>
     <td width="33%" valign="top" align="center" bgcolor="#262B31" style="padding: 14px; border: 1px solid #30363d;">
-      <p align="center"><img src="assets/strip-light.svg" alt="" width="100%" height="8"></p>
       <p style="margin: 0 0 8px 0; font-family: 'Cinzel', Georgia, serif; font-size: 16px; color: #A27C50;">&#9813;</p>
       <p style="margin: 0 0 2px 0; font-family: 'Cinzel', Georgia, serif; font-size: 13px; color: #EDE6D8; letter-spacing: 1px;">⬛ QUEEN / INTELLIGENCE</p>
       <hr style="border: none; border-top: 1px solid #A27C50; margin: 8px 20px;">
@@ -198,7 +190,6 @@ I build software where grounded AI, backend systems, and time data meet. Current
       </p>
     </td>
     <td width="33%" valign="top" align="center" bgcolor="#15181B" style="padding: 14px; border: 1px solid #30363d;">
-      <p align="center"><img src="assets/strip-dark.svg" alt="" width="100%" height="8"></p>
       <p style="margin: 0 0 8px 0; font-family: 'Cinzel', Georgia, serif; font-size: 16px; color: #A27C50;">&#9816;</p>
       <p style="margin: 0 0 2px 0; font-family: 'Cinzel', Georgia, serif; font-size: 13px; color: #EDE6D8; letter-spacing: 1px;">⬜ KNIGHT / INTERFACES</p>
       <hr style="border: none; border-top: 1px solid #A27C50; margin: 8px 20px;">
