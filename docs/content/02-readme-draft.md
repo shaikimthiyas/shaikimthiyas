@@ -151,12 +151,16 @@ I build software where grounded AI, backend systems, and time data meet. Current
         <a href="https://github.com/pgvector/pgvector" target="_blank"><img src="assets/matrix/pgvector.svg" alt="pgvector" width="34" height="34"></a>
         <a href="https://github.com/shaikimthiyas/cambium-research" target="_blank"><img src="assets/matrix/citation-verifier.svg" alt="Citation verifier" width="34" height="34"></a>
         <a href="https://github.com/shaikimthiyas/cambium-research" target="_blank"><img src="assets/matrix/evaluation.svg" alt="Evaluation" width="34" height="34"></a>
+        <a href="https://ai.google.dev/gemini-api/docs" target="_blank"><img src="assets/matrix/googlegemini.svg" alt="Gemini" width="34" height="34"></a>
+        <a href="https://github.com/shaikimthiyas/cambium-research" target="_blank"><img src="assets/matrix/embeddings.svg" alt="Embeddings" width="34" height="34"></a>
       </p>
       <p style="margin: 2px 0 0 0; font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #77766D;">
         <a href="https://github.com/shaikimthiyas/cambium-research" style="color: #77766D; text-decoration: none;">LLM / RAG</a> &middot;
         <a href="https://github.com/pgvector/pgvector" style="color: #77766D; text-decoration: none;">pgvector</a> &middot;
         <a href="https://github.com/shaikimthiyas/cambium-research" style="color: #77766D; text-decoration: none;">Citation verifier</a> &middot;
-        <a href="https://github.com/shaikimthiyas/cambium-research" style="color: #77766D; text-decoration: none;">Evaluation</a>
+        <a href="https://github.com/shaikimthiyas/cambium-research" style="color: #77766D; text-decoration: none;">Evaluation</a> &middot;
+        <a href="https://ai.google.dev/gemini-api/docs" style="color: #77766D; text-decoration: none;">Gemini</a> &middot;
+        <a href="https://github.com/shaikimthiyas/cambium-research" style="color: #77766D; text-decoration: none;">Embeddings</a>
       </p>
     </td>
     <td width="33%" valign="top" align="center" style="padding: 14px 10px; border: 1px solid #30363d; border-radius: 6px; background: #161b22;">
@@ -193,12 +197,16 @@ I build software where grounded AI, backend systems, and time data meet. Current
         <a href="https://redis.io" target="_blank"><img src="assets/matrix/redis.svg" alt="Redis" width="34" height="34"></a>
         <a href="https://github.com/taskforcesh/bullmq" target="_blank"><img src="assets/matrix/bullmq.svg" alt="BullMQ" width="34" height="34"></a>
         <a href="https://www.prisma.io" target="_blank"><img src="assets/matrix/prisma.svg" alt="Prisma" width="34" height="34"></a>
+        <a href="https://www.timescale.com" target="_blank"><img src="assets/matrix/timescale.svg" alt="TimescaleDB" width="34" height="34"></a>
+        <a href="https://www.pgbouncer.org" target="_blank"><img src="assets/matrix/pgbouncer.svg" alt="pgBouncer" width="34" height="34"></a>
       </p>
       <p style="margin: 2px 0 0 0; font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #77766D;">
         <a href="https://www.postgresql.org" style="color: #77766D; text-decoration: none;">PostgreSQL</a> &middot;
         <a href="https://redis.io" style="color: #77766D; text-decoration: none;">Redis</a> &middot;
         <a href="https://github.com/taskforcesh/bullmq" style="color: #77766D; text-decoration: none;">BullMQ</a> &middot;
-        <a href="https://www.prisma.io" style="color: #77766D; text-decoration: none;">Prisma</a>
+        <a href="https://www.prisma.io" style="color: #77766D; text-decoration: none;">Prisma</a> &middot;
+        <a href="https://www.timescale.com" style="color: #77766D; text-decoration: none;">TimescaleDB</a> &middot;
+        <a href="https://www.pgbouncer.org" style="color: #77766D; text-decoration: none;">pgBouncer</a>
       </p>
     </td>
     <td width="33%" valign="top" align="center" style="padding: 14px 10px; border: 1px solid #30363d; border-radius: 6px; background: #161b22;">
@@ -230,7 +238,6 @@ I build software where grounded AI, backend systems, and time data meet. Current
       <hr style="border: none; border-top: 1px solid #A27C50; margin: 8px 20px;">
       <p style="margin: 6px 0; line-height: 1.9;">
         <a href="https://www.docker.com" target="_blank"><img src="assets/matrix/docker.svg" alt="Docker" width="34" height="34"></a>
-        <a href="https://git-scm.com" target="_blank"><img src="assets/matrix/git.svg" alt="Git" width="34" height="34"></a>
         <a href="https://github.com" target="_blank"><img src="assets/matrix/github.svg" alt="GitHub" width="34" height="34"></a>
         <a href="https://github.com/features/actions" target="_blank"><img src="assets/matrix/githubactions.svg" alt="GitHub Actions" width="34" height="34"></a>
         <a href="https://github.com/shaikimthiyas" target="_blank"><img src="assets/matrix/antigravity.svg" alt="Antigravity" width="34" height="34"></a>
@@ -239,7 +246,6 @@ I build software where grounded AI, backend systems, and time data meet. Current
       </p>
       <p style="margin: 2px 0 0 0; font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #77766D;">
         <a href="https://www.docker.com" style="color: #77766D; text-decoration: none;">Docker</a> &middot;
-        <a href="https://git-scm.com" style="color: #77766D; text-decoration: none;">Git</a> &middot;
         <a href="https://github.com" style="color: #77766D; text-decoration: none;">GitHub</a> &middot;
         <a href="https://github.com/features/actions" style="color: #77766D; text-decoration: none;">GitHub Actions</a> &middot;
         <a href="https://github.com/shaikimthiyas" style="color: #77766D; text-decoration: none;">Antigravity</a> &middot;
@@ -250,7 +256,7 @@ I build software where grounded AI, backend systems, and time data meet. Current
   </tr>
 </table>
 
-<p align="center"><sub>32 technologies &amp; concepts &middot; 6 disciplines &middot; each icon is independently clickable</sub></p>
+<p align="center"><sub>35 technologies &amp; concepts &middot; 6 disciplines &middot; each icon is independently clickable</sub></p>
 
 <p align="center"><sub><strong>ENGINEERING FOUNDATIONS</strong></sub></p>
 <p align="center"><sub>Data Structures &amp; Algorithms &mdash; studying &middot; Object-Oriented Programming &mdash; working with &middot; Operating Systems &mdash; studying &middot; Database Management Systems &mdash; working with &middot; Computer Networks &mdash; working with &middot; System Design &mdash; working with &middot; Distributed Systems &mdash; working with &middot; Security &amp; Authentication &mdash; working with &middot; Software Testing &mdash; working with &middot; Observability &mdash; working with</sub></p>
