@@ -89,6 +89,8 @@ I don't just want to make systems work. I want to understand *why* they work, wh
 
 ## 03 // ENGINEERING DOMAINS
 
+I work at the intersections where intelligent information, reliable infrastructure, and human-facing products meet.
+
 <div style="overflow-x:auto;">
 <table border="0" width="100%" style="min-width:1000px;border-collapse:separate;border-spacing:6px;border:1px solid #30363d;border-radius:8px;background:#161b22;padding:4px;">
 <tr>
@@ -97,23 +99,23 @@ I don't just want to make systems work. I want to understand *why* they work, wh
 </td>
 <td width="21.75%" valign="top" style="border:1px solid #30363d;border-radius:6px;padding:10px;background:#161b22;">
 <h4>01 / INTELLIGENCE &amp; RETRIEVAL</h4>
-<p>Verifiable AI: retrieval, structured prompts, deterministic eval.</p>
-<p><kbd>RAG</kbd> <kbd>Citation verifier</kbd> <kbd>pgvector</kbd></p>
+<p>Making machine-generated answers traceable to the information behind them.</p>
+<p><kbd>Retrieval systems</kbd> <kbd>RAG</kbd> <kbd>Citation verification</kbd> <kbd>Evaluation</kbd></p>
 </td>
 <td width="21.75%" valign="top" style="border:1px solid #30363d;border-radius:6px;padding:10px;background:#161b22;">
-<h4>02 / BACKEND &amp; PLATFORM</h4>
-<p>Modular services, typed APIs, async queues, relational models.</p>
-<p><kbd>NestJS 12</kbd> <kbd>TypeORM</kbd> <kbd>Redis</kbd> <kbd>BullMQ</kbd></p>
+<h4>02 / BACKEND &amp; PLATFORM ENGINEERING</h4>
+<p>Designing the services, data contracts, and asynchronous workflows that hold applications together.</p>
+<p><kbd>NestJS</kbd> <kbd>TypeORM</kbd> <kbd>Redis</kbd> <kbd>BullMQ</kbd> <kbd>API design</kbd></p>
 </td>
 <td width="21.75%" valign="top" style="border:1px solid #30363d;border-radius:6px;padding:10px;background:#161b22;">
-<h4>03 / DISTRIBUTED SYSTEMS &amp; TIME</h4>
-<p>Time correct at the edges: ambiguous local times, DST, clock agreement.</p>
-<p><kbd>Marzullo</kbd> <kbd>TZ/DST math</kbd> <kbd>Go NTP</kbd></p>
+<h4>03 / DISTRIBUTED SYSTEMS &amp; TEMPORAL COMPUTING</h4>
+<p>Understanding what happens when systems disagree about time, state, and coordination.</p>
+<p><kbd>Time zones</kbd> <kbd>DST</kbd> <kbd>Clock synchronization</kbd> <kbd>Go</kbd> <kbd>NTP</kbd> <kbd>Marzullo</kbd></p>
 </td>
 <td width="21.75%" valign="top" style="border:1px solid #30363d;border-radius:6px;padding:10px;background:#161b22;">
-<h4>04 / PRODUCT &amp; INTERFACE</h4>
-<p>Clear research and scheduling interfaces with typed clients and fast builds.</p>
-<p><kbd>Next.js 16</kbd> <kbd>React 19</kbd> <kbd>Vite</kbd></p>
+<h4>04 / PRODUCT &amp; INTERFACE ENGINEERING</h4>
+<p>Turning complex capabilities into interfaces that make information understandable and actions predictable.</p>
+<p><kbd>Next.js</kbd> <kbd>React</kbd> <kbd>Vite</kbd> <kbd>Typed interfaces</kbd> <kbd>Product architecture</kbd></p>
 </td>
 </tr>
 </table>
@@ -341,11 +343,16 @@ Five movements turn a question into code and evidence.
 <table class="card" width="100%" style="border:1px solid #30363d;border-radius:8px;background:#161b22;padding:4px;">
 <tr>
 <td width="80%" valign="top">
-<ul>
-<li><strong>Grounded retrieval:</strong> keep generated answers tied to real citations. Cambium's citation verifier and evaluation harness.</li>
-<li><strong>Time correctness:</strong> how ambiguous local times and daylight-saving edges behave in tests. Horologium's time math and Marzullo tests.</li>
-<li><strong>Repeatable data changes:</strong> make database migrations safe to run twice. Cambium's PostgreSQL + pgvector migration gate in CI.</li>
-</ul>
+<p>I am interested in the engineering questions beneath the implementation — where correctness is difficult, assumptions become visible, and systems must earn trust.</p>
+
+<p><strong>01 — Can an AI answer be traced back to what actually supports it?</strong></p>
+<p>Exploring grounded retrieval, citation verification, and evaluation methods that expose unsupported or unreliable answers. Investigated through Cambium Research.</p>
+
+<p><strong>02 — How does software preserve temporal correctness across a global system?</strong></p>
+<p>Investigating ambiguous local times, daylight-saving transitions, clock agreement, and the edge cases that make scheduling deceptively difficult. Explored through Horologium.</p>
+
+<p><strong>03 — Can database changes be made repeatable without compromising system integrity?</strong></p>
+<p>Examining idempotent migrations, PostgreSQL schema evolution, and automated migration gates for systems that must remain consistent across environments. Investigated through Cambium Research.</p>
 </td>
 <td width="20%" align="center" valign="middle">
 <img src="assets/crowned-bust-tight.png" alt="" style="display:block;margin:0 auto;" width="112">
@@ -386,7 +393,7 @@ Five movements turn a question into code and evidence.
 
 <div align="center">
 
-<img src="assets/closing-inscription.png" alt="" width="100%">
+<img src="assets/closing-inscription.svg" alt="" width="100%">
 
 <br><br>
 
