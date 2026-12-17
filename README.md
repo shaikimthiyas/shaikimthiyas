@@ -395,3 +395,19 @@ Five movements turn a question into code and evidence.
 </a>
 
 </div>
+
+---
+
+## A REMINDER TO RETURN TO.
+
+<div align="center">
+
+<a href="https://quran.com/al-baqarah/286">
+  <img src="assets/reminder-verse.svg" alt="Qur'an 2:286 — Allah does not burden a soul beyond that it can bear. Surah Al-Baqarah · 2:286." width="100%">
+</a>
+
+<br>
+
+<sub><a href="https://quran.com/al-baqarah/286">Surah Al-Baqarah · 2:286 · Quran.com</a></sub>
+
+</div>
