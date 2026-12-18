@@ -449,7 +449,8 @@ def update_readme(snapshot: dict, readme_path: Path = README_PATH) -> bool:
     newline = "\r\n" if "\r\n" in text else "\n"
     pattern = re.compile(re.escape(START_MARKER) + r".*?" + re.escape(END_MARKER), re.S)
     if not pattern.search(text):
-        raise RefreshError(f"README markers not found in {readme_path}")
+        # README no longer carries the soundtrack section; keep snapshot/exhibit updates only.
+        return False
     section = render_readme_section(snapshot, newline=newline)
     updated = pattern.sub(lambda _match: section, text, count=1)
     if updated == text:
