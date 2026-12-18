@@ -284,7 +284,7 @@ Five movements turn a question into code and evidence.
 <td align="center" width="122"><a href="https://x.com/shaik_imthiyas_"><img src="assets/social/x.svg" width="32" height="32" alt=""></a><br><sub><strong>X</strong></sub></td>
 <td align="center" width="122"><a href="https://huggingface.co/shaikImthiyas"><img src="assets/social/huggingface.svg" width="32" height="32" alt=""></a><br><sub><strong>Hugging Face</strong></sub></td>
 <td width="170" rowspan="3" align="center" valign="middle">
-<img src="assets/angel-resting-tight.png" alt="" width="145">
+<img src="assets/angel-resting-tight.png" alt="" width="143" align="absbottom">
 </td>
 </tr>
 <tr>
