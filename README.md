@@ -61,7 +61,7 @@ I don't just want to make systems work. I want to understand *why* they work, wh
 <strong>Repository:</strong> <a href="https://github.com/kalviumcommunity/S92_Imthiyas_Capstone_Cambium">Institution capstone</a> (built from scratch) · <a href="https://github.com/shaikimthiyas/cambium-research">Personal parallel repo</a> (cloned after the capstone)</p>
 </td>
 <td width="160" align="center" valign="middle">
-<img src="assets/beard-fragment-tight.png" alt="" style="display:block;margin:0 auto;" width="125">
+<img src="assets/beard-fragment-tight.png" alt="" style="display:block;margin:0 auto;" width="150">
 </td>
 </tr>
 </table>
@@ -69,7 +69,7 @@ I don't just want to make systems work. I want to understand *why* they work, wh
 <table class="card" width="100%" style="border:1px solid #30363d;border-radius:8px;background:#161b22;padding:4px;">
 <tr>
 <td width="160" align="center" valign="middle">
-<img src="assets/temple-ruins-tight.png" alt="" style="display:block;margin:0 auto;" width="120">
+<img src="assets/temple-ruins-tight.png" alt="" style="display:block;margin:0 auto;" width="144">
 </td>
 <td width="720" valign="top">
 <h3>01.2 HOROLOGIUM</h3>
@@ -89,33 +89,33 @@ I don't just want to make systems work. I want to understand *why* they work, wh
 
 ## 03 // ENGINEERING DOMAINS
 
-I work at the intersections where intelligent information, reliable infrastructure, and human-facing products meet.
+I work where intelligent information, reliable infrastructure, and human-facing products converge.
 
 <div style="overflow-x:auto;">
 <table border="0" width="100%" style="min-width:1000px;border-collapse:separate;border-spacing:6px;border:1px solid #30363d;border-radius:8px;background:#161b22;padding:4px;">
 <tr>
-<td width="13%" align="center" valign="middle" style="border:1px solid #30363d;border-radius:6px;padding:10px;background:#161b22;">
-<img src="assets/face-fragment.png" alt="" width="96" style="display:block;margin:0 auto;">
+<td width="13%" align="center" valign="middle" style="border:1px solid #30363d;border-radius:6px;padding:3px;background:#161b22;">
+<img src="assets/face-fragment.png" alt="" width="116" style="display:block;margin:0 auto;">
 </td>
 <td width="21.75%" valign="top" style="border:1px solid #30363d;border-radius:6px;padding:10px;background:#161b22;">
 <h4>01 / INTELLIGENCE &amp; RETRIEVAL</h4>
-<p>Making machine-generated answers traceable to the information behind them.</p>
-<p><kbd>Retrieval systems</kbd> <kbd>RAG</kbd> <kbd>Citation verification</kbd> <kbd>Evaluation</kbd></p>
+<p>Making AI outputs traceable, grounded and measurable.</p>
+<p><kbd>RAG</kbd> &middot; <kbd>Retrieval</kbd> &middot; <kbd>Citation verification</kbd> &middot; <kbd>Evaluation</kbd></p>
 </td>
 <td width="21.75%" valign="top" style="border:1px solid #30363d;border-radius:6px;padding:10px;background:#161b22;">
 <h4>02 / BACKEND &amp; PLATFORM ENGINEERING</h4>
-<p>Designing the services, data contracts, and asynchronous workflows that hold applications together.</p>
-<p><kbd>NestJS</kbd> <kbd>TypeORM</kbd> <kbd>Redis</kbd> <kbd>BullMQ</kbd> <kbd>API design</kbd></p>
+<p>Building reliable services, data contracts and asynchronous workflows.</p>
+<p><kbd>NestJS</kbd> &middot; <kbd>TypeORM</kbd> &middot; <kbd>Redis</kbd> &middot; <kbd>BullMQ</kbd> &middot; <kbd>APIs</kbd></p>
 </td>
 <td width="21.75%" valign="top" style="border:1px solid #30363d;border-radius:6px;padding:10px;background:#161b22;">
 <h4>03 / DISTRIBUTED SYSTEMS &amp; TEMPORAL COMPUTING</h4>
-<p>Understanding what happens when systems disagree about time, state, and coordination.</p>
-<p><kbd>Time zones</kbd> <kbd>DST</kbd> <kbd>Clock synchronization</kbd> <kbd>Go</kbd> <kbd>NTP</kbd> <kbd>Marzullo</kbd></p>
+<p>Engineering correctness across clocks, time zones and coordination.</p>
+<p><kbd>Time zones</kbd> &middot; <kbd>DST</kbd> &middot; <kbd>Go</kbd> &middot; <kbd>NTP</kbd> &middot; <kbd>Marzullo</kbd></p>
 </td>
 <td width="21.75%" valign="top" style="border:1px solid #30363d;border-radius:6px;padding:10px;background:#161b22;">
 <h4>04 / PRODUCT &amp; INTERFACE ENGINEERING</h4>
-<p>Turning complex capabilities into interfaces that make information understandable and actions predictable.</p>
-<p><kbd>Next.js</kbd> <kbd>React</kbd> <kbd>Vite</kbd> <kbd>Typed interfaces</kbd> <kbd>Product architecture</kbd></p>
+<p>Turning complex capabilities into clear, predictable user experiences.</p>
+<p><kbd>Next.js</kbd> &middot; <kbd>React</kbd> &middot; <kbd>Vite</kbd> &middot; <kbd>Typed interfaces</kbd></p>
 </td>
 </tr>
 </table>
@@ -126,146 +126,52 @@ I work at the intersections where intelligent information, reliable infrastructu
 
 ## 04 // TECHNOLOGY MATRIX
 
-*Verified from source code. Concepts without official logos use neutral marks.*
+*Verified from source code. Every tag links to the tool or project.*
 
-<table border="0" width="100%" style="border-collapse: collapse; margin: 0 auto; max-width: 1200px;">
-  <tr>
-    <td width="33%" valign="top" align="center" style="padding: 14px 10px; border: 1px solid #30363d; border-radius: 6px; background: #161b22;">
-      <p style="margin: 0 0 4px 0; font-family: 'Cinzel', Georgia, serif; font-size: 16px; color: #A27C50;">&#9812; &nbsp; I</p>
-      <p style="margin: 0 0 2px 0; font-family: 'Cinzel', Georgia, serif; font-size: 13px; color: #EDE6D8; letter-spacing: 1px;">KING / LANGUAGES &amp; FOUNDATIONS</p>
-      <p style="margin: 0 0 6px 0; font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #9A9488;">Programming and computational foundations.</p>
-      <hr style="border: none; border-top: 1px solid #A27C50; margin: 8px 20px;">
-      <p style="margin: 6px 0; line-height: 1.9;">
-        <a href="https://www.python.org" target="_blank"><img src="assets/matrix/python.svg" alt="Python" width="34" height="34"></a>
-        <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="assets/matrix/javascript.svg" alt="JavaScript" width="34" height="34"></a>
-        <a href="https://www.typescriptlang.org" target="_blank"><img src="assets/matrix/typescript.svg" alt="TypeScript" width="34" height="34"></a>
-        <a href="https://en.wikipedia.org/wiki/SQL" target="_blank"><img src="assets/matrix/sql.svg" alt="SQL" width="34" height="34"></a>
-        <a href="https://go.dev" target="_blank"><img src="assets/matrix/go.svg" alt="Go" width="34" height="34"></a>
-      </p>
-      <p style="margin: 2px 0 0 0; font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #77766D;">
-        <a href="https://www.python.org" style="color: #77766D; text-decoration: none;">Python</a> &middot;
-        <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" style="color: #77766D; text-decoration: none;">JavaScript</a> &middot;
-        <a href="https://www.typescriptlang.org" style="color: #77766D; text-decoration: none;">TypeScript</a> &middot;
-        <a href="https://en.wikipedia.org/wiki/SQL" style="color: #77766D; text-decoration: none;">SQL</a> &middot;
-        <a href="https://go.dev" style="color: #77766D; text-decoration: none;">Go</a>
-      </p>
-    </td>
-    <td width="33%" valign="top" align="center" style="padding: 14px 10px; border: 1px solid #30363d; border-radius: 6px; background: #262B31;">
-      <p style="margin: 0 0 4px 0; font-family: 'Cinzel', Georgia, serif; font-size: 16px; color: #A27C50;">&#9813; &nbsp; II</p>
-      <p style="margin: 0 0 2px 0; font-family: 'Cinzel', Georgia, serif; font-size: 13px; color: #EDE6D8; letter-spacing: 1px;">QUEEN / AI &amp; INTELLIGENCE</p>
-      <p style="margin: 0 0 6px 0; font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #9A9488;">Machine learning, retrieval and grounded AI.</p>
-      <hr style="border: none; border-top: 1px solid #A27C50; margin: 8px 20px;">
-      <p style="margin: 6px 0; line-height: 1.9;">
-        <a href="https://github.com/shaikimthiyas/cambium-research" target="_blank"><img src="assets/matrix/llm-rag.svg" alt="LLM / RAG" width="34" height="34"></a>
-        <a href="https://github.com/pgvector/pgvector" target="_blank"><img src="assets/matrix/pgvector.svg" alt="pgvector" width="34" height="34"></a>
-        <a href="https://github.com/shaikimthiyas/cambium-research" target="_blank"><img src="assets/matrix/citation-verifier.svg" alt="Citation verifier" width="34" height="34"></a>
-        <a href="https://github.com/shaikimthiyas/cambium-research" target="_blank"><img src="assets/matrix/evaluation.svg" alt="Evaluation" width="34" height="34"></a>
-        <a href="https://ai.google.dev/gemini-api/docs" target="_blank"><img src="assets/matrix/googlegemini.svg" alt="Gemini" width="34" height="34"></a>
-        <a href="https://github.com/shaikimthiyas/cambium-research" target="_blank"><img src="assets/matrix/embeddings.svg" alt="Embeddings" width="34" height="34"></a>
-      </p>
-      <p style="margin: 2px 0 0 0; font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #77766D;">
-        <a href="https://github.com/shaikimthiyas/cambium-research" style="color: #77766D; text-decoration: none;">LLM / RAG</a> &middot;
-        <a href="https://github.com/pgvector/pgvector" style="color: #77766D; text-decoration: none;">pgvector</a> &middot;
-        <a href="https://github.com/shaikimthiyas/cambium-research" style="color: #77766D; text-decoration: none;">Citation verifier</a> &middot;
-        <a href="https://github.com/shaikimthiyas/cambium-research" style="color: #77766D; text-decoration: none;">Evaluation</a> &middot;
-        <a href="https://ai.google.dev/gemini-api/docs" style="color: #77766D; text-decoration: none;">Gemini</a> &middot;
-        <a href="https://github.com/shaikimthiyas/cambium-research" style="color: #77766D; text-decoration: none;">Embeddings</a>
-      </p>
-    </td>
-    <td width="33%" valign="top" align="center" style="padding: 14px 10px; border: 1px solid #30363d; border-radius: 6px; background: #161b22;">
-      <p style="margin: 0 0 4px 0; font-family: 'Cinzel', Georgia, serif; font-size: 16px; color: #A27C50;">&#9814; &nbsp; III</p>
-      <p style="margin: 0 0 2px 0; font-family: 'Cinzel', Georgia, serif; font-size: 13px; color: #EDE6D8; letter-spacing: 1px;">ROOK / BACKEND &amp; API ENGINEERING</p>
-      <p style="margin: 0 0 6px 0; font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #9A9488;">Services, API contracts and communication.</p>
-      <hr style="border: none; border-top: 1px solid #A27C50; margin: 8px 20px;">
-      <p style="margin: 6px 0; line-height: 1.9;">
-        <a href="https://nodejs.org" target="_blank"><img src="assets/matrix/nodejs.svg" alt="Node.js" width="34" height="34"></a>
-        <a href="https://nestjs.com" target="_blank"><img src="assets/matrix/nestjs.svg" alt="NestJS" width="34" height="34"></a>
-        <a href="https://expressjs.com" target="_blank"><img src="assets/matrix/express.svg" alt="Express" width="34" height="34"></a>
-        <a href="https://typeorm.io" target="_blank"><img src="assets/matrix/typeorm.svg" alt="TypeORM" width="34" height="34"></a>
-        <a href="https://zod.dev" target="_blank"><img src="assets/matrix/zod.svg" alt="Zod" width="34" height="34"></a>
-        <a href="https://socket.io" target="_blank"><img src="assets/matrix/socketio.svg" alt="Socket.IO" width="34" height="34"></a>
-      </p>
-      <p style="margin: 2px 0 0 0; font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #77766D;">
-        <a href="https://nodejs.org" style="color: #77766D; text-decoration: none;">Node.js</a> &middot;
-        <a href="https://nestjs.com" style="color: #77766D; text-decoration: none;">NestJS</a> &middot;
-        <a href="https://expressjs.com" style="color: #77766D; text-decoration: none;">Express</a> &middot;
-        <a href="https://typeorm.io" style="color: #77766D; text-decoration: none;">TypeORM</a> &middot;
-        <a href="https://zod.dev" style="color: #77766D; text-decoration: none;">Zod</a> &middot;
-        <a href="https://socket.io" style="color: #77766D; text-decoration: none;">Socket.IO</a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top" align="center" style="padding: 14px 10px; border: 1px solid #30363d; border-radius: 6px; background: #262B31;">
-      <p style="margin: 0 0 4px 0; font-family: 'Cinzel', Georgia, serif; font-size: 16px; color: #A27C50;">&#9815; &nbsp; IV</p>
-      <p style="margin: 0 0 2px 0; font-family: 'Cinzel', Georgia, serif; font-size: 13px; color: #EDE6D8; letter-spacing: 1px;">BISHOP / DATA &amp; STORAGE</p>
-      <p style="margin: 0 0 6px 0; font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #9A9488;">Persistence, caching, queues and data movement.</p>
-      <hr style="border: none; border-top: 1px solid #A27C50; margin: 8px 20px;">
-      <p style="margin: 6px 0; line-height: 1.9;">
-        <a href="https://www.postgresql.org" target="_blank"><img src="assets/matrix/postgresql.svg" alt="PostgreSQL" width="34" height="34"></a>
-        <a href="https://redis.io" target="_blank"><img src="assets/matrix/redis.svg" alt="Redis" width="34" height="34"></a>
-        <a href="https://github.com/taskforcesh/bullmq" target="_blank"><img src="assets/matrix/bullmq.svg" alt="BullMQ" width="34" height="34"></a>
-        <a href="https://www.prisma.io" target="_blank"><img src="assets/matrix/prisma.svg" alt="Prisma" width="34" height="34"></a>
-        <a href="https://www.timescale.com" target="_blank"><img src="assets/matrix/timescale.svg" alt="TimescaleDB" width="34" height="34"></a>
-        <a href="https://www.pgbouncer.org" target="_blank"><img src="assets/matrix/pgbouncer.svg" alt="pgBouncer" width="34" height="34"></a>
-      </p>
-      <p style="margin: 2px 0 0 0; font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #77766D;">
-        <a href="https://www.postgresql.org" style="color: #77766D; text-decoration: none;">PostgreSQL</a> &middot;
-        <a href="https://redis.io" style="color: #77766D; text-decoration: none;">Redis</a> &middot;
-        <a href="https://github.com/taskforcesh/bullmq" style="color: #77766D; text-decoration: none;">BullMQ</a> &middot;
-        <a href="https://www.prisma.io" style="color: #77766D; text-decoration: none;">Prisma</a> &middot;
-        <a href="https://www.timescale.com" style="color: #77766D; text-decoration: none;">TimescaleDB</a> &middot;
-        <a href="https://www.pgbouncer.org" style="color: #77766D; text-decoration: none;">pgBouncer</a>
-      </p>
-    </td>
-    <td width="33%" valign="top" align="center" style="padding: 14px 10px; border: 1px solid #30363d; border-radius: 6px; background: #161b22;">
-      <p style="margin: 0 0 4px 0; font-family: 'Cinzel', Georgia, serif; font-size: 16px; color: #A27C50;">&#9816; &nbsp; V</p>
-      <p style="margin: 0 0 2px 0; font-family: 'Cinzel', Georgia, serif; font-size: 13px; color: #EDE6D8; letter-spacing: 1px;">KNIGHT / FRONTEND &amp; PRODUCT</p>
-      <p style="margin: 0 0 6px 0; font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #9A9488;">Interfaces, interaction and product experience.</p>
-      <hr style="border: none; border-top: 1px solid #A27C50; margin: 8px 20px;">
-      <p style="margin: 6px 0; line-height: 1.9;">
-        <a href="https://nextjs.org" target="_blank"><img src="assets/matrix/nextjs.svg" alt="Next.js" width="34" height="34"></a>
-        <a href="https://react.dev" target="_blank"><img src="assets/matrix/react.svg" alt="React" width="34" height="34"></a>
-        <a href="https://vitejs.dev" target="_blank"><img src="assets/matrix/vite.svg" alt="Vite" width="34" height="34"></a>
-        <a href="https://tailwindcss.com" target="_blank"><img src="assets/matrix/tailwind.svg" alt="Tailwind CSS" width="34" height="34"></a>
-        <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank"><img src="assets/matrix/html5.svg" alt="HTML5" width="34" height="34"></a>
-        <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank"><img src="assets/matrix/css3.svg" alt="CSS3" width="34" height="34"></a>
-      </p>
-      <p style="margin: 2px 0 0 0; font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #77766D;">
-        <a href="https://nextjs.org" style="color: #77766D; text-decoration: none;">Next.js</a> &middot;
-        <a href="https://react.dev" style="color: #77766D; text-decoration: none;">React</a> &middot;
-        <a href="https://vitejs.dev" style="color: #77766D; text-decoration: none;">Vite</a> &middot;
-        <a href="https://tailwindcss.com" style="color: #77766D; text-decoration: none;">Tailwind CSS</a> &middot;
-        <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" style="color: #77766D; text-decoration: none;">HTML5</a> &middot;
-        <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" style="color: #77766D; text-decoration: none;">CSS3</a>
-      </p>
-    </td>
-    <td width="33%" valign="top" align="center" style="padding: 14px 10px; border: 1px solid #30363d; border-radius: 6px; background: #262B31;">
-      <p style="margin: 0 0 4px 0; font-family: 'Cinzel', Georgia, serif; font-size: 16px; color: #A27C50;">&#9823; &nbsp; VI</p>
-      <p style="margin: 0 0 2px 0; font-family: 'Cinzel', Georgia, serif; font-size: 13px; color: #EDE6D8; letter-spacing: 1px;">PAWN / SYSTEMS &amp; ENGINEERING TOOLS</p>
-      <p style="margin: 0 0 6px 0; font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #9A9488;">Building, testing, shipping and operating software.</p>
-      <hr style="border: none; border-top: 1px solid #A27C50; margin: 8px 20px;">
-      <p style="margin: 6px 0; line-height: 1.9;">
-        <a href="https://www.docker.com" target="_blank"><img src="assets/matrix/docker.svg" alt="Docker" width="34" height="34"></a>
-        <a href="https://github.com" target="_blank"><img src="assets/matrix/github.svg" alt="GitHub" width="34" height="34"></a>
-        <a href="https://github.com/features/actions" target="_blank"><img src="assets/matrix/githubactions.svg" alt="GitHub Actions" width="34" height="34"></a>
-        <a href="https://github.com/shaikimthiyas" target="_blank"><img src="assets/matrix/antigravity.svg" alt="Antigravity" width="34" height="34"></a>
-        <a href="https://github.com/shaikimthiyas/cambium-research/actions" target="_blank"><img src="assets/matrix/testing.svg" alt="Testing" width="34" height="34"></a>
-        <a href="https://github.com/shaikimthiyas/horologium" target="_blank"><img src="assets/matrix/ntp-dst.svg" alt="NTP / DST" width="34" height="34"></a>
-      </p>
-      <p style="margin: 2px 0 0 0; font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #77766D;">
-        <a href="https://www.docker.com" style="color: #77766D; text-decoration: none;">Docker</a> &middot;
-        <a href="https://github.com" style="color: #77766D; text-decoration: none;">GitHub</a> &middot;
-        <a href="https://github.com/features/actions" style="color: #77766D; text-decoration: none;">GitHub Actions</a> &middot;
-        <a href="https://github.com/shaikimthiyas" style="color: #77766D; text-decoration: none;">Antigravity</a> &middot;
-        <a href="https://github.com/shaikimthiyas/cambium-research/actions" style="color: #77766D; text-decoration: none;">Testing</a> &middot;
-        <a href="https://github.com/shaikimthiyas/horologium" style="color: #77766D; text-decoration: none;">NTP / DST</a>
-      </p>
-    </td>
-  </tr>
+<table width="100%">
+<tr>
+<td width="33%" valign="top" align="center">
+<h3>&#9812;&#xFE0E;</h3>
+<p><strong>KING / LANGUAGES &amp; FOUNDATIONS</strong></p>
+<p>Programming and computational foundations.</p>
+<p><a href="https://www.python.org"><kbd>Python</kbd></a> &middot; <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><kbd>JavaScript</kbd></a> &middot; <a href="https://www.typescriptlang.org"><kbd>TypeScript</kbd></a> &middot; <a href="https://en.wikipedia.org/wiki/SQL"><kbd>SQL</kbd></a> &middot; <a href="https://go.dev"><kbd>Go</kbd></a></p>
+</td>
+<td width="33%" valign="top" align="center">
+<h3>&#9813;&#xFE0E;</h3>
+<p><strong>QUEEN / AI &amp; INTELLIGENCE</strong></p>
+<p>Machine learning, retrieval and grounded AI.</p>
+<p><a href="https://github.com/shaikimthiyas/cambium-research"><kbd>LLM / RAG</kbd></a> &middot; <a href="https://github.com/pgvector/pgvector"><kbd>pgvector</kbd></a> &middot; <a href="https://github.com/shaikimthiyas/cambium-research"><kbd>Citation verifier</kbd></a> &middot; <a href="https://github.com/shaikimthiyas/cambium-research"><kbd>Evaluation</kbd></a> &middot; <a href="https://ai.google.dev/gemini-api/docs"><kbd>Gemini</kbd></a> &middot; <a href="https://github.com/shaikimthiyas/cambium-research"><kbd>Embeddings</kbd></a></p>
+</td>
+<td width="33%" valign="top" align="center">
+<h3>&#9814;&#xFE0E;</h3>
+<p><strong>ROOK / BACKEND &amp; API ENGINEERING</strong></p>
+<p>Services, API contracts and communication.</p>
+<p><a href="https://nodejs.org"><kbd>Node.js</kbd></a> &middot; <a href="https://nestjs.com"><kbd>NestJS</kbd></a> &middot; <a href="https://expressjs.com"><kbd>Express</kbd></a> &middot; <a href="https://typeorm.io"><kbd>TypeORM</kbd></a> &middot; <a href="https://zod.dev"><kbd>Zod</kbd></a> &middot; <a href="https://socket.io"><kbd>Socket.IO</kbd></a></p>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top" align="center">
+<h3>&#9815;&#xFE0E;</h3>
+<p><strong>BISHOP / DATA &amp; STORAGE</strong></p>
+<p>Persistence, caching, queues and data movement.</p>
+<p><a href="https://www.postgresql.org"><kbd>PostgreSQL</kbd></a> &middot; <a href="https://redis.io"><kbd>Redis</kbd></a> &middot; <a href="https://github.com/taskforcesh/bullmq"><kbd>BullMQ</kbd></a> &middot; <a href="https://www.prisma.io"><kbd>Prisma</kbd></a> &middot; <a href="https://www.timescale.com"><kbd>TimescaleDB</kbd></a> &middot; <a href="https://www.pgbouncer.org"><kbd>pgBouncer</kbd></a></p>
+</td>
+<td width="33%" valign="top" align="center">
+<h3>&#9816;&#xFE0E;</h3>
+<p><strong>KNIGHT / FRONTEND &amp; PRODUCT</strong></p>
+<p>Interfaces, interaction and product experience.</p>
+<p><a href="https://nextjs.org"><kbd>Next.js</kbd></a> &middot; <a href="https://react.dev"><kbd>React</kbd></a> &middot; <a href="https://vitejs.dev"><kbd>Vite</kbd></a> &middot; <a href="https://tailwindcss.com"><kbd>Tailwind CSS</kbd></a> &middot; <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><kbd>HTML5</kbd></a> &middot; <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><kbd>CSS3</kbd></a></p>
+</td>
+<td width="33%" valign="top" align="center">
+<h3>&#9823;&#xFE0E;</h3>
+<p><strong>PAWN / ENGINEERING TOOLS</strong></p>
+<p>Building, testing, shipping and operating software.</p>
+<p><a href="https://www.docker.com"><kbd>Docker</kbd></a> &middot; <a href="https://github.com"><kbd>GitHub</kbd></a> &middot; <a href="https://github.com/features/actions"><kbd>GitHub Actions</kbd></a> &middot; <a href="https://antigravity.google/"><kbd>Antigravity</kbd></a> &middot; <a href="https://github.com/shaikimthiyas/cambium-research/actions"><kbd>Testing</kbd></a> &middot; <a href="https://github.com/shaikimthiyas/horologium"><kbd>NTP / DST</kbd></a></p>
+</td>
+</tr>
 </table>
 
-<p align="center"><sub>35 technologies &amp; concepts &middot; 6 disciplines &middot; each icon is independently clickable</sub></p>
+<p align="center"><sub>35 technologies &amp; concepts &middot; 6 disciplines &middot; each tag is a link</sub></p>
 
 <p align="center"><sub><strong>ENGINEERING FOUNDATIONS</strong></sub></p>
 <p align="center"><sub>Data Structures &amp; Algorithms &mdash; studying &middot; Object-Oriented Programming &mdash; working with &middot; Operating Systems &mdash; studying &middot; Database Management Systems &mdash; working with &middot; Computer Networks &mdash; working with &middot; System Design &mdash; working with &middot; Distributed Systems &mdash; working with &middot; Security &amp; Authentication &mdash; working with &middot; Software Testing &mdash; working with &middot; Observability &mdash; working with</sub></p>
