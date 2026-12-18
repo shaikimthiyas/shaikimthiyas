@@ -19,7 +19,7 @@
       <p><code>OPEN TO INTERNSHIPS · COLLABORATIONS · OPEN SOURCE</code></p>
       <hr>
       <p><strong>EXPLORE</strong><br>
-      <a href="#01--about">01 // About</a> · <a href="#02--selected-projects">02 // Selected Projects</a> · <a href="#03--engineering-domains">03 // Engineering Domains</a> · <a href="#04--technology-matrix">04 // Technology Matrix</a> · <a href="#05--github-activity">05 // GitHub Activity</a> · <a href="#06--engineering-method">06 // Engineering Method</a> · <a href="#07--research--investigations">07 // Research &amp; Investigations</a> · <a href="#08--contact">08 // Contact</a> · <a href="#09--soundtrack">09 // Soundtrack</a></p>
+      <a href="#01--about">01 // About</a> · <a href="#02--selected-projects">02 // Selected Projects</a> · <a href="#03--engineering-domains">03 // Engineering Domains</a> · <a href="#04--technology-matrix">04 // Technology Matrix</a> · <a href="#05--github-activity">05 // GitHub Activity</a> · <a href="#06--engineering-method">06 // Engineering Method</a> · <a href="#07--research--investigations">07 // Research &amp; Investigations</a> · <a href="#08--contact">08 // Contact</a></p>
     </td>
     <td width="38%" align="center" valign="middle">
       <div align="center">
@@ -306,36 +306,6 @@ Five movements turn a question into code and evidence.
 </td>
 </tr>
 </table>
-
----
-
-<!-- SOUNDTRACK:START -->
-## 09 // SOUNDTRACK
-
-*A small window into what accompanies the work.*
-
-<table width="100%" border="0">
-<tr>
-<td width="42%" align="center" valign="top">
-<p><sub><strong>LISTENING PROFILE</strong></sub></p>
-<a href="https://open.spotify.com/user/31mq4c2cktlgclqy7rdhn5bkasjm"><img src="assets/soundtrack/profile-avatar.jpg" alt="Spotify profile image for Imthiyas✨" width="104"></a>
-<h3>Imthiyas✨</h3>
-<p><sub>Spotify profile · Listening identity</sub></p>
-<p>Music that accompanies the work: quiet, atmospheric, and close to the grain of thought.</p>
-<p><a href="https://open.spotify.com/user/31mq4c2cktlgclqy7rdhn5bkasjm"><strong>OPEN PROFILE ↗</strong></a><br><a href="https://shaikimthiyas.github.io/shaikimthiyas/#soundtrack">Open the listening room ↗</a></p>
-</td>
-<td width="58%" align="left" valign="top">
-<p align="center"><a href="https://open.spotify.com/playlist/6r6AAvxsvqJdn6MR3mUQ68"><img src="assets/soundtrack/reverie-cover.jpg" alt="RÊVERIE playlist cover" width="104"></a></p>
-<h3 align="center">RÊVERIE</h3>
-<p align="center"><sub>Imthiyas✨ · Selected playlist</sub></p>
-<p>01 · <a href="https://open.spotify.com/track/2EbseeW2cr5zK3J8VuYntw">Dangerously</a> — Charlie Puth<br>02 · <a href="https://open.spotify.com/track/6kwAbEjseqBob48jCus7Sz">Elastic Heart</a> — Sia<br>03 · <a href="https://open.spotify.com/track/1ncIANicQ0VwJpXkUIbEq0">Mouth of the Eden</a> — Sabrina Jordan<br>04 · <a href="https://open.spotify.com/track/0Avl2ptgAslvucP3XxLMtV">For The Moment</a> — Chris Brown<br>05 · <a href="https://open.spotify.com/track/5nCthAh3jt4xKuLJAifAaR">Harleys In Hawaii</a> — Katy Perry</p>
-<p align="center"><a href="https://open.spotify.com/playlist/6r6AAvxsvqJdn6MR3mUQ68"><strong>PLAY ON SPOTIFY ↗</strong></a></p>
-</td>
-</tr>
-</table>
-
-<p><sub>Illustrative README layout, not a live Spotify player. Open the <a href="https://shaikimthiyas.github.io/shaikimthiyas/#soundtrack">listening room</a> for playback.</sub></p>
-<!-- SOUNDTRACK:END -->
 
 ---
 
