@@ -1,0 +1,58 @@
+name: Soundtrack Snapshot
+
+on:
+  schedule:
+    # Daily, off the top of the hour.
+    - cron: '23 7 * * *'
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/scripts/update_soundtrack.py'
+      - '.github/workflows/soundtrack.yml'
+      - 'tests/test_update_soundtrack.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: soundtrack-snapshot
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run Soundtrack Unit Tests
+        run: python -m unittest discover -s tests -p "test_*.py" -v
+
+      - name: Refresh Soundtrack Snapshot
+        env:
+          SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
+          SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
+        run: python .github/scripts/update_soundtrack.py
+
+      - name: Commit Soundtrack Snapshot When Changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/data/soundtrack-data.json assets/soundtrack README.md
+          if git diff --cached --quiet; then
+            echo "No soundtrack changes to commit."
+            exit 0
+          fi
+          git commit -m "chore(soundtrack): refresh Spotify snapshot [skip ci]"
+          git pull --rebase origin main
+          git push origin main

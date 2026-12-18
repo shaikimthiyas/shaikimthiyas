@@ -8,6 +8,8 @@ on:
       - 'site/**'
       - 'assets/matrix/**'
       - 'assets/data/engineering-data.json'
+      - 'assets/data/soundtrack-data.json'
+      - 'assets/soundtrack/**'
       - 'assets/engineering-telemetry.svg'
       - '.github/scripts/build_exhibit.py'
       - '.github/workflows/pages.yml'
@@ -45,6 +47,7 @@ jobs:
         run: |
           mkdir -p _site/assets/data
           cp assets/data/engineering-data.json _site/assets/data/engineering-data.json
+          cp assets/data/soundtrack-data.json _site/assets/data/soundtrack-data.json
           cp assets/engineering-telemetry.svg _site/assets/engineering-telemetry.svg
 
       - name: Upload Pages artifact

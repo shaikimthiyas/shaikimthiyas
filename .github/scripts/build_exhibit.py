@@ -52,6 +52,11 @@ def build_page(template_path: Path, matrix_dir: Path, data_path: Path) -> str:
     if object_path.exists():
         obj = "data:image/png;base64," + base64.b64encode(object_path.read_bytes()).decode("ascii")
         html = html.replace('src="assets/face-fragment-tight.png"', f'src="{obj}"')
+
+    avatar_path = data_path.parents[1] / "soundtrack" / "profile-avatar.jpg"
+    if avatar_path.exists():
+        avatar = "data:image/jpeg;base64," + base64.b64encode(avatar_path.read_bytes()).decode("ascii")
+        html = html.replace('src="assets/soundtrack/profile-avatar.jpg"', f'src="{avatar}"')
     return html
 
 

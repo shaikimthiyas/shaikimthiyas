@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "playlist": {
+    "id": "6r6AAvxsvqJdn6MR3mUQ68",
+    "title": "RÊVERIE",
+    "owner": "Imthiyas✨",
+    "url": "https://open.spotify.com/playlist/6r6AAvxsvqJdn6MR3mUQ68",
+    "embed_url": "https://open.spotify.com/embed/playlist/6r6AAvxsvqJdn6MR3mUQ68?utm_source=oembed",
+    "artwork_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8457b8f6d7411cda65d5bde120",
+    "artwork_asset": "assets/soundtrack/reverie-cover.jpg"
+  },
+  "profile": {
+    "id": "31mq4c2cktlgclqy7rdhn5bkasjm",
+    "name": "Imthiyas✨",
+    "url": "https://open.spotify.com/user/31mq4c2cktlgclqy7rdhn5bkasjm",
+    "avatar_url": "https://i.scdn.co/image/ab6775700000ee858a2663b5f41ed72375308a27",
+    "avatar_asset": "assets/soundtrack/profile-avatar.jpg"
+  },
+  "tracks": [
+    {
+      "position": 1,
+      "title": "Dangerously",
+      "artist": "Charlie Puth",
+      "url": "https://open.spotify.com/track/2EbseeW2cr5zK3J8VuYntw"
+    },
+    {
+      "position": 2,
+      "title": "Elastic Heart",
+      "artist": "Sia",
+      "url": "https://open.spotify.com/track/6kwAbEjseqBob48jCus7Sz"
+    },
+    {
+      "position": 3,
+      "title": "Mouth of the Eden",
+      "artist": "Sabrina Jordan",
+      "url": "https://open.spotify.com/track/1ncIANicQ0VwJpXkUIbEq0"
+    },
+    {
+      "position": 4,
+      "title": "For The Moment",
+      "artist": "Chris Brown",
+      "url": "https://open.spotify.com/track/0Avl2ptgAslvucP3XxLMtV"
+    },
+    {
+      "position": 5,
+      "title": "Harleys In Hawaii",
+      "artist": "Katy Perry",
+      "url": "https://open.spotify.com/track/5nCthAh3jt4xKuLJAifAaR"
+    }
+  ],
+  "last_successful_refresh": "2026-12-18T09:42:06Z",
+  "source": "Spotify public embed"
+}
