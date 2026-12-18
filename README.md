@@ -60,7 +60,7 @@ I don't just want to make systems work. I want to understand *why* they work, wh
 <p><strong>Live:</strong> <a href="https://cambium-research.vercel.app">Web app</a> · <a href="https://cambium-api-ufj3.onrender.com/health">API health</a><br>
 <strong>Repository:</strong> <a href="https://github.com/kalviumcommunity/S92_Imthiyas_Capstone_Cambium">Institution capstone</a> (built from scratch) · <a href="https://github.com/shaikimthiyas/cambium-research">Personal parallel repo</a> (cloned after the capstone)</p>
 </td>
-<td width="160" align="center" valign="middle">
+<td width="200" align="center" valign="middle">
 <img src="assets/beard-fragment-tight.png" alt="" style="display:block;margin:0 auto;" width="150">
 </td>
 </tr>
@@ -68,7 +68,7 @@ I don't just want to make systems work. I want to understand *why* they work, wh
 
 <table class="card" width="100%" style="border:1px solid #30363d;border-radius:8px;background:#161b22;padding:4px;">
 <tr>
-<td width="160" align="center" valign="middle">
+<td width="200" align="center" valign="middle">
 <img src="assets/temple-ruins-tight.png" alt="" style="display:block;margin:0 auto;" width="144">
 </td>
 <td width="720" valign="top">
@@ -94,25 +94,31 @@ I work where intelligent information, reliable infrastructure, and human-facing 
 <div style="overflow-x:auto;">
 <table border="0" width="100%" style="min-width:1000px;border-collapse:separate;border-spacing:6px;border:1px solid #30363d;border-radius:8px;background:#161b22;padding:4px;">
 <tr>
-<td width="13%" align="center" valign="middle" style="border:1px solid #30363d;border-radius:6px;padding:3px;background:#161b22;">
+<td width="150" align="center" valign="middle" style="border:1px solid #30363d;border-radius:6px;padding:3px;background:#161b22;">
+<table width="144" border="0">
+<tr>
+<td width="144" align="center" valign="middle">
 <img src="assets/face-fragment.png" alt="" width="116" style="display:block;margin:0 auto;">
 </td>
-<td width="21.75%" valign="top" style="border:1px solid #30363d;border-radius:6px;padding:10px;background:#161b22;">
+</tr>
+</table>
+</td>
+<td width="19.9%" valign="top" style="border:1px solid #30363d;border-radius:6px;padding:10px;background:#161b22;">
 <h4>01 / INTELLIGENCE &amp; RETRIEVAL</h4>
 <p>Making AI outputs traceable, grounded and measurable.</p>
 <p><kbd>RAG</kbd> &middot; <kbd>Retrieval</kbd> &middot; <kbd>Citation verification</kbd> &middot; <kbd>Evaluation</kbd></p>
 </td>
-<td width="21.75%" valign="top" style="border:1px solid #30363d;border-radius:6px;padding:10px;background:#161b22;">
+<td width="19.9%" valign="top" style="border:1px solid #30363d;border-radius:6px;padding:10px;background:#161b22;">
 <h4>02 / BACKEND &amp; PLATFORM ENGINEERING</h4>
 <p>Building reliable services, data contracts and asynchronous workflows.</p>
 <p><kbd>NestJS</kbd> &middot; <kbd>TypeORM</kbd> &middot; <kbd>Redis</kbd> &middot; <kbd>BullMQ</kbd> &middot; <kbd>APIs</kbd></p>
 </td>
-<td width="21.75%" valign="top" style="border:1px solid #30363d;border-radius:6px;padding:10px;background:#161b22;">
+<td width="19.9%" valign="top" style="border:1px solid #30363d;border-radius:6px;padding:10px;background:#161b22;">
 <h4>03 / DISTRIBUTED SYSTEMS &amp; TEMPORAL COMPUTING</h4>
 <p>Engineering correctness across clocks, time zones and coordination.</p>
 <p><kbd>Time zones</kbd> &middot; <kbd>DST</kbd> &middot; <kbd>Go</kbd> &middot; <kbd>NTP</kbd> &middot; <kbd>Marzullo</kbd></p>
 </td>
-<td width="21.75%" valign="top" style="border:1px solid #30363d;border-radius:6px;padding:10px;background:#161b22;">
+<td width="19.9%" valign="top" style="border:1px solid #30363d;border-radius:6px;padding:10px;background:#161b22;">
 <h4>04 / PRODUCT &amp; INTERFACE ENGINEERING</h4>
 <p>Turning complex capabilities into clear, predictable user experiences.</p>
 <p><kbd>Next.js</kbd> &middot; <kbd>React</kbd> &middot; <kbd>Vite</kbd> &middot; <kbd>Typed interfaces</kbd></p>
