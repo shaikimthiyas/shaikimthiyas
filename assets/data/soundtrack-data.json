@@ -6,7 +6,7 @@
     "owner": "Imthiyas✨",
     "url": "https://open.spotify.com/playlist/6r6AAvxsvqJdn6MR3mUQ68",
     "embed_url": "https://open.spotify.com/embed/playlist/6r6AAvxsvqJdn6MR3mUQ68?utm_source=oembed",
-    "artwork_url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8457b8f6d7411cda65d5bde120",
+    "artwork_url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8457b8f6d7411cda65d5bde120",
     "artwork_asset": "assets/soundtrack/reverie-cover.jpg"
   },
   "profile": {
@@ -48,6 +48,6 @@
       "url": "https://open.spotify.com/track/5nCthAh3jt4xKuLJAifAaR"
     }
   ],
-  "last_successful_refresh": "2026-12-18T09:53:40Z",
+  "last_successful_refresh": "2026-12-18T09:54:05Z",
   "source": "Spotify public embed"
 }
