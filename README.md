@@ -276,41 +276,55 @@ Five movements turn a question into code and evidence.
 
 <div align="center">
 
-<p><sub><strong>PRIMARY PROFESSIONAL PRESENCE</strong></sub></p>
-
-<table width="100%">
+<table align="center" width="100%">
 <tr>
-<td width="50%" align="center" valign="middle"><a href="https://github.com/shaikimthiyas"><img src="assets/social/github.svg" width="36" height="36" alt="GitHub"></a><br><sub><strong>GitHub</strong></sub></td>
-<td width="50%" align="center" valign="middle"><a href="https://www.linkedin.com/in/shaik-mohamed-imthiyas/"><img src="assets/social/linkedin.svg" width="36" height="36" alt="LinkedIn"></a><br><sub><strong>LinkedIn</strong></sub></td>
+<td align="center" valign="top">
+
+<h3>PRIMARY PROFESSIONAL PRESENCE</h3>
+
+<table align="center" width="100%">
+<tr>
+<td width="50%" align="center" valign="middle"><a href="https://github.com/shaikimthiyas"><img src="assets/social/github.svg" width="40" height="40" alt="GitHub"></a><br><strong>GitHub</strong></td>
+<td width="50%" align="center" valign="middle"><a href="https://www.linkedin.com/in/shaik-mohamed-imthiyas/"><img src="assets/social/linkedin.svg" width="40" height="40" alt="LinkedIn"></a><br><strong>LinkedIn</strong></td>
 </tr>
 <tr>
-<td width="50%" align="center" valign="middle"><a href="https://x.com/shaik_imthiyas_"><img src="assets/social/x.svg" width="36" height="36" alt="X"></a><br><sub><strong>X</strong></sub></td>
-<td width="50%" align="center" valign="middle"><a href="https://huggingface.co/shaikImthiyas"><img src="assets/social/huggingface.svg" width="36" height="36" alt="Hugging Face"></a><br><sub><strong>Hugging Face</strong></sub></td>
+<td width="50%" align="center" valign="middle"><a href="https://x.com/shaik_imthiyas_"><img src="assets/social/x.svg" width="40" height="40" alt="X"></a><br><strong>X</strong></td>
+<td width="50%" align="center" valign="middle"><a href="https://huggingface.co/shaikImthiyas"><img src="assets/social/huggingface.svg" width="40" height="40" alt="Hugging Face"></a><br><strong>Hugging Face</strong></td>
 </tr>
 </table>
 
-<img src="assets/angel-resting-tight.png" alt="" width="143">
+<hr>
 
-<p>Open to opportunities, work, and open source. Reach me at <a href="mailto:shaik.imthiyas.t@gmail.com">shaik.imthiyas.t@gmail.com</a>.</p>
-
-</div>
-
-<div align="center">
 <p><sub><strong>TECHNICAL COMMUNITIES &amp; PUBLISHING</strong></sub></p>
-<table width="100%">
+
+<table align="center" width="100%">
 <tr>
-<td width="33%" align="center" valign="middle"><a href="https://leetcode.com/u/ShaikMohamedImthiyas/"><img src="assets/social/leetcode.svg" width="24" height="24" alt="LeetCode"></a><br><sub>LeetCode</sub></td>
-<td width="33%" align="center" valign="middle"><a href="https://www.kaggle.com/shaikimthiyast"><img src="assets/social/kaggle.svg" width="24" height="24" alt="Kaggle"></a><br><sub>Kaggle</sub></td>
-<td width="33%" align="center" valign="middle"><a href="https://stackoverflow.com/users/33291449/shaik-mohamed-imthiyas-t"><img src="assets/social/stackoverflow.svg" width="24" height="24" alt="Stack Overflow"></a><br><sub>Stack Overflow</sub></td>
+<td width="50%" align="center" valign="middle"><a href="https://leetcode.com/u/ShaikMohamedImthiyas/"><img src="assets/social/leetcode.svg" width="24" height="24" alt="LeetCode"></a><br><sub>LeetCode</sub></td>
+<td width="50%" align="center" valign="middle"><a href="https://www.kaggle.com/shaikimthiyast"><img src="assets/social/kaggle.svg" width="24" height="24" alt="Kaggle"></a><br><sub>Kaggle</sub></td>
 </tr>
 <tr>
-<td width="33%" align="center" valign="middle"><a href="https://hashnode.com/@imthiyas"><img src="assets/social/hashnode.svg" width="24" height="24" alt="Hashnode"></a><br><sub>Hashnode</sub></td>
-<td width="33%" align="center" valign="middle"><a href="https://dev.to/shaik_mohamedimthiyast_"><img src="assets/social/devto.svg" width="24" height="24" alt="DEV Community"></a><br><sub>DEV Community</sub></td>
-<td width="33%" align="center" valign="middle"><a href="https://app.gitbook.com/o/JzRUyKZ0I7mHqISifCqZ/home"><img src="assets/social/gitbook.svg" width="24" height="24" alt="GitBook"></a><br><sub>GitBook</sub></td>
+<td width="50%" align="center" valign="middle"><a href="https://stackoverflow.com/users/33291449/shaik-mohamed-imthiyas-t"><img src="assets/social/stackoverflow.svg" width="24" height="24" alt="Stack Overflow"></a><br><sub>Stack Overflow</sub></td>
+<td width="50%" align="center" valign="middle"><a href="https://hashnode.com/@imthiyas"><img src="assets/social/hashnode.svg" width="24" height="24" alt="Hashnode"></a><br><sub>Hashnode</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="middle"><a href="https://dev.to/shaik_mohamedimthiyast_"><img src="assets/social/devto.svg" width="24" height="24" alt="DEV Community"></a><br><sub>DEV Community</sub></td>
+<td width="50%" align="center" valign="middle"><a href="https://app.gitbook.com/o/JzRUyKZ0I7mHqISifCqZ/home"><img src="assets/social/gitbook.svg" width="24" height="24" alt="GitBook"></a><br><sub>GitBook</sub></td>
 </tr>
 </table>
-</div>
 
+</td>
+<td width="140" align="center" valign="middle">
+<img src="assets/angel-resting-tight.png" alt="" width="120">
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center" valign="middle">
+<p>Open to opportunities, work, and open source. Reach me at <a href="mailto:shaik.imthiyas.t@gmail.com">shaik.imthiyas.t@gmail.com</a>.</p>
+</td>
+</tr>
+</table>
+
+</div>
 ---
 
 <div align="center">
