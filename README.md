@@ -13,7 +13,7 @@
     <td width="62%" valign="middle">
       <h1>SHAIK MOHAMED IMTHIYAS T</h1>
       <h3><code>f(patterns, people, systems) → solutions</code></h3>
-      <p><code>AI SYSTEMS · SOFTWARE ENGINEERING · SYSTEMS THINKING</code></p>
+      <p><code>AI SYSTEMS · SOFTWARE ENGINEERING · PRODUCT THINKING</code></p>
       <p><strong>Curiosity finds the pattern. Engineering gives it form.</strong></p>
       <p>Engineering student exploring the connections between human behaviour, intelligent systems and the structures that make technology work.</p>
       <p><code>OPEN TO INTERNSHIPS · COLLABORATIONS · OPEN SOURCE</code></p>
@@ -39,7 +39,7 @@ Most problems look unrelated until you find the structure connecting them.
 
 I'm drawn to those connections — between people and systems, behaviour and information, abstract ideas and working software. I look for patterns, question assumptions, build mental models, and test what survives contact with reality.
 
-That curiosity finds its way into my engineering: **Cambium Research**, exploring how knowledge becomes discovery, and **Horologium**, exploring how time becomes coordination.
+That curiosity takes shape in the systems I build: **Cambium Research**, exploring how scholarly information becomes actionable discovery, and **Horologium**, exploring how temporal complexity becomes reliable coordination.
 
 I don't just want to make systems work. I want to understand *why* they work, where they break, and what makes them worth building.
 
@@ -52,13 +52,14 @@ I don't just want to make systems work. I want to understand *why* they work, wh
 <td width="720" valign="top">
 <h3>01.1 CAMBIUM RESEARCH</h3>
 <p><em>Research opportunity discovery &amp; grant intelligence for modern scholarship.</em></p>
+<p><code>ACTIVE DEVELOPMENT · DEPLOYED</code></p>
 <blockquote><p>"Source before answer."</p></blockquote>
-<p><strong>Build.</strong> Next.js 16/React 19, NestJS 12, PostgreSQL 16 + pgvector, Redis + BullMQ, TypeORM, Zod, Socket.IO. Eight SQL migrations.</p>
-<p><strong>Evidence.</strong> 92 test files. CI: tests, DB gate, frontend build, E2E. Last run: tests passed; audit+E2E failed.</p>
-<p><strong>Limits.</strong> Email, SAML, Redis cache, PDF OCR need provider credentials.</p>
+<p><strong>Build.</strong> Next.js 16/React 19, NestJS 12, PostgreSQL 16 + pgvector, Redis + BullMQ, TypeORM, Zod, Socket.IO. Twelve SQL migrations.</p>
+<p><strong>Evidence.</strong> 103 test and spec files. Latest CI run (19 Dec 2026): backend, root unit tests, database migration gate and frontend build passed. Dependency/secret audit and Playwright E2E failed. Docker build was skipped.</p>
+<p><strong>Limits.</strong> Email, SAML, Redis cache and PDF OCR need provider credentials. The web app is reachable; the API health check timed out during the 19 Dec 2026 audit.</p>
 <p><kbd>Next.js 16</kbd> <kbd>React 19</kbd> <kbd>NestJS 12</kbd> <kbd>PostgreSQL 16</kbd> <kbd>pgvector</kbd> <kbd>Redis + BullMQ</kbd></p>
 <p><strong>Live:</strong> <a href="https://cambium-research.vercel.app">Web app</a> · <a href="https://cambium-api-ufj3.onrender.com/health">API health</a><br>
-<strong>Repository:</strong> <a href="https://github.com/kalviumcommunity/S92_Imthiyas_Capstone_Cambium">Institution capstone</a> (built from scratch) · <a href="https://github.com/shaikimthiyas/cambium-research">Personal parallel repo</a> (cloned after the capstone)</p>
+<strong>Repository:</strong> <a href="https://github.com/kalviumcommunity/S92_Imthiyas_Capstone_Cambium">Institution capstone</a> (original repository, built from scratch) · <a href="https://github.com/shaikimthiyas/cambium-research">Personal parallel repository</a> (created later from the capstone; currently mirrored)</p>
 </td>
 <td width="200" align="center" valign="middle">
 <img src="assets/beard-fragment-tight.png" alt="" style="display:block;margin:0 auto;" width="150">
@@ -74,12 +75,13 @@ I don't just want to make systems work. I want to understand *why* they work, wh
 <td width="720" valign="top">
 <h3>01.2 HOROLOGIUM</h3>
 <p><em>Time zone conversion, global scheduling &amp; meeting coordination.</em></p>
+<p><code>ACTIVE DEVELOPMENT · NOT DEPLOYED</code></p>
 <blockquote><p>"Keep time correct at the edges."</p></blockquote>
-<p><strong>Build.</strong> Express gateway, Vite client, Go NTP service, Redis, PostgreSQL, WebSocket, Zod, Docker.</p>
-<p><strong>Design.</strong> Marzullo consensus; DST-safe time math.</p>
-<p><strong>Evidence.</strong> 127 tests in 19 suites. CI passed.</p>
-<p><strong>State.</strong> Active solo project. No deployed URL.</p>
-<p><kbd>Express</kbd> <kbd>Vite</kbd> <kbd>TypeScript types</kbd> <kbd>Go</kbd> <kbd>Redis</kbd> <kbd>PostgreSQL</kbd> <kbd>Docker</kbd></p>
+<p><strong>Build.</strong> Node.js/Express gateway, Vite client, Go NTP service, Redis, PostgreSQL, WebSocket, Zod, Docker.</p>
+<p><strong>NTP service.</strong> The Go service in <code>server/ntp-stratum1</code> queries Stratum-1 time sources and serves time, consensus diagnostics and WebSocket pulse endpoints.</p>
+<p><strong>Implementation.</strong> Marzullo intersection consensus in the gateway; DST-safe time math.</p>
+<p><strong>Evidence.</strong> Local run (19 Dec 2026): 127 tests in 19 suites, all passed. Latest CI run (10 Nov 2026): passed.</p>
+<p><kbd>Node.js</kbd> <kbd>Express</kbd> <kbd>Vite</kbd> <kbd>JavaScript</kbd> <kbd>Go</kbd> <kbd>Redis</kbd> <kbd>PostgreSQL</kbd> <kbd>Docker</kbd></p>
 <p><strong>Repository:</strong> <a href="https://github.com/shaikimthiyas/horologium">shaikimthiyas/horologium</a></p>
 </td>
 </tr>
@@ -106,22 +108,22 @@ I work where intelligent information, reliable infrastructure, and human-facing 
 <td width="19.9%" valign="top" style="border:1px solid #30363d;border-radius:6px;padding:10px;background:#161b22;">
 <h4>01 / INTELLIGENCE &amp; RETRIEVAL</h4>
 <p>Making AI outputs traceable, grounded and measurable.</p>
-<p><kbd>RAG</kbd> &middot; <kbd>Retrieval</kbd> &middot; <kbd>Citation verification</kbd> &middot; <kbd>Evaluation</kbd></p>
+<p>Grounded retrieval, citation verification, evaluation design and source traceability.</p>
 </td>
 <td width="19.9%" valign="top" style="border:1px solid #30363d;border-radius:6px;padding:10px;background:#161b22;">
 <h4>02 / BACKEND &amp; PLATFORM ENGINEERING</h4>
 <p>Building reliable services, data contracts and asynchronous workflows.</p>
-<p><kbd>NestJS</kbd> &middot; <kbd>TypeORM</kbd> &middot; <kbd>Redis</kbd> &middot; <kbd>BullMQ</kbd> &middot; <kbd>APIs</kbd></p>
+<p>Service boundaries, API contracts, background queues, caching and data integrity.</p>
 </td>
 <td width="19.9%" valign="top" style="border:1px solid #30363d;border-radius:6px;padding:10px;background:#161b22;">
 <h4>03 / DISTRIBUTED SYSTEMS &amp; TEMPORAL COMPUTING</h4>
 <p>Engineering correctness across clocks, time zones and coordination.</p>
-<p><kbd>Time zones</kbd> &middot; <kbd>DST</kbd> &middot; <kbd>Go</kbd> &middot; <kbd>NTP</kbd> &middot; <kbd>Marzullo</kbd></p>
+<p>DST transitions, ambiguous local times, NTP clock agreement and fault-tolerant consensus.</p>
 </td>
 <td width="19.9%" valign="top" style="border:1px solid #30363d;border-radius:6px;padding:10px;background:#161b22;">
 <h4>04 / PRODUCT &amp; INTERFACE ENGINEERING</h4>
 <p>Turning complex capabilities into clear, predictable user experiences.</p>
-<p><kbd>Next.js</kbd> &middot; <kbd>React</kbd> &middot; <kbd>Vite</kbd> &middot; <kbd>Typed interfaces</kbd></p>
+<p>Typed interfaces, interaction design, accessible states and predictable front-end behaviour.</p>
 </td>
 </tr>
 </table>
@@ -132,7 +134,7 @@ I work where intelligent information, reliable infrastructure, and human-facing 
 
 ## 04 // TECHNOLOGY MATRIX
 
-*Verified from source code. Every tag links to the tool or project.*
+*Current working inventory. Every tag links to the tool or project.*
 
 <table width="100%">
 <tr>
@@ -140,8 +142,8 @@ I work where intelligent information, reliable infrastructure, and human-facing 
 <h3>&#9812;&#xFE0E;</h3>
 <p><strong>KING / LANGUAGES &amp; FOUNDATIONS</strong></p>
 <p>Programming and computational foundations.</p>
-      <p><a href="https://www.python.org"><img src="assets/matrix/python.svg" alt="Python" width="32" height="32"></a> <a href="https://dev.java/"><img src="assets/matrix/java.svg" alt="Java" width="32" height="32"></a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="assets/matrix/javascript.svg" alt="JavaScript" width="32" height="32"></a> <a href="https://www.typescriptlang.org"><img src="assets/matrix/typescript.svg" alt="TypeScript" width="32" height="32"></a> <a href="https://en.wikipedia.org/wiki/SQL"><img src="assets/matrix/sql.svg" alt="SQL" width="32" height="32"></a></p>
-<p><a href="https://www.python.org"><kbd>Python</kbd></a> &middot; <a href="https://dev.java/"><kbd>Java</kbd></a> &middot; <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><kbd>JavaScript</kbd></a> &middot; <a href="https://www.typescriptlang.org"><kbd>TypeScript</kbd></a> &middot; <a href="https://en.wikipedia.org/wiki/SQL"><kbd>SQL</kbd></a></p>
+      <p><a href="https://www.python.org"><img src="assets/matrix/python.svg" alt="Python" width="32" height="32"></a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="assets/matrix/javascript.svg" alt="JavaScript" width="32" height="32"></a> <a href="https://www.typescriptlang.org"><img src="assets/matrix/typescript.svg" alt="TypeScript" width="32" height="32"></a> <a href="https://en.wikipedia.org/wiki/SQL"><img src="assets/matrix/sql.svg" alt="SQL" width="32" height="32"></a></p>
+<p><a href="https://www.python.org"><kbd>Python</kbd></a> &middot; <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><kbd>JavaScript</kbd></a> &middot; <a href="https://www.typescriptlang.org"><kbd>TypeScript</kbd></a> &middot; <a href="https://en.wikipedia.org/wiki/SQL"><kbd>SQL</kbd></a></p>
 </td>
 <td width="33%" valign="top" align="center">
 <h3>&#9813;&#xFE0E;</h3>
@@ -177,53 +179,73 @@ I work where intelligent information, reliable infrastructure, and human-facing 
 <h3>&#9823;&#xFE0E;</h3>
 <p><strong>PAWN / ENGINEERING TOOLS</strong></p>
 <p>Building, testing, shipping and operating software.</p>
-      <p><a href="https://www.docker.com"><img src="assets/matrix/docker.svg" alt="Docker" width="32" height="32"></a> <a href="https://git-scm.com"><img src="assets/matrix/git.svg" alt="Git" width="32" height="32"></a> <a href="https://github.com"><img src="assets/matrix/github.svg" alt="GitHub" width="32" height="32"></a> <a href="https://github.com/features/actions"><img src="assets/matrix/githubactions.svg" alt="GitHub Actions" width="32" height="32"></a> <a href="https://antigravity.google/"><img src="assets/matrix/antigravity.svg" alt="Antigravity" width="32" height="32"></a> <a href="https://github.com/shaikimthiyas/cambium-research/actions"><img src="assets/matrix/testing.svg" alt="Testing" width="32" height="32"></a> <a href="https://github.com/shaikimthiyas/horologium"><img src="assets/matrix/ntp-dst.svg" alt="NTP / DST" width="32" height="32"></a></p>
-<p><a href="https://www.docker.com"><kbd>Docker</kbd></a> &middot; <a href="https://git-scm.com"><kbd>Git</kbd></a> &middot; <a href="https://github.com"><kbd>GitHub</kbd></a> &middot; <a href="https://github.com/features/actions"><kbd>GitHub Actions</kbd></a> &middot; <a href="https://antigravity.google/"><kbd>Antigravity</kbd></a> &middot; <a href="https://github.com/shaikimthiyas/cambium-research/actions"><kbd>Testing</kbd></a> &middot; <a href="https://github.com/shaikimthiyas/horologium"><kbd>NTP / DST</kbd></a></p>
+      <p><a href="https://www.docker.com"><img src="assets/matrix/docker.svg" alt="Docker" width="32" height="32"></a> <a href="https://git-scm.com"><img src="assets/matrix/git.svg" alt="Git" width="32" height="32"></a> <a href="https://github.com"><img src="assets/matrix/github.svg" alt="GitHub" width="32" height="32"></a> <a href="https://github.com/features/actions"><img src="assets/matrix/githubactions.svg" alt="GitHub Actions" width="32" height="32"></a> <a href="https://antigravity.google/"><img src="assets/matrix/antigravity.svg" alt="Antigravity" width="32" height="32"></a> <a href="https://github.com/shaikimthiyas/cambium-research/actions"><img src="assets/matrix/testing.svg" alt="Testing" width="32" height="32"></a></p>
+<p><a href="https://www.docker.com"><kbd>Docker</kbd></a> &middot; <a href="https://git-scm.com"><kbd>Git</kbd></a> &middot; <a href="https://github.com"><kbd>GitHub</kbd></a> &middot; <a href="https://github.com/features/actions"><kbd>GitHub Actions</kbd></a> &middot; <a href="https://antigravity.google/"><kbd>Antigravity</kbd></a> &middot; <a href="https://github.com/shaikimthiyas/cambium-research/actions"><kbd>Testing</kbd></a></p>
 </td>
 </tr>
 </table>
 
-<p align="center"><sub>36 technologies &amp; concepts &middot; 6 disciplines &middot; each tag is a link</sub></p>
+<p align="center"><sub>34 technologies &amp; concepts &middot; 6 disciplines &middot; each tag is a link</sub></p>
 
 <p align="center"><sub><strong>ENGINEERING FOUNDATIONS</strong></sub></p>
-<p align="center"><sub>Data Structures &amp; Algorithms &mdash; studying &middot; Object-Oriented Programming &mdash; working with &middot; Operating Systems &mdash; studying &middot; Database Management Systems &mdash; working with &middot; Computer Networks &mdash; working with &middot; System Design &mdash; working with &middot; Distributed Systems &mdash; working with &middot; Security &amp; Authentication &mdash; working with &middot; Software Testing &mdash; working with &middot; Observability &mdash; working with</sub></p>
+<table border="0" width="100%">
+<tr>
+<td valign="top">
+<sub><strong>CORE CS</strong><br>
+Data Structures &amp; Algorithms &mdash; studying&nbsp;&middot; Object-Oriented Programming &mdash; working&nbsp;with&nbsp;&middot; Operating Systems &mdash; studying&nbsp;&middot; Database Management Systems &mdash; working&nbsp;with&nbsp;&middot; Computer Networks &mdash; working&nbsp;with</sub>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<sub><strong>SYSTEMS</strong><br>
+System Design &mdash; working&nbsp;with&nbsp;&middot; Distributed Systems &mdash; working&nbsp;with&nbsp;&middot; Security &amp; Authentication &mdash; working&nbsp;with</sub>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<sub><strong>ENGINEERING PRACTICE</strong><br>
+Software Testing &mdash; working&nbsp;with&nbsp;&middot; Observability &mdash; working&nbsp;with</sub>
+</td>
+</tr>
+</table>
 
 ---
 
 ## 05 // GITHUB ACTIVITY
 
-*Live commits, CI runs, health checks, and public GitHub activity.*
+*An evolving record of public engineering activity, repository health and verified development signals.*
 
 <div align="center">
-  <img src="assets/engineering-telemetry.svg" alt="" width="100%">
+  <img src="assets/engineering-telemetry.svg" alt="Engineering telemetry: two tracked projects, commits in the last 30 days, latest CI results, configured health checks and last sync time." width="100%">
 </div>
 
-*Generated by GitHub Actions from GitHub API data and live HTTP checks. Raw data: [engineering-data.json](assets/data/engineering-data.json)*
+<!-- TELEMETRY:LAST-REFRESHED:START -->
+*Engineering telemetry last refreshed: 19 DEC 2026 / 12:24 UTC. Generated twice daily by GitHub Actions from GitHub REST API data and configured HTTP health checks. Raw data: [engineering-data.json](assets/data/engineering-data.json).*
+<!-- TELEMETRY:LAST-REFRESHED:END -->
 
-### 05.1 GITHUB ACTIVITY
+### 05.1 CONTRIBUTION SNAPSHOTS
 
 <table border="0" width="100%" style="border:1px solid #30363d;border-radius:8px;background:#161b22;padding:4px;">
   <tr>
-    <td width="44%" align="center" valign="middle">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shaikimthiyas&layout=compact&theme=dark&cache_seconds=0" alt="" width="100%">
+    <td width="40%" align="center" valign="middle">
+      <img src="https://raw.githubusercontent.com/shaikimthiyas/shaikimthiyas/languages-output/languages.svg" alt="Most used languages" width="100%">
     </td>
-    <td width="56%" align="center" valign="middle">
-      <img src="https://github-readme-stats.vercel.app/api?username=shaikimthiyas&show_icons=true&theme=dark&cache_seconds=0" alt="" width="100%">
+    <td width="60%" align="center" valign="middle">
+      <img src="https://raw.githubusercontent.com/shaikimthiyas/shaikimthiyas/stats-output/stats.svg" alt="GitHub activity statistics" width="100%">
     </td>
   </tr>
 </table>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shaikimthiyas&theme=dark&cache_seconds=0" alt="" width="100%">
-
+  <img src="https://raw.githubusercontent.com/shaikimthiyas/shaikimthiyas/streak-output/streak.svg" alt="Contribution streak" width="100%">
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/shaikimthiyas/shaikimthiyas/activity-graph-output/activity-graph.svg" alt="" width="100%">
+  <img src="https://raw.githubusercontent.com/shaikimthiyas/shaikimthiyas/activity-graph-output/activity-graph.svg" alt="Contribution activity graph over the last year" width="100%">
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/shaikimthiyas/shaikimthiyas/pacman-output/bomberman-contribution-graph-dark.svg" alt="" width="100%">
+  <img src="https://raw.githubusercontent.com/shaikimthiyas/shaikimthiyas/pacman-output/bomberman-contribution-graph-dark.svg" alt="Bomberman-style contribution graph" width="100%">
 </div>
 
 ---
@@ -240,14 +262,13 @@ Five movements turn a question into code and evidence.
 <tr style="border-bottom:1px solid #30363d;">
 <th align="left" style="padding:6px;font-family:monospace;font-size:11px;">#</th>
 <th align="left" style="padding:6px;font-family:monospace;font-size:11px;">Movement</th>
-<th align="left" style="padding:6px;font-family:monospace;font-size:11px;">Paired signal</th>
-<th align="left" style="padding:6px;font-family:monospace;font-size:11px;">What it does</th>
+<th align="left" style="padding:6px;font-family:monospace;font-size:11px;">Engineering action</th>
 </tr>
-<tr><td style="padding:6px;">01</td><td style="padding:6px;"><strong>Perspective</strong></td><td style="padding:6px;">Signal / Noise</td><td style="padding:6px;">Frame the problem; separate signal from noise</td></tr>
-<tr><td style="padding:6px;">02</td><td style="padding:6px;"><strong>Inference</strong></td><td style="padding:6px;">Interference</td><td style="padding:6px;">State a guess; test it against other views</td></tr>
-<tr><td style="padding:6px;">03</td><td style="padding:6px;"><strong>Conversation</strong></td><td style="padding:6px;">Diffusion</td><td style="padding:6px;">Share and challenge across people and systems</td></tr>
-<tr><td style="padding:6px;">04</td><td style="padding:6px;"><strong>Migration</strong></td><td style="padding:6px;">Inertia</td><td style="padding:6px;">Move the system; overcome resistance to change</td></tr>
-<tr><td style="padding:6px;">05</td><td style="padding:6px;"><strong>Calibration</strong></td><td style="padding:6px;">—</td><td style="padding:6px;">Correct the work when evidence disagrees</td></tr>
+<tr><td style="padding:6px;">01</td><td style="padding:6px;"><strong>Perspective</strong></td><td style="padding:6px;">Frame the problem and constraints.</td></tr>
+<tr><td style="padding:6px;">02</td><td style="padding:6px;"><strong>Inference</strong></td><td style="padding:6px;">Form hypotheses and test assumptions.</td></tr>
+<tr><td style="padding:6px;">03</td><td style="padding:6px;"><strong>Conversation</strong></td><td style="padding:6px;">Challenge ideas through feedback.</td></tr>
+<tr><td style="padding:6px;">04</td><td style="padding:6px;"><strong>Migration</strong></td><td style="padding:6px;">Translate understanding into implementation.</td></tr>
+<tr><td style="padding:6px;">05</td><td style="padding:6px;"><strong>Calibration</strong></td><td style="padding:6px;">Measure outcomes and correct failures.</td></tr>
 </table>
     </td>
     <td width="20%" align="center" valign="middle"><img src="assets/hand-right.png" alt="" align="center" width="280"></td>
@@ -264,13 +285,13 @@ Five movements turn a question into code and evidence.
 <p>I am interested in the engineering questions beneath the implementation — where correctness is difficult, assumptions become visible, and systems must earn trust.</p>
 
 <p><strong>01 — Can an AI answer be traced back to what actually supports it?</strong></p>
-<p>Exploring grounded retrieval, citation verification, and evaluation methods that expose unsupported or unreliable answers. Investigated through Cambium Research.</p>
+<p>Cambium Research tests this with a <a href="https://github.com/shaikimthiyas/cambium-research/blob/main/server/src/modules/assistant/citation-verifier.service.ts">citation verifier</a>, a <a href="https://github.com/shaikimthiyas/cambium-research/blob/main/server/src/modules/ai/evaluation/ai-evaluation.harness.spec.ts">RAG evaluation harness</a> and a <a href="https://github.com/shaikimthiyas/cambium-research/blob/main/server/src/modules/ai/evaluation/golden-dataset.json">golden dataset</a>. The work checks whether generated answers cite sources that actually support them.</p>
 
 <p><strong>02 — How does software preserve temporal correctness across a global system?</strong></p>
-<p>Investigating ambiguous local times, daylight-saving transitions, clock agreement, and the edge cases that make scheduling deceptively difficult. Explored through Horologium.</p>
+<p>Horologium implements <a href="https://github.com/shaikimthiyas/horologium/blob/main/server/services/marzullo.js">Marzullo's intersection algorithm</a> to reject falseticker time sources, with tests for <a href="https://github.com/shaikimthiyas/horologium/blob/main/tests/unit/marzullo.test.js">consensus</a> and <a href="https://github.com/shaikimthiyas/horologium/blob/main/tests/unit/timeMath.test.js">DST-aware time math</a>. The Go NTP service uses Stratum-1 queries and serves consensus diagnostics.</p>
 
 <p><strong>03 — Can database changes be made repeatable without compromising system integrity?</strong></p>
-<p>Examining idempotent migrations, PostgreSQL schema evolution, and automated migration gates for systems that must remain consistent across environments. Investigated through Cambium Research.</p>
+<p>Cambium Research keeps <a href="https://github.com/shaikimthiyas/cambium-research/tree/main/server/src/database/migrations">twelve versioned SQL migrations</a>. Its <a href="https://github.com/shaikimthiyas/cambium-research/blob/main/.github/workflows/ci.yml">CI migration gate</a> applies the schema and migrations twice to check repeatability across environments.</p>
 </td>
 <td width="20%" align="center" valign="middle">
 <img src="assets/crowned-bust-tight.png" alt="" style="display:block;margin:0 auto;" width="112">
@@ -282,36 +303,53 @@ Five movements turn a question into code and evidence.
 
 ## 08 // CONTACT
 
-<table class="card" width="100%" style="border:1px solid #30363d;border-radius:8px;background:#161b22;">
+<table class="card" width="100%" style="width:100%;border:1px solid #30363d;border-radius:8px;background:#161b22;">
 <tr>
-<td align="center" width="122"><a href="https://github.com/shaikimthiyas"><img src="assets/social/github.svg" width="32" height="32" alt=""></a><br><sub><strong>GitHub</strong></sub></td>
-<td align="center" width="122"><a href="https://www.linkedin.com/in/shaik-mohamed-imthiyas/"><img src="assets/social/linkedin.svg" width="32" height="32" alt=""></a><br><sub><strong>LinkedIn</strong></sub></td>
-<td align="center" width="122"><a href="https://leetcode.com/u/ShaikMohamedImthiyas/"><img src="assets/social/leetcode.svg" width="32" height="32" alt=""></a><br><sub><strong>LeetCode</strong></sub></td>
-<td align="center" width="122"><a href="https://x.com/shaik_imthiyas_"><img src="assets/social/x.svg" width="32" height="32" alt=""></a><br><sub><strong>X</strong></sub></td>
-<td align="center" width="122"><a href="https://huggingface.co/shaikImthiyas"><img src="assets/social/huggingface.svg" width="32" height="32" alt=""></a><br><sub><strong>Hugging Face</strong></sub></td>
-<td width="170" rowspan="3" align="center" valign="middle">
+<td align="center" valign="top">
+<p><sub><strong>PRIMARY PROFESSIONAL PRESENCE</strong></sub></p>
+<table border="0" width="100%" style="width:100%;max-width:420px;margin:0 auto;border-collapse:collapse;">
+<tr>
+<td width="50%" align="center" valign="middle" style="padding:8px 4px;"><a href="https://github.com/shaikimthiyas"><img src="assets/social/github.svg" width="36" height="36" alt="GitHub"></a><br><sub><strong>GitHub</strong></sub></td>
+<td width="50%" align="center" valign="middle" style="padding:8px 4px;"><a href="https://www.linkedin.com/in/shaik-mohamed-imthiyas/"><img src="assets/social/linkedin.svg" width="36" height="36" alt="LinkedIn"></a><br><sub><strong>LinkedIn</strong></sub></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="middle" style="padding:8px 4px;"><a href="https://x.com/shaik_imthiyas_"><img src="assets/social/x.svg" width="36" height="36" alt="X"></a><br><sub><strong>X</strong></sub></td>
+<td width="50%" align="center" valign="middle" style="padding:8px 4px;"><a href="https://huggingface.co/shaikImthiyas"><img src="assets/social/huggingface.svg" width="36" height="36" alt="Hugging Face"></a><br><sub><strong>Hugging Face</strong></sub></td>
+</tr>
+</table>
+</td>
+<td width="170" rowspan="2" align="center" valign="middle">
 <img src="assets/angel-resting-tight.png" alt="" width="143" align="absbottom">
 </td>
 </tr>
 <tr>
-<td align="center" width="122"><a href="https://www.kaggle.com/shaikimthiyast"><img src="assets/social/kaggle.svg" width="32" height="32" alt=""></a><br><sub><strong>Kaggle</strong></sub></td>
-<td align="center" width="122"><a href="https://stackoverflow.com/users/33291449/shaik-mohamed-imthiyas-t"><img src="assets/social/stackoverflow.svg" width="32" height="32" alt=""></a><br><sub><strong>Stack Overflow</strong></sub></td>
-<td align="center" width="122"><a href="https://hashnode.com/@imthiyas"><img src="assets/social/hashnode.svg" width="32" height="32" alt=""></a><br><sub><strong>Hashnode</strong></sub></td>
-<td align="center" width="122"><a href="https://dev.to/shaik_mohamedimthiyast_"><img src="assets/social/devto.svg" width="32" height="32" alt=""></a><br><sub><strong>Dev.to</strong></sub></td>
-<td align="center" width="122"><a href="https://app.gitbook.com/o/JzRUyKZ0I7mHqISifCqZ/home"><img src="assets/social/gitbook.svg" width="32" height="32" alt=""></a><br><sub><strong>GitBook</strong></sub></td>
-</tr>
-<tr>
-<td colspan="5" align="left" valign="middle">
+<td align="left" valign="middle">
 <p>Open to opportunities, work, and open source. Reach me at <a href="mailto:shaik.imthiyas.t@gmail.com">shaik.imthiyas.t@gmail.com</a>.</p>
 </td>
 </tr>
 </table>
 
+<div align="center">
+<p><sub><strong>TECHNICAL COMMUNITIES &amp; PUBLISHING</strong></sub></p>
+<table border="0" width="100%">
+<tr>
+<td width="33%" align="center" valign="middle"><a href="https://leetcode.com/u/ShaikMohamedImthiyas/"><img src="assets/social/leetcode.svg" width="24" height="24" alt="LeetCode"></a><br><sub>LeetCode</sub></td>
+<td width="33%" align="center" valign="middle"><a href="https://www.kaggle.com/shaikimthiyast"><img src="assets/social/kaggle.svg" width="24" height="24" alt="Kaggle"></a><br><sub>Kaggle</sub></td>
+<td width="33%" align="center" valign="middle"><a href="https://stackoverflow.com/users/33291449/shaik-mohamed-imthiyas-t"><img src="assets/social/stackoverflow.svg" width="24" height="24" alt="Stack Overflow"></a><br><sub>Stack Overflow</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="middle"><a href="https://hashnode.com/@imthiyas"><img src="assets/social/hashnode.svg" width="24" height="24" alt="Hashnode"></a><br><sub>Hashnode</sub></td>
+<td width="33%" align="center" valign="middle"><a href="https://dev.to/shaik_mohamedimthiyast_"><img src="assets/social/devto.svg" width="24" height="24" alt="DEV Community"></a><br><sub>DEV Community</sub></td>
+<td width="33%" align="center" valign="middle"><a href="https://app.gitbook.com/o/JzRUyKZ0I7mHqISifCqZ/home"><img src="assets/social/gitbook.svg" width="24" height="24" alt="GitBook"></a><br><sub>GitBook</sub></td>
+</tr>
+</table>
+</div>
+
 ---
 
 <div align="center">
 
-<img src="assets/closing-inscription.svg" alt="" width="100%">
+<img src="assets/closing-inscription.svg" alt="The work is the argument. Ideas propose. Evidence decides." width="100%">
 
 <br><br>
 

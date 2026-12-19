@@ -2,6 +2,7 @@
 
 import importlib.util
 import json
+import tempfile
 import unittest
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
@@ -204,6 +205,50 @@ class TelemetryTests(unittest.TestCase):
         rendered = telemetry.render_svg(snapshot)
         self.assertIn("NO TRACKED PROJECTS", rendered)
         self.assertIn("NOT CONFIGURED", rendered)
+
+    def test_readme_timestamp_updates_between_markers_and_preserves_newlines(self):
+        snapshot = telemetry.build_snapshot(
+            now=NOW,
+            json_get=make_fetcher(),
+            status_get=make_status_getter(ok=True),
+        )
+        original = (
+            "before\r\n"
+            "<!-- TELEMETRY:LAST-REFRESHED:START -->\r\n"
+            "*Engineering telemetry last refreshed: 01 JAN 2026 / 00:00 UTC. Old.*\r\n"
+            "<!-- TELEMETRY:LAST-REFRESHED:END -->\r\n"
+            "after\r\n"
+        )
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "README.md"
+            path.write_bytes(original.encode("utf-8"))
+
+            self.assertTrue(telemetry.update_readme_timestamp(path, snapshot))
+            updated = path.read_bytes().decode("utf-8")
+            self.assertIn(
+                "*Engineering telemetry last refreshed: 15 DEC 2026 / 16:00 UTC. "
+                "Generated twice daily by GitHub Actions from GitHub REST API data and configured HTTP health checks. "
+                "Raw data: [engineering-data.json](assets/data/engineering-data.json).*",
+                updated,
+            )
+            self.assertNotIn("01 JAN 2026", updated)
+            self.assertNotIn("\n", updated.replace("\r\n", ""))
+            self.assertTrue(updated.startswith("before\r\n<!-- TELEMETRY:LAST-REFRESHED:START -->\r\n"))
+            self.assertTrue(updated.endswith("<!-- TELEMETRY:LAST-REFRESHED:END -->\r\nafter\r\n"))
+            self.assertFalse(telemetry.update_readme_timestamp(path, snapshot))
+            self.assertEqual(path.read_bytes().decode("utf-8"), updated)
+
+    def test_readme_timestamp_skips_when_markers_are_missing(self):
+        snapshot = telemetry.build_snapshot(
+            now=NOW,
+            json_get=make_fetcher(),
+            status_get=make_status_getter(ok=True),
+        )
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "README.md"
+            path.write_bytes(b"no markers\n")
+            self.assertFalse(telemetry.update_readme_timestamp(path, snapshot))
+            self.assertEqual(path.read_bytes(), b"no markers\n")
 
 
 if __name__ == "__main__":

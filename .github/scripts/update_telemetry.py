@@ -22,6 +22,8 @@ API_BASE = "https://api.github.com"
 USER_AGENT = "ProfileTelemetryBot/1.0"
 DEFAULT_TIMEOUT = 15
 TIMESTAMP_KEYS = {"generated_at", "fetched_at", "checked_at"}
+README_REFRESH_START = "<!-- TELEMETRY:LAST-REFRESHED:START -->"
+README_REFRESH_END = "<!-- TELEMETRY:LAST-REFRESHED:END -->"
 
 PROJECTS = [
     {
@@ -527,6 +529,44 @@ def render_svg(snapshot: dict) -> str:
 '''
 
 
+def render_readme_refresh_line(snapshot: dict) -> str:
+    updated = format_timestamp(snapshot.get("generated_at"))
+    return (
+        f"*Engineering telemetry last refreshed: {updated}. "
+        "Generated twice daily by GitHub Actions from GitHub REST API data and configured HTTP health checks. "
+        "Raw data: [engineering-data.json](assets/data/engineering-data.json).*"
+    )
+
+
+def update_readme_timestamp(readme_path: Path, snapshot: dict) -> bool:
+    """Keep the README refresh line in sync with the telemetry snapshot."""
+    path = Path(readme_path)
+    if not path.exists():
+        return False
+
+    with path.open("r", encoding="utf-8", newline="") as handle:
+        text = handle.read()
+
+    start = text.find(README_REFRESH_START)
+    end = text.find(README_REFRESH_END)
+    if start == -1 or end == -1 or end < start:
+        return False
+
+    newline = "\r\n" if "\r\n" in text else "\n"
+    replacement = (
+        f"{README_REFRESH_START}{newline}"
+        f"{render_readme_refresh_line(snapshot)}{newline}"
+        f"{README_REFRESH_END}"
+    )
+    new_text = text[:start] + replacement + text[end + len(README_REFRESH_END):]
+    if new_text == text:
+        return False
+
+    with path.open("w", encoding="utf-8", newline="") as handle:
+        handle.write(new_text)
+    return True
+
+
 def write_outputs(snapshot: dict, data_path: Path, svg_path: Path):
     """Write JSON + SVG only when telemetry state changed. Returns (changed, data)."""
     existing = None
@@ -558,12 +598,15 @@ def main() -> int:
     base_dir = Path(__file__).resolve().parents[2]
     data_path = base_dir / "assets" / "data" / "engineering-data.json"
     svg_path = base_dir / "assets" / "engineering-telemetry.svg"
+    readme_path = base_dir / "README.md"
     token = os.environ.get("GITHUB_TOKEN") or None
 
     snapshot = build_snapshot(now=utc_now(), token=token)
     changed, current = write_outputs(snapshot, data_path, svg_path)
+    readme_changed = update_readme_timestamp(readme_path, current)
     summary = summarize(current)
     print("Engineering telemetry updated." if changed else "Engineering telemetry unchanged.")
+    print("README refresh timestamp updated." if readme_changed else "README refresh timestamp unchanged.")
     print(f"Tracked projects: {summary['projects_value']}")
     print(f"Commits / 30d: {summary['commits_value']}")
     print(f"CI latest completed: {summary['ci_value']}")
