@@ -308,44 +308,37 @@ Five movements turn a question into code and evidence.
 ---
 
 ## 08 // CONTACT
-
-<div align="center">
-
-<table align="center" width="100%" style="width:100%;border-collapse:collapse;border:1px solid #30363d;border-radius:8px;background:#161b22;">
+<table>
+<tbody>
 <tr>
-<td width="100%" align="center" valign="top" style="padding:14px 16px 0;text-align:center;vertical-align:top;">
-<img align="left" src="assets/contact-spacer.svg" width="868" height="14" alt="">
-<img align="left" src="assets/contact-spacer.svg" width="139" height="10" alt="">
-<img align="left" src="assets/contact-heading-primary.svg" width="330" height="26" alt="PRIMARY PROFESSIONAL PRESENCE">
-<table align="right"><tr><td width="257" height="358" align="center" valign="middle"><img src="assets/angel-resting-tight.png" alt="" width="200" style="display:block;max-width:100%;max-height:100%;height:auto;margin:0 auto;object-fit:contain;"></td></tr></table>
-<img align="left" src="assets/contact-spacer.svg" width="608" height="14" alt="">
-<table align="left"><tr><td width="151" height="110" align="center" valign="middle"><a href="https://github.com/shaikimthiyas"><img src="assets/social/github.svg" width="36" height="36" alt="GitHub"></a><br><sub><strong>GitHub</strong></sub></td></tr></table>
-<table align="left"><tr><td width="151" height="110" align="center" valign="middle"><a href="https://www.linkedin.com/in/shaik-mohamed-imthiyas/"><img src="assets/social/linkedin.svg" width="36" height="36" alt="LinkedIn"></a><br><sub><strong>LinkedIn</strong></sub></td></tr></table>
-<table align="left"><tr><td width="151" height="110" align="center" valign="middle"><a href="https://x.com/shaik_imthiyas_"><img src="assets/social/x.svg" width="36" height="36" alt="X"></a><br><sub><strong>X</strong></sub></td></tr></table>
-<table align="left"><tr><td width="151" height="110" align="center" valign="middle"><a href="https://huggingface.co/shaikImthiyas"><img src="assets/social/huggingface.svg" width="36" height="36" alt="Hugging Face"></a><br><sub><strong>Hugging Face</strong></sub></td></tr></table>
-<img align="left" src="assets/contact-spacer.svg" width="608" height="14" alt="">
-<img align="left" src="assets/contact-rule.svg" width="608" height="1" alt="">
-<img align="left" src="assets/contact-spacer.svg" width="608" height="14" alt="">
-<img align="left" src="assets/contact-spacer.svg" width="139" height="10" alt="">
-<img align="left" src="assets/contact-heading-technical.svg" width="330" height="20" alt="TECHNICAL COMMUNITIES &amp; PUBLISHING">
-<img align="left" src="assets/contact-spacer.svg" width="608" height="14" alt="">
-<table align="left"><tr><td width="100" height="128" align="center" valign="middle"><a href="https://leetcode.com/u/ShaikMohamedImthiyas/"><img src="assets/social/leetcode.svg" width="24" height="24" alt="LeetCode"></a><br><sub>LeetCode</sub></td></tr></table>
-<table align="left"><tr><td width="100" height="128" align="center" valign="middle"><a href="https://www.kaggle.com/shaikimthiyast"><img src="assets/social/kaggle.svg" width="24" height="24" alt="Kaggle"></a><br><sub>Kaggle</sub></td></tr></table>
-<table align="left"><tr><td width="100" height="128" align="center" valign="middle"><a href="https://stackoverflow.com/users/33291449/shaik-mohamed-imthiyas-t"><img src="assets/social/stackoverflow.svg" width="24" height="24" alt="Stack Overflow"></a><br><sub>Stack Overflow</sub></td></tr></table>
-<table align="left"><tr><td width="100" height="128" align="center" valign="middle"><a href="https://hashnode.com/@imthiyas"><img src="assets/social/hashnode.svg" width="24" height="24" alt="Hashnode"></a><br><sub>Hashnode</sub></td></tr></table>
-<table align="left"><tr><td width="100" height="128" align="center" valign="middle"><a href="https://dev.to/shaik_mohamedimthiyast_"><img src="assets/social/devto.svg" width="24" height="24" alt="DEV Community"></a><br><sub>DEV Community</sub></td></tr></table>
-<table align="left"><tr><td width="100" height="128" align="center" valign="middle"><a href="https://app.gitbook.com/o/JzRUyKZ0I7mHqISifCqZ/home"><img src="assets/social/gitbook.svg" width="24" height="24" alt="GitBook"></a><br><sub>GitBook</sub></td></tr></table>
-<br clear="all">
+<td>
+
+<table align="right"><tbody><tr><td height="249" align="center" valign="middle"><picture><source media="(max-width:359px)" srcset="assets/angel-contact-320.png"><source media="(max-width:389px)" srcset="assets/angel-contact-360.png"><source media="(max-width:767px)" srcset="assets/angel-contact-390.png"><img src="assets/angel-contact-desktop.png" alt="Resting angel statue"></picture></td></tr></tbody></table>
+<picture><source media="(max-width:359px)" srcset="assets/contact-zero.svg"><source media="(max-width:389px)" srcset="assets/contact-offset-360.svg"><source media="(max-width:767px)" srcset="assets/contact-offset-390.svg"><img align="left" src="assets/contact-offset.svg" alt=""></picture>
+<table align="left"><tbody><tr><td width="103" height="118" align="center" valign="middle"><a href="https://github.com/shaikimthiyas"><img src="assets/social/github.svg" width="36" height="36" alt="GitHub"></a><br><strong>GitHub</strong></td></tr></tbody></table>
+<table align="left"><tbody><tr><td width="103" height="118" align="center" valign="middle"><a href="https://www.linkedin.com/in/shaik-mohamed-imthiyas/"><img src="assets/social/linkedin.svg" width="36" height="36" alt="LinkedIn"></a><br><strong>LinkedIn</strong></td></tr></tbody></table>
+<table align="left"><tbody><tr><td width="103" height="118" align="center" valign="middle"><a href="https://leetcode.com/u/ShaikMohamedImthiyas/"><img src="assets/social/leetcode.svg" width="36" height="36" alt="LeetCode"></a><br><strong>LeetCode</strong></td></tr></tbody></table>
+<table align="left"><tbody><tr><td width="103" height="118" align="center" valign="middle"><a href="https://x.com/shaik_imthiyas_"><img src="assets/social/x.svg" width="36" height="36" alt="X"></a><br><strong>X</strong></td></tr></tbody></table>
+<table align="left"><tbody><tr><td width="103" height="118" align="center" valign="middle"><a href="https://huggingface.co/shaikImthiyas"><img src="assets/social/huggingface.svg" width="36" height="36" alt="Hugging Face"></a><br><strong>Hugging Face</strong></td></tr></tbody></table>
+<table align="left"><tbody><tr><td width="103" height="118" align="center" valign="middle"><a href="https://www.kaggle.com/shaikimthiyast"><img src="assets/social/kaggle.svg" width="24" height="24" alt="Kaggle"></a><br><sub>Kaggle</sub></td></tr></tbody></table>
+<table align="left"><tbody><tr><td width="103" height="118" align="center" valign="middle"><a href="https://stackoverflow.com/users/33291449/shaik-mohamed-imthiyas-t"><img src="assets/social/stackoverflow.svg" width="24" height="24" alt="Stack Overflow"></a><br><sub>Stack Overflow</sub></td></tr></tbody></table>
+<table align="left"><tbody><tr><td width="103" height="118" align="center" valign="middle"><a href="https://hashnode.com/@imthiyas"><img src="assets/social/hashnode.svg" width="24" height="24" alt="Hashnode"></a><br><sub>Hashnode</sub></td></tr></tbody></table>
+<table align="left"><tbody><tr><td width="103" height="118" align="center" valign="middle"><a href="https://dev.to/shaik_mohamedimthiyast_"><img src="assets/social/devto.svg" width="24" height="24" alt="DEV Community"></a><br><sub>Dev.to</sub></td></tr></tbody></table>
+<table align="left"><tbody><tr><td width="103" height="118" align="center" valign="middle"><a href="https://app.gitbook.com/o/JzRUyKZ0I7mHqISifCqZ/home"><img src="assets/social/gitbook.svg" width="24" height="24" alt="GitBook"></a><br><sub>GitBook</sub></td></tr></tbody></table>
+
+<table width="790"><tbody></tbody></table>
+
 </td>
 </tr>
 <tr>
-<td align="center" valign="middle" style="padding:14px 16px;text-align:center;vertical-align:middle;border-top:1px solid #30363d;">
-<p>Open to opportunities, work, and open source. Reach me at <a href="mailto:shaik.imthiyas.t@gmail.com">shaik.imthiyas.t@gmail.com</a>.</p>
+<td>
+
+Open to opportunities, work, and open source. Reach me at <a href="mailto:shaik.imthiyas.t@gmail.com">shaik.imthiyas.t@gmail.com</a>.
+
 </td>
 </tr>
+</tbody>
 </table>
-
-</div>
 
 ---
 
