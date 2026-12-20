@@ -21,6 +21,7 @@ SCHEMA_VERSION = 1
 API_BASE = "https://api.github.com"
 USER_AGENT = "ProfileTelemetryBot/1.0"
 DEFAULT_TIMEOUT = 15
+HEALTH_TIMEOUT = 60
 TIMESTAMP_KEYS = {"generated_at", "fetched_at", "checked_at"}
 README_REFRESH_START = "<!-- TELEMETRY:LAST-REFRESHED:START -->"
 README_REFRESH_END = "<!-- TELEMETRY:LAST-REFRESHED:END -->"
@@ -136,10 +137,10 @@ def fetch_commit_count(
     return {"state": "ok", "count": total, "truncated": truncated, "error": None}
 
 
-def collect_health(checks, now: datetime, status_get=fetch_status):
+def collect_health(checks, now: datetime, status_get=fetch_status, timeout: int = HEALTH_TIMEOUT):
     results = []
     for check in checks or []:
-        code, err = status_get(check["url"])
+        code, err = status_get(check["url"], timeout=timeout)
         ok = isinstance(code, int) and 200 <= code < 400
         results.append(
             {
@@ -568,7 +569,7 @@ def update_readme_timestamp(readme_path: Path, snapshot: dict) -> bool:
 
 
 def write_outputs(snapshot: dict, data_path: Path, svg_path: Path):
-    """Write JSON + SVG only when telemetry state changed. Returns (changed, data)."""
+    """Write JSON + SVG with fresh sync timestamps. Returns (state_changed, data)."""
     existing = None
     if data_path.exists():
         try:
@@ -577,21 +578,15 @@ def write_outputs(snapshot: dict, data_path: Path, svg_path: Path):
             existing = None
 
     changed = existing is None or not same_telemetry_state(existing, snapshot)
-    if changed:
-        data_path.parent.mkdir(parents=True, exist_ok=True)
-        data_path.write_text(
-            json.dumps(snapshot, indent=2, sort_keys=True, ensure_ascii=False) + "\n",
-            encoding="utf-8",
-            newline="\n",
-        )
-        svg_path.parent.mkdir(parents=True, exist_ok=True)
-        svg_path.write_text(render_svg(snapshot), encoding="utf-8", newline="\n")
-        return True, snapshot
-
-    if not svg_path.exists():
-        svg_path.parent.mkdir(parents=True, exist_ok=True)
-        svg_path.write_text(render_svg(existing), encoding="utf-8", newline="\n")
-    return False, existing
+    data_path.parent.mkdir(parents=True, exist_ok=True)
+    data_path.write_text(
+        json.dumps(snapshot, indent=2, sort_keys=True, ensure_ascii=False) + "\n",
+        encoding="utf-8",
+        newline="\n",
+    )
+    svg_path.parent.mkdir(parents=True, exist_ok=True)
+    svg_path.write_text(render_svg(snapshot), encoding="utf-8", newline="\n")
+    return changed, snapshot
 
 
 def main() -> int:
@@ -605,7 +600,7 @@ def main() -> int:
     changed, current = write_outputs(snapshot, data_path, svg_path)
     readme_changed = update_readme_timestamp(readme_path, current)
     summary = summarize(current)
-    print("Engineering telemetry updated." if changed else "Engineering telemetry unchanged.")
+    print("Engineering telemetry updated." if changed else "Engineering telemetry refreshed; values unchanged.")
     print("README refresh timestamp updated." if readme_changed else "README refresh timestamp unchanged.")
     print(f"Tracked projects: {summary['projects_value']}")
     print(f"Commits / 30d: {summary['commits_value']}")
