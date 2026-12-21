@@ -14,8 +14,8 @@ on:
       - '.github/scripts/build_exhibit.py'
       - '.github/workflows/pages.yml'
   schedule:
-    # After the telemetry and card jobs, twice per day.
-    - cron: '47 6,18 * * *'
+    # Every 2 hours, after the telemetry and card jobs.
+    - cron: '47 */2 * * *'
   workflow_dispatch:
 
 permissions:

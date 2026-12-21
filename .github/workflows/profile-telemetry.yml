@@ -2,8 +2,9 @@ name: Profile Telemetry
 
 on:
   schedule:
-    # Twice per day, off the top of the hour.
-    - cron: '17 6,18 * * *'
+    # Every 30 minutes, off the top of the hour. Frequent runs keep the
+    # sync timestamp current even when GitHub delays scheduled jobs.
+    - cron: '7,37 * * * *'
   workflow_dispatch:
   push:
     branches:
@@ -24,6 +25,7 @@ concurrency:
 jobs:
   telemetry-sync:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
@@ -53,5 +55,10 @@ jobs:
             exit 0
           fi
           git commit -m "chore(telemetry): update engineering evidence [skip ci]"
-          git pull --rebase origin main
-          git push origin main
+          for attempt in 1 2 3; do
+            git pull --rebase origin main && git push origin main && exit 0
+            echo "Push attempt $attempt failed; retrying."
+            sleep 5
+          done
+          echo "Telemetry push failed after 3 attempts."
+          exit 1

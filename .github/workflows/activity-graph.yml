@@ -2,8 +2,8 @@ name: Profile Activity Graph
 
 on:
   schedule:
-    # Twice per day, off the top of the hour.
-    - cron: '37 5,17 * * *'
+    # Hourly, off the top of the hour.
+    - cron: '22 * * * *'
   workflow_dispatch:
   push:
     branches:

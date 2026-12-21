@@ -2,8 +2,8 @@ name: Profile Contribution Arcade
 
 on:
   schedule:
-    # Twice per day, off the top of the hour.
-    - cron: '47 5,17 * * *'
+    # Every 3 hours, off the top of the hour.
+    - cron: '32 */3 * * *'
   workflow_dispatch:
   push:
     branches:

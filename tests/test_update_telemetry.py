@@ -165,6 +165,8 @@ class TelemetryTests(unittest.TestCase):
         self.assertIn('class="scan"', first)
         self.assertIn("05 / LAST SYNC", first)
         self.assertIn("SILVER STONE PLATE", first)
+        self.assertIn("AUTO / 30 MIN", first)
+        self.assertNotIn("2X DAILY", first)
         ET.fromstring(first)
         self.assertNotIn("98 PASSING", first)
         self.assertNotIn("21 SUITES", first)
@@ -227,7 +229,7 @@ class TelemetryTests(unittest.TestCase):
             updated = path.read_bytes().decode("utf-8")
             self.assertIn(
                 "*Engineering telemetry last refreshed: 15 DEC 2026 / 16:00 UTC. "
-                "Generated twice daily by GitHub Actions from GitHub REST API data and configured HTTP health checks. "
+                "Generated every 30 minutes by GitHub Actions from GitHub REST API data and configured HTTP health checks. "
                 "Raw data: [engineering-data.json](assets/data/engineering-data.json).*",
                 updated,
             )

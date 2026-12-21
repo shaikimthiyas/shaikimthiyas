@@ -445,7 +445,7 @@ def render_svg(snapshot: dict) -> str:
     date_part, _, time_part = s["updated"].partition(" / ")
     if not time_part:
         time_part = "UNKNOWN TIME"
-    sync_sub = _shorten(time_part + " / AUTO 2X DAILY", 36)
+    sync_sub = _shorten(time_part + " / AUTO 30 MIN", 36)
     aria = (
         "Engineering telemetry: "
         f"{s['projects_value']} tracked projects, "
@@ -525,7 +525,7 @@ def render_svg(snapshot: dict) -> str:
   <line x1="8" y1="140" x2="992" y2="140" stroke="#282D32" stroke-width="0.9" stroke-dasharray="2 8" stroke-linecap="round"/>
   <circle class="core ok" cx="13" cy="151" r="2.2" fill="currentColor"/>
   <text x="22" y="154" class="foot">SILVER STONE PLATE / SCHEMA V1 / LAST UPDATED {esc(s['updated'])} / SOURCE: assets/data/engineering-data.json</text>
-  <text x="992" y="154" text-anchor="end" class="foot">AUTO / 2X DAILY</text>
+  <text x="992" y="154" text-anchor="end" class="foot">AUTO / 30 MIN</text>
 </svg>
 '''
 
@@ -534,7 +534,7 @@ def render_readme_refresh_line(snapshot: dict) -> str:
     updated = format_timestamp(snapshot.get("generated_at"))
     return (
         f"*Engineering telemetry last refreshed: {updated}. "
-        "Generated twice daily by GitHub Actions from GitHub REST API data and configured HTTP health checks. "
+        "Generated every 30 minutes by GitHub Actions from GitHub REST API data and configured HTTP health checks. "
         "Raw data: [engineering-data.json](assets/data/engineering-data.json).*"
     )
 
