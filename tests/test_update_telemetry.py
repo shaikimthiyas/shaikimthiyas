@@ -165,12 +165,62 @@ class TelemetryTests(unittest.TestCase):
         self.assertIn('class="scan"', first)
         self.assertIn("05 / LAST SYNC", first)
         self.assertIn("SILVER STONE PLATE", first)
-        self.assertIn("AUTO / 30 MIN", first)
+        self.assertIn("AUTO / 30 MIN CHECK", first)
         self.assertNotIn("2X DAILY", first)
         ET.fromstring(first)
         self.assertNotIn("98 PASSING", first)
         self.assertNotIn("21 SUITES", first)
         self.assertNotIn("PASSING (100%)", first)
+
+    def test_write_outputs_skips_unchanged_recent_snapshot(self):
+        first = telemetry.build_snapshot(
+            now=NOW,
+            json_get=make_fetcher(),
+            status_get=make_status_getter(ok=True),
+        )
+        with tempfile.TemporaryDirectory() as tmp:
+            data_path = Path(tmp) / "engineering-data.json"
+            svg_path = Path(tmp) / "engineering-telemetry.svg"
+
+            changed, saved = telemetry.write_outputs(first, data_path, svg_path)
+            self.assertTrue(changed)
+            self.assertEqual(saved["generated_at"], "2026-12-15T16:00:00Z")
+            before_json = data_path.read_bytes()
+            before_svg = svg_path.read_bytes()
+
+            # Same data 30 minutes later: keep the old snapshot so no commit happens.
+            later = telemetry.build_snapshot(
+                now=datetime(2026, 12, 15, 16, 30, 0, tzinfo=timezone.utc),
+                json_get=make_fetcher(),
+                status_get=make_status_getter(ok=True),
+            )
+            changed, saved = telemetry.write_outputs(later, data_path, svg_path)
+            self.assertFalse(changed)
+            self.assertEqual(saved["generated_at"], "2026-12-15T16:00:00Z")
+            self.assertEqual(data_path.read_bytes(), before_json)
+            self.assertEqual(svg_path.read_bytes(), before_svg)
+
+            # Same data after 6 hours: write a fresh sync time.
+            stale = telemetry.build_snapshot(
+                now=datetime(2026, 12, 15, 22, 0, 0, tzinfo=timezone.utc),
+                json_get=make_fetcher(),
+                status_get=make_status_getter(ok=True),
+            )
+            changed, saved = telemetry.write_outputs(stale, data_path, svg_path)
+            self.assertFalse(changed)
+            self.assertEqual(saved["generated_at"], "2026-12-15T22:00:00Z")
+            self.assertIn("LAST UPDATED 15 DEC 2026 / 22:00 UTC", svg_path.read_text(encoding="utf-8"))
+
+            # Changed data is saved right away.
+            changed_data = telemetry.build_snapshot(
+                now=datetime(2026, 12, 15, 22, 30, 0, tzinfo=timezone.utc),
+                json_get=make_fetcher(),
+                status_get=make_status_getter(ok=True),
+            )
+            changed_data["projects"][0]["commits"]["last_30d"]["count"] = 4
+            changed, saved = telemetry.write_outputs(changed_data, data_path, svg_path)
+            self.assertTrue(changed)
+            self.assertEqual(saved["generated_at"], "2026-12-15T22:30:00Z")
 
     def test_svg_escapes_xml_text(self):
         snapshot = telemetry.build_snapshot(
@@ -229,7 +279,8 @@ class TelemetryTests(unittest.TestCase):
             updated = path.read_bytes().decode("utf-8")
             self.assertIn(
                 "*Engineering telemetry last refreshed: 15 DEC 2026 / 16:00 UTC. "
-                "Generated every 30 minutes by GitHub Actions from GitHub REST API data and configured HTTP health checks. "
+                "GitHub Actions checks every 30 minutes and saves a new snapshot when data changes or the last sync is over 6 hours old. "
+                "Source: GitHub REST API data and configured HTTP health checks. "
                 "Raw data: [engineering-data.json](assets/data/engineering-data.json).*",
                 updated,
             )

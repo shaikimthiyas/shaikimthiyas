@@ -22,6 +22,7 @@ API_BASE = "https://api.github.com"
 USER_AGENT = "ProfileTelemetryBot/1.0"
 DEFAULT_TIMEOUT = 15
 HEALTH_TIMEOUT = 60
+SAVE_INTERVAL_HOURS = 6
 TIMESTAMP_KEYS = {"generated_at", "fetched_at", "checked_at"}
 README_REFRESH_START = "<!-- TELEMETRY:LAST-REFRESHED:START -->"
 README_REFRESH_END = "<!-- TELEMETRY:LAST-REFRESHED:END -->"
@@ -525,7 +526,7 @@ def render_svg(snapshot: dict) -> str:
   <line x1="8" y1="140" x2="992" y2="140" stroke="#282D32" stroke-width="0.9" stroke-dasharray="2 8" stroke-linecap="round"/>
   <circle class="core ok" cx="13" cy="151" r="2.2" fill="currentColor"/>
   <text x="22" y="154" class="foot">SILVER STONE PLATE / SCHEMA V1 / LAST UPDATED {esc(s['updated'])} / SOURCE: assets/data/engineering-data.json</text>
-  <text x="992" y="154" text-anchor="end" class="foot">AUTO / 30 MIN</text>
+  <text x="992" y="154" text-anchor="end" class="foot">AUTO / 30 MIN CHECK</text>
 </svg>
 '''
 
@@ -534,7 +535,8 @@ def render_readme_refresh_line(snapshot: dict) -> str:
     updated = format_timestamp(snapshot.get("generated_at"))
     return (
         f"*Engineering telemetry last refreshed: {updated}. "
-        "Generated every 30 minutes by GitHub Actions from GitHub REST API data and configured HTTP health checks. "
+        "GitHub Actions checks every 30 minutes and saves a new snapshot when data changes or the last sync is over 6 hours old. "
+        "Source: GitHub REST API data and configured HTTP health checks. "
         "Raw data: [engineering-data.json](assets/data/engineering-data.json).*"
     )
 
@@ -568,6 +570,22 @@ def update_readme_timestamp(readme_path: Path, snapshot: dict) -> bool:
     return True
 
 
+def should_write(existing, snapshot: dict, now=None, interval_hours: int = SAVE_INTERVAL_HOURS) -> bool:
+    """Save fresh timestamps only when data changed or the saved sync is old."""
+    if not isinstance(existing, dict):
+        return True
+    if not same_telemetry_state(existing, snapshot):
+        return True
+    now = now or utc_now()
+    try:
+        saved = datetime.strptime(str(existing.get("generated_at")), "%Y-%m-%dT%H:%M:%SZ").replace(
+            tzinfo=timezone.utc
+        )
+    except ValueError:
+        return True
+    return now - saved >= timedelta(hours=interval_hours)
+
+
 def write_outputs(snapshot: dict, data_path: Path, svg_path: Path):
     """Write JSON + SVG with fresh sync timestamps. Returns (state_changed, data)."""
     existing = None
@@ -577,7 +595,17 @@ def write_outputs(snapshot: dict, data_path: Path, svg_path: Path):
         except Exception:
             existing = None
 
+    try:
+        now = datetime.strptime(str(snapshot.get("generated_at")), "%Y-%m-%dT%H:%M:%SZ").replace(
+            tzinfo=timezone.utc
+        )
+    except ValueError:
+        now = utc_now()
+
     changed = existing is None or not same_telemetry_state(existing, snapshot)
+    if not should_write(existing, snapshot, now):
+        return False, existing
+
     data_path.parent.mkdir(parents=True, exist_ok=True)
     data_path.write_text(
         json.dumps(snapshot, indent=2, sort_keys=True, ensure_ascii=False) + "\n",
@@ -600,7 +628,7 @@ def main() -> int:
     changed, current = write_outputs(snapshot, data_path, svg_path)
     readme_changed = update_readme_timestamp(readme_path, current)
     summary = summarize(current)
-    print("Engineering telemetry updated." if changed else "Engineering telemetry refreshed; values unchanged.")
+    print("Engineering telemetry updated." if changed else "No commit needed: data unchanged and last sync is under 6 hours old.")
     print("README refresh timestamp updated." if readme_changed else "README refresh timestamp unchanged.")
     print(f"Tracked projects: {summary['projects_value']}")
     print(f"Commits / 30d: {summary['commits_value']}")

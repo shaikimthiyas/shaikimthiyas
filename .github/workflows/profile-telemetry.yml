@@ -2,8 +2,9 @@ name: Profile Telemetry
 
 on:
   schedule:
-    # Every 30 minutes, off the top of the hour. Frequent runs keep the
-    # sync timestamp current even when GitHub delays scheduled jobs.
+    # Every 30 minutes, off the top of the hour. The script saves a new
+    # snapshot only when data changes or the last sync is over 6 hours old,
+    # so frequent checks do not create a commit on every run.
     - cron: '7,37 * * * *'
   workflow_dispatch:
   push:
