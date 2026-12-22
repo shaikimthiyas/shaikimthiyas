@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-label="LLM / RAG">
-  <title>LLM / RAG</title>
-  <g transform="translate(16,16) scale(1.33333)"><path d="M24 9L12 21l12 13 12-13z" fill="none" stroke="#C9C4B8" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 21h24M24 9v25" stroke="#C9C4B8" stroke-opacity="0.5" stroke-width="1.1"/><circle cx="24" cy="9" r="3.5" fill="#C6A15B"/><circle cx="12" cy="21" r="3.1" fill="#C9C4B8"/><circle cx="36" cy="21" r="3.1" fill="#C9C4B8"/><circle cx="24" cy="34" r="3.5" fill="#B08955"/><circle cx="24" cy="21.5" r="3.2" fill="#EDE6D8"/></g>
-</svg>

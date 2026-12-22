@@ -148,15 +148,15 @@ I work where intelligent information, reliable infrastructure, and human-facing 
 <h3>&#9812;&#xFE0E;</h3>
 <p><strong>KING / LANGUAGES &amp; FOUNDATIONS</strong></p>
 <p>Programming and computational foundations.</p>
-      <p><a href="https://www.python.org"><img src="assets/matrix/python.svg" alt="Python" width="32" height="32"></a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="assets/matrix/javascript.svg" alt="JavaScript" width="32" height="32"></a> <a href="https://www.typescriptlang.org"><img src="assets/matrix/typescript.svg" alt="TypeScript" width="32" height="32"></a> <a href="https://en.wikipedia.org/wiki/SQL"><img src="assets/matrix/sql.svg" alt="SQL" width="32" height="32"></a></p>
-<p><a href="https://www.python.org"><kbd>Python</kbd></a> &middot; <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><kbd>JavaScript</kbd></a> &middot; <a href="https://www.typescriptlang.org"><kbd>TypeScript</kbd></a> &middot; <a href="https://en.wikipedia.org/wiki/SQL"><kbd>SQL</kbd></a></p>
+      <p><a href="https://www.python.org"><img src="assets/matrix/python.svg" alt="Python" width="32" height="32"></a> <a href="https://docs.oracle.com/en/java/"><img src="assets/matrix/java.svg" alt="Java" width="32" height="32"></a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="assets/matrix/javascript.svg" alt="JavaScript" width="32" height="32"></a> <a href="https://www.typescriptlang.org"><img src="assets/matrix/typescript.svg" alt="TypeScript" width="32" height="32"></a></p>
+<p><a href="https://www.python.org"><kbd>Python</kbd></a> &middot; <a href="https://docs.oracle.com/en/java/"><kbd>Java</kbd></a> &middot; <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><kbd>JavaScript</kbd></a> &middot; <a href="https://www.typescriptlang.org"><kbd>TypeScript</kbd></a> &middot; <a href="https://en.wikipedia.org/wiki/SQL"><kbd>SQL</kbd></a></p>
 </td>
 <td width="33%" valign="top" align="center">
 <h3>&#9813;&#xFE0E;</h3>
 <p><strong>QUEEN / AI &amp; INTELLIGENCE</strong></p>
 <p>Machine learning, retrieval and grounded AI.</p>
-      <p><a href="https://github.com/shaikimthiyas/cambium-research"><img src="assets/matrix/llm-rag.svg" alt="LLM / RAG" width="32" height="32"></a> <a href="https://github.com/pgvector/pgvector"><img src="assets/matrix/pgvector.svg" alt="pgvector" width="32" height="32"></a> <a href="https://github.com/shaikimthiyas/cambium-research"><img src="assets/matrix/citation-verifier.svg" alt="Citation verifier" width="32" height="32"></a> <a href="https://github.com/shaikimthiyas/cambium-research"><img src="assets/matrix/evaluation.svg" alt="Evaluation" width="32" height="32"></a> <a href="https://ai.google.dev/gemini-api/docs"><img src="assets/matrix/googlegemini.svg" alt="Gemini" width="32" height="32"></a> <a href="https://github.com/shaikimthiyas/cambium-research"><img src="assets/matrix/embeddings.svg" alt="Embeddings" width="32" height="32"></a></p>
-<p><a href="https://github.com/shaikimthiyas/cambium-research"><kbd>LLM / RAG</kbd></a> &middot; <a href="https://github.com/pgvector/pgvector"><kbd>pgvector</kbd></a> &middot; <a href="https://github.com/shaikimthiyas/cambium-research"><kbd>Citation verifier</kbd></a> &middot; <a href="https://github.com/shaikimthiyas/cambium-research"><kbd>Evaluation</kbd></a> &middot; <a href="https://ai.google.dev/gemini-api/docs"><kbd>Gemini</kbd></a> &middot; <a href="https://github.com/shaikimthiyas/cambium-research"><kbd>Embeddings</kbd></a></p>
+      <p><a href="https://ai.google.dev/gemini-api/docs"><img src="assets/matrix/googlegemini.svg" alt="Gemini" width="32" height="32"></a></p>
+<p><a href="https://ai.google.dev/gemini-api/docs"><kbd>Gemini</kbd></a> &middot; <a href="https://github.com/pgvector/pgvector"><kbd>pgvector</kbd></a></p>
 </td>
 <td width="33%" valign="top" align="center">
 <h3>&#9814;&#xFE0E;</h3>
@@ -171,8 +171,8 @@ I work where intelligent information, reliable infrastructure, and human-facing 
 <h3>&#9815;&#xFE0E;</h3>
 <p><strong>BISHOP / DATA &amp; STORAGE</strong></p>
 <p>Persistence, caching, queues and data movement.</p>
-      <p><a href="https://www.postgresql.org"><img src="assets/matrix/postgresql.svg" alt="PostgreSQL" width="32" height="32"></a> <a href="https://redis.io"><img src="assets/matrix/redis.svg" alt="Redis" width="32" height="32"></a> <a href="https://github.com/taskforcesh/bullmq"><img src="assets/matrix/bullmq.svg" alt="BullMQ" width="32" height="32"></a> <a href="https://www.prisma.io"><img src="assets/matrix/prisma.svg" alt="Prisma" width="32" height="32"></a> <a href="https://www.timescale.com"><img src="assets/matrix/timescale.svg" alt="TimescaleDB" width="32" height="32"></a> <a href="https://www.pgbouncer.org"><img src="assets/matrix/pgbouncer.svg" alt="pgBouncer" width="32" height="32"></a></p>
-<p><a href="https://www.postgresql.org"><kbd>PostgreSQL</kbd></a> &middot; <a href="https://redis.io"><kbd>Redis</kbd></a> &middot; <a href="https://github.com/taskforcesh/bullmq"><kbd>BullMQ</kbd></a> &middot; <a href="https://www.prisma.io"><kbd>Prisma</kbd></a> &middot; <a href="https://www.timescale.com"><kbd>TimescaleDB</kbd></a> &middot; <a href="https://www.pgbouncer.org"><kbd>pgBouncer</kbd></a></p>
+      <p><a href="https://www.postgresql.org"><img src="assets/matrix/postgresql.svg" alt="PostgreSQL" width="32" height="32"></a> <a href="https://redis.io"><img src="assets/matrix/redis.svg" alt="Redis" width="32" height="32"></a> <a href="https://www.prisma.io"><img src="assets/matrix/prisma.svg" alt="Prisma" width="32" height="32"></a></p>
+<p><a href="https://www.postgresql.org"><kbd>PostgreSQL</kbd></a> &middot; <a href="https://redis.io"><kbd>Redis</kbd></a> &middot; <a href="https://github.com/taskforcesh/bullmq"><kbd>BullMQ</kbd></a> &middot; <a href="https://www.prisma.io"><kbd>Prisma</kbd></a></p>
 </td>
 <td width="33%" valign="top" align="center">
 <h3>&#9816;&#xFE0E;</h3>
@@ -183,15 +183,15 @@ I work where intelligent information, reliable infrastructure, and human-facing 
 </td>
 <td width="33%" valign="top" align="center">
 <h3>&#9823;&#xFE0E;</h3>
-<p><strong>PAWN / ENGINEERING TOOLS</strong></p>
+<p><strong>PAWN / ENGINEERING &amp; WORKFLOW TOOLS</strong></p>
 <p>Building, testing, shipping and operating software.</p>
-      <p><a href="https://www.docker.com"><img src="assets/matrix/docker.svg" alt="Docker" width="32" height="32"></a> <a href="https://git-scm.com"><img src="assets/matrix/git.svg" alt="Git" width="32" height="32"></a> <a href="https://github.com"><img src="assets/matrix/github.svg" alt="GitHub" width="32" height="32"></a> <a href="https://github.com/features/actions"><img src="assets/matrix/githubactions.svg" alt="GitHub Actions" width="32" height="32"></a> <a href="https://antigravity.google/"><img src="assets/matrix/antigravity.svg" alt="Antigravity" width="32" height="32"></a> <a href="https://github.com/shaikimthiyas/cambium-research/actions"><img src="assets/matrix/testing.svg" alt="Testing" width="32" height="32"></a></p>
-<p><a href="https://www.docker.com"><kbd>Docker</kbd></a> &middot; <a href="https://git-scm.com"><kbd>Git</kbd></a> &middot; <a href="https://github.com"><kbd>GitHub</kbd></a> &middot; <a href="https://github.com/features/actions"><kbd>GitHub Actions</kbd></a> &middot; <a href="https://antigravity.google/"><kbd>Antigravity</kbd></a> &middot; <a href="https://github.com/shaikimthiyas/cambium-research/actions"><kbd>Testing</kbd></a></p>
+      <p><a href="https://www.docker.com"><img src="assets/matrix/docker.svg" alt="Docker" width="32" height="32"></a> <a href="https://git-scm.com"><img src="assets/matrix/git.svg" alt="Git" width="32" height="32"></a> <a href="https://github.com/features/actions"><img src="assets/matrix/githubactions.svg" alt="GitHub Actions" width="32" height="32"></a> <a href="https://antigravity.google/"><img src="assets/matrix/antigravity.svg" alt="Antigravity" width="32" height="32"></a></p>
+<p><a href="https://www.docker.com"><kbd>Docker</kbd></a> &middot; <a href="https://git-scm.com"><kbd>Git</kbd></a> &middot; <a href="https://github.com/features/actions"><kbd>GitHub Actions</kbd></a> &middot; <a href="https://antigravity.google/"><kbd>Antigravity</kbd></a></p>
 </td>
 </tr>
 </table>
 
-<p align="center"><sub>34 technologies &amp; concepts &middot; 6 disciplines &middot; each tag is a link</sub></p>
+<p align="center"><sub>27 technologies &middot; 6 disciplines &middot; each tag links to its documentation or implementation</sub></p>
 
 <p align="center"><sub><strong>ENGINEERING FOUNDATIONS</strong></sub></p>
 <table border="0" width="100%">

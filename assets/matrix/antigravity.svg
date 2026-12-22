@@ -1,4 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-label="Antigravity">
   <title>Antigravity</title>
-  <g transform="translate(16,16) scale(1.33333)"><polygon points="24,8.5 9.5,36.5 38.5,36.5" fill="none" stroke="#C9C4B8" stroke-width="2.4" stroke-linejoin="round"/><circle cx="24" cy="24" r="4.2" fill="#C6A15B"/><circle cx="24" cy="24" r="9.2" fill="none" stroke="#B08955" stroke-width="1.2" stroke-dasharray="2.4 2.6"/></g>
+  <g transform="translate(2.28,0.91) scale(0.818)">
+    <path fill="#3186FF" d="M89.6992 93.695C94.3659 97.195 101.366 94.8617 94.9492 88.445C75.6992 69.7783 79.7825 18.445 55.8659 18.445C31.9492 18.445 36.0325 69.7783 16.7825 88.445C9.78251 95.445 17.3658 97.195 22.0325 93.695C40.1159 81.445 38.9492 59.8617 55.8659 59.8617C72.7825 59.8617 71.6159 81.445 89.6992 93.695Z"/>
+  </g>
 </svg>

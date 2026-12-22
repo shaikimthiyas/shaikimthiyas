@@ -163,6 +163,7 @@ section { padding: 44px 0 10px; }
   padding: 14px 8px 11px; color: var(--text); text-align: center; transition: border-color .16s ease, transform .16s ease, background .16s ease;
 }
 .tool-card img { width: 52px; height: 52px; max-width: 52px; display: block; }
+.tool-card .tool-glyph { width: 52px; height: 52px; display: flex; align-items: center; justify-content: center; border: 1px solid var(--line); border-radius: 10px; font-family: var(--mono); font-size: 10px; letter-spacing: 1px; color: var(--muted); }
 .tool-card .tool-name { font-family: var(--sans); font-size: 12px; letter-spacing: 0; color: var(--title); font-weight: 600; }
 .tool-card .tool-group { font-family: var(--mono); font-size: 8px; letter-spacing: 0.9px; color: var(--muted); text-transform: uppercase; }
 .tool-card:hover { border-color: var(--muted); transform: translateY(-2px); background: var(--panel-2); }
@@ -180,6 +181,8 @@ section { padding: 44px 0 10px; }
 .detail-panel .detail-meta { font-family: var(--mono); font-size: 9.5px; letter-spacing: 1px; color: var(--dim); text-transform: uppercase; margin: 0 0 14px; }
 .detail-panel p.evidence { margin: 0 0 14px; color: var(--text); font-size: 13.5px; }
 .detail-panel .detail-icon { width: 78px; margin: 0 0 12px; display: block; }
+.detail-panel .detail-glyph { width: 78px; height: 78px; margin: 0 0 12px; display: flex; align-items: center; justify-content: center; border: 1px solid var(--line); border-radius: 12px; font-family: var(--mono); font-size: 13px; letter-spacing: 1px; color: var(--muted); }
+.detail-panel .detail-link { display: inline-block; margin: 0 0 14px; font-family: var(--mono); font-size: 9.5px; letter-spacing: 1px; text-transform: uppercase; color: var(--accent); }
 .status-badge { display: inline-flex; align-items: center; gap: 6px; font-family: var(--mono); font-size: 8.8px; letter-spacing: 1px; text-transform: uppercase; border: 1px solid var(--line); border-radius: 999px; padding: 4px 8px; color: var(--icon); }
 .status-badge.confirmed { color: var(--accent); border-color: rgba(182, 190, 198, 0.45); }
 .legend { margin: 14px 0 0; color: var(--dim); font-size: 11.5px; line-height: 1.6; }
@@ -352,8 +355,8 @@ details.raw pre { margin: 10px 0 0; padding: 11px; border: 1px solid var(--line-
       </div>
       <aside class="hero-note" aria-label="Exhibit facts">
         <dl>
-          <dt>Indices</dt><dd id="hero-indices">5</dd>
-          <dt>Tools</dt><dd id="hero-tools">26</dd>
+          <dt>Indices</dt><dd id="hero-indices">6</dd>
+          <dt>Tools</dt><dd id="hero-tools">27</dd>
           <dt>Snapshot</dt><dd id="hero-snapshot">Loading…</dd>
           <dt>Schema</dt><dd>v1</dd>
           <dt>Sync</dt><dd>2× daily / Actions</dd>
@@ -422,7 +425,7 @@ details.raw pre { margin: 10px 0 0; padding: 11px; border: 1px solid var(--line-
         <div>
           <p class="section-kicker">02 // Technology Inventory</p>
           <h2 class="section-title" id="matrix-title">Technology Matrix &amp; Indices</h2>
-          <p class="section-desc">Filter by index or search a tool. Select a tile to see its evidence. Real brand marks keep their original colours. <b>●</b> marks tools verified in the audited source. <b>◐</b> marks Antigravity, which the author confirmed but the audited source does not show.</p>
+          <p class="section-desc">Filter by index or search a tool. Select a tile to see its evidence. Real brand marks keep their original colours. <b>●</b> marks tools verified in the audited source. <b>◐</b> marks tools confirmed by the author.</p>
         </div>
         <div class="section-meta" id="overview-meta"></div>
       </div>
@@ -438,7 +441,7 @@ details.raw pre { margin: 10px 0 0; padding: 11px; border: 1px solid var(--line-
 
       <div class="result-line">
         <span id="matrix-count" aria-live="polite">Showing all entries</span>
-        <span>Source: audited Cambium &amp; Horologium repositories</span>
+        <span>Source: audited Cambium &amp; Horologium repositories · author-confirmed stack</span>
       </div>
 
       <div class="matrix-layout">
@@ -461,7 +464,7 @@ details.raw pre { margin: 10px 0 0; padding: 11px; border: 1px solid var(--line-
       </div>
       <p class="legend">
         <b>● Verified in audited source</b> &nbsp;·&nbsp; <span class="half">◐ Confirmed by the author, not found in audited source</span><br>
-        Real brand marks use original colours; Express, Socket.IO, Next.js, and GitHub use light ink for contrast. Neutral marks where no official logo exists: SQL, LLM/RAG, pgvector, BullMQ, Antigravity.
+        Real brand marks use original colours; Express, Socket.IO and Next.js use light ink for contrast, and the Antigravity mark comes from the official site. SQL, pgvector and BullMQ have no official brand logo, so they appear as text entries without a mark.
       </p>
     </section>
 
@@ -551,41 +554,48 @@ details.raw pre { margin: 10px 0 0; padding: 11px; border: 1px solid var(--line-
   var BOOT = window.__EXHIBIT_BOOTSTRAP__ || { icons: {}, telemetry: { projects: [] } };
 
   var TOOLS = [
-    { slug: "typescript", label: "TypeScript", code: "L01", group: "languages", groupName: "Languages", status: "verified", evidence: "Cambium client and server (.ts / .tsx). Not used in the Horologium app." },
-    { slug: "javascript", label: "JavaScript", code: "L02", group: "languages", groupName: "Languages", status: "verified", evidence: "Horologium client and API gateway. Also used in the smaller practice repositories." },
-    { slug: "sql", label: "SQL", code: "L03", group: "languages", groupName: "Languages", status: "verified", evidence: "Cambium schema and eight SQL migrations, including the pgvector RAG schema." },
-    { slug: "go", label: "Go", code: "L04", group: "languages", groupName: "Languages", status: "verified", evidence: "Stratum-1 NTP service in Horologium (server/ntp-stratum1, four Go files)." },
-    { slug: "llm-rag", label: "LLM / RAG", code: "A01", group: "ai", groupName: "AI & Retrieval", status: "verified", evidence: "Cambium AI module, RAG engine, citation verifier, evaluation harness, and golden dataset." },
-    { slug: "pgvector", label: "pgvector", code: "A02", group: "ai", groupName: "AI & Retrieval", status: "verified", evidence: "Cambium dependency and migrations for vector storage inside PostgreSQL." },
-    { slug: "nodejs", label: "Node.js", code: "B01", group: "backend", groupName: "Backend & Data", status: "verified", evidence: "JavaScript runtime for Cambium and Horologium." },
-    { slug: "nestjs", label: "NestJS", code: "B02", group: "backend", groupName: "Backend & Data", status: "verified", evidence: "Cambium server framework (NestJS 12)." },
-    { slug: "express", label: "Express", code: "B03", group: "backend", groupName: "Backend & Data", status: "verified", evidence: "Horologium API gateway." },
-    { slug: "typeorm", label: "TypeORM", code: "B04", group: "backend", groupName: "Backend & Data", status: "verified", evidence: "Cambium data access layer." },
-    { slug: "postgresql", label: "PostgreSQL", code: "B05", group: "backend", groupName: "Backend & Data", status: "verified", evidence: "Relational database in Cambium (PostgreSQL 16, with pgvector) and Horologium (pg)." },
-    { slug: "redis", label: "Redis", code: "B06", group: "backend", groupName: "Backend & Data", status: "verified", evidence: "Cache and queue backend in both projects (ioredis in Horologium)." },
-    { slug: "bullmq", label: "BullMQ", code: "B07", group: "backend", groupName: "Backend & Data", status: "verified", evidence: "Cambium external-ingestion queues, backed by Redis." },
-    { slug: "zod", label: "Zod", code: "B08", group: "backend", groupName: "Backend & Data", status: "verified", evidence: "Request and schema validation in Cambium and Horologium." },
-    { slug: "socketio", label: "Socket.IO", code: "B09", group: "backend", groupName: "Backend & Data", status: "verified", evidence: "Live events in the Cambium server." },
-    { slug: "nextjs", label: "Next.js", code: "F01", group: "frontend", groupName: "Frontend", status: "verified", evidence: "Cambium client framework (Next.js 16)." },
-    { slug: "react", label: "React", code: "F02", group: "frontend", groupName: "Frontend", status: "verified", evidence: "Cambium client UI library (React 19)." },
-    { slug: "tailwind", label: "Tailwind CSS", code: "F03", group: "frontend", groupName: "Frontend", status: "verified", evidence: "Cambium client styling (Tailwind CSS 3)." },
-    { slug: "html5", label: "HTML5", code: "F04", group: "frontend", groupName: "Frontend", status: "verified", evidence: "Horologium multi-page client." },
-    { slug: "css3", label: "CSS3", code: "F05", group: "frontend", groupName: "Frontend", status: "verified", evidence: "Horologium multi-page client styling." },
-    { slug: "vite", label: "Vite", code: "F06", group: "frontend", groupName: "Frontend", status: "verified", evidence: "Build tool for the Horologium client." },
-    { slug: "docker", label: "Docker", code: "D01", group: "devops", groupName: "DevOps & Tooling", status: "verified", evidence: "Multi-stage builds in Cambium and Horologium, plus image builds in CI." },
-    { slug: "git", label: "Git", code: "D02", group: "devops", groupName: "DevOps & Tooling", status: "verified", evidence: "Version control for the tracked repositories." },
-    { slug: "github", label: "GitHub", code: "D03", group: "devops", groupName: "DevOps & Tooling", status: "verified", evidence: "Repository hosting, pull requests, and issues." },
-    { slug: "githubactions", label: "GitHub Actions", code: "D04", group: "devops", groupName: "DevOps & Tooling", status: "verified", evidence: "CI workflows in Cambium and Horologium; also runs this telemetry pipeline." },
-    { slug: "antigravity", label: "Antigravity", code: "D05", group: "devops", groupName: "DevOps & Tooling", status: "confirmed", evidence: "Confirmed by the author as a working tool. It was not found in the audited source code." }
+    { slug: "python", label: "Python", code: "K01", group: "king", groupName: "Languages & Foundations", status: "confirmed", url: "https://www.python.org", evidence: "Author-confirmed working language. Used for small scripts and tooling; not the primary language of the tracked apps." },
+    { slug: "java", label: "Java", code: "K02", group: "king", groupName: "Languages & Foundations", status: "confirmed", url: "https://docs.oracle.com/en/java/", evidence: "Author-confirmed working language. Not found in the audited Cambium and Horologium source." },
+    { slug: "javascript", label: "JavaScript", code: "K03", group: "king", groupName: "Languages & Foundations", status: "verified", url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript", evidence: "Horologium client and API gateway. Also used in the smaller practice repositories." },
+    { slug: "typescript", label: "TypeScript", code: "K04", group: "king", groupName: "Languages & Foundations", status: "verified", url: "https://www.typescriptlang.org", evidence: "Cambium client and server (.ts / .tsx). Not used in the Horologium app." },
+    { slug: "sql", label: "SQL", code: "K05", group: "king", groupName: "Languages & Foundations", status: "verified", url: "https://en.wikipedia.org/wiki/SQL", evidence: "Cambium schema and eight SQL migrations, including the pgvector RAG schema." },
+    { slug: "googlegemini", label: "Gemini", code: "Q01", group: "queen", groupName: "AI & Intelligence", status: "verified", url: "https://ai.google.dev/gemini-api/docs", evidence: "Cambium AI module: gemini-provider.service.ts and gemini-embedding.service.ts call the Google Gemini API (gemini-2.0-flash, gemini-1.5-flash, gemini-embedding-001)." },
+    { slug: "pgvector", label: "pgvector", code: "Q02", group: "queen", groupName: "AI & Intelligence", status: "verified", url: "https://github.com/pgvector/pgvector", evidence: "Cambium dependency and migrations for vector storage inside PostgreSQL." },
+    { slug: "nodejs", label: "Node.js", code: "R01", group: "rook", groupName: "Backend & API", status: "verified", url: "https://nodejs.org", evidence: "JavaScript runtime for Cambium and Horologium." },
+    { slug: "nestjs", label: "NestJS", code: "R02", group: "rook", groupName: "Backend & API", status: "verified", url: "https://nestjs.com", evidence: "Cambium server framework (NestJS 12)." },
+    { slug: "express", label: "Express", code: "R03", group: "rook", groupName: "Backend & API", status: "verified", url: "https://expressjs.com", evidence: "Horologium API gateway." },
+    { slug: "typeorm", label: "TypeORM", code: "R04", group: "rook", groupName: "Backend & API", status: "verified", url: "https://typeorm.io", evidence: "Cambium data access layer." },
+    { slug: "zod", label: "Zod", code: "R05", group: "rook", groupName: "Backend & API", status: "verified", url: "https://zod.dev", evidence: "Request and schema validation in Cambium and Horologium." },
+    { slug: "socketio", label: "Socket.IO", code: "R06", group: "rook", groupName: "Backend & API", status: "verified", url: "https://socket.io", evidence: "Live events in the Cambium server." },
+    { slug: "postgresql", label: "PostgreSQL", code: "B01", group: "bishop", groupName: "Data & Storage", status: "verified", url: "https://www.postgresql.org", evidence: "Relational database in Cambium (PostgreSQL 16, with pgvector) and Horologium (pg)." },
+    { slug: "redis", label: "Redis", code: "B02", group: "bishop", groupName: "Data & Storage", status: "verified", url: "https://redis.io", evidence: "Cache and queue backend in both projects (ioredis in Horologium)." },
+    { slug: "bullmq", label: "BullMQ", code: "B03", group: "bishop", groupName: "Data & Storage", status: "verified", url: "https://github.com/taskforcesh/bullmq", evidence: "Cambium external-ingestion queues, backed by Redis." },
+    { slug: "prisma", label: "Prisma", code: "B04", group: "bishop", groupName: "Data & Storage", status: "verified", url: "https://www.prisma.io", evidence: "ORM in practice API repositories (threadbase-vote-endpoint and hospital-appointment-api); not in Cambium or Horologium." },
+    { slug: "nextjs", label: "Next.js", code: "N01", group: "knight", groupName: "Frontend & Product", status: "verified", url: "https://nextjs.org", evidence: "Cambium client framework (Next.js 16)." },
+    { slug: "react", label: "React", code: "N02", group: "knight", groupName: "Frontend & Product", status: "verified", url: "https://react.dev", evidence: "Cambium client UI library (React 19)." },
+    { slug: "vite", label: "Vite", code: "N03", group: "knight", groupName: "Frontend & Product", status: "verified", url: "https://vitejs.dev", evidence: "Build tool for the Horologium client." },
+    { slug: "tailwind", label: "Tailwind CSS", code: "N04", group: "knight", groupName: "Frontend & Product", status: "verified", url: "https://tailwindcss.com", evidence: "Cambium client styling (Tailwind CSS 3)." },
+    { slug: "html5", label: "HTML5", code: "N05", group: "knight", groupName: "Frontend & Product", status: "verified", url: "https://developer.mozilla.org/en-US/docs/Web/HTML", evidence: "Horologium multi-page client." },
+    { slug: "css3", label: "CSS3", code: "N06", group: "knight", groupName: "Frontend & Product", status: "verified", url: "https://developer.mozilla.org/en-US/docs/Web/CSS", evidence: "Horologium multi-page client styling." },
+    { slug: "docker", label: "Docker", code: "P01", group: "pawn", groupName: "Engineering & Workflow Tools", status: "verified", url: "https://www.docker.com", evidence: "Multi-stage builds in Cambium and Horologium, plus image builds in CI." },
+    { slug: "git", label: "Git", code: "P02", group: "pawn", groupName: "Engineering & Workflow Tools", status: "verified", url: "https://git-scm.com", evidence: "Version control for the tracked repositories." },
+    { slug: "githubactions", label: "GitHub Actions", code: "P03", group: "pawn", groupName: "Engineering & Workflow Tools", status: "verified", url: "https://github.com/features/actions", evidence: "CI workflows in Cambium and Horologium; also runs this telemetry pipeline." },
+    { slug: "antigravity", label: "Antigravity", code: "P04", group: "pawn", groupName: "Engineering & Workflow Tools", status: "confirmed", url: "https://antigravity.google/", evidence: "Confirmed by the author as a working development tool. It was not found in the audited source code." }
   ];
 
   var GROUPS = [
-    { id: "languages", index: "01", name: "Languages", list: "TypeScript, JavaScript, SQL, Go", status: "verified", statusText: "Verified in source" },
-    { id: "ai", index: "02", name: "AI & Retrieval", list: "LLM / RAG modules, citation verifier, evaluation harness, pgvector", status: "verified", statusText: "Verified in source" },
-    { id: "backend", index: "03", name: "Backend & Data", list: "Node.js, NestJS 12, Express, TypeORM, PostgreSQL, Redis, BullMQ, Zod, Socket.IO", status: "verified", statusText: "Verified in source" },
-    { id: "frontend", index: "04", name: "Frontend", list: "Next.js 16, React 19, Tailwind CSS 3, HTML5, CSS3, Vite", status: "verified", statusText: "Verified in source" },
-    { id: "devops", index: "05", name: "DevOps & Tooling", list: "Docker, Git, GitHub, GitHub Actions, Antigravity", status: "mixed", statusText: "Verified in source · Antigravity is user-confirmed" }
+    { id: "king", index: "01", name: "Languages & Foundations", list: "Python, Java, JavaScript, TypeScript, SQL", status: "mixed", statusText: "Java and Python author-confirmed" },
+    { id: "queen", index: "02", name: "AI & Intelligence", list: "Gemini, pgvector", status: "verified", statusText: "Verified in source" },
+    { id: "rook", index: "03", name: "Backend & API", list: "Node.js, NestJS, Express, TypeORM, Zod, Socket.IO", status: "verified", statusText: "Verified in source" },
+    { id: "bishop", index: "04", name: "Data & Storage", list: "PostgreSQL, Redis, BullMQ, Prisma", status: "verified", statusText: "Verified in source" },
+    { id: "knight", index: "05", name: "Frontend & Product", list: "Next.js, React, Vite, Tailwind CSS, HTML5, CSS3", status: "verified", statusText: "Verified in source" },
+    { id: "pawn", index: "06", name: "Engineering & Workflow Tools", list: "Docker, Git, GitHub Actions, Antigravity", status: "mixed", statusText: "Antigravity author-confirmed" }
   ];
+
+  var state = { group: "all", query: "", selected: "python" };
+  var currentSource = "Embedded snapshot";
+  var currentSnapshot = BOOT.telemetry || { projects: [] };
+  var autoTimer = null;
 
   var state = { group: "all", query: "", selected: "typescript" };
   var currentSource = "Embedded snapshot";
@@ -688,13 +698,19 @@ details.raw pre { margin: 10px 0 0; padding: 11px; border: 1px solid var(--line-
       b.setAttribute("aria-pressed", state.selected === t.slug ? "true" : "false");
       b.setAttribute("data-tool", t.slug);
       b.title = t.label + " — " + t.evidence;
-      var img = document.createElement("img");
-      img.src = BOOT.icons[t.slug] || "";
-      img.alt = "";
-      img.width = 52;
-      img.height = 52;
-      img.loading = "lazy";
-      b.appendChild(img);
+      if (BOOT.icons[t.slug]) {
+        var img = document.createElement("img");
+        img.src = BOOT.icons[t.slug];
+        img.alt = "";
+        img.width = 52;
+        img.height = 52;
+        img.loading = "lazy";
+        b.appendChild(img);
+      } else {
+        var glyph = make("span", "tool-glyph", t.label.slice(0, 3).toUpperCase());
+        glyph.setAttribute("aria-hidden", "true");
+        b.appendChild(glyph);
+      }
       b.appendChild(make("span", "tool-name", t.label));
       b.appendChild(make("span", "tool-group", t.code + " · " + t.groupName));
       b.addEventListener("click", function () { selectTool(t.slug); });
@@ -715,20 +731,27 @@ details.raw pre { margin: 10px 0 0; padding: 11px; border: 1px solid var(--line-
     var t = TOOLS.filter(function (x) { return x.slug === state.selected; })[0] || TOOLS[0];
     panel.replaceChildren();
     panel.appendChild(make("p", "detail-kicker", "Selected entry / " + t.code));
-    var img = document.createElement("img");
-    img.className = "detail-icon";
-    img.src = BOOT.icons[t.slug] || "";
-    img.alt = t.label + " logo";
-    img.width = 68;
-    img.height = 68;
-    panel.appendChild(img);
+    if (BOOT.icons[t.slug]) {
+      var img = document.createElement("img");
+      img.className = "detail-icon";
+      img.src = BOOT.icons[t.slug];
+      img.alt = t.label + " logo";
+      img.width = 68;
+      img.height = 68;
+      panel.appendChild(img);
+    } else {
+      var glyph = make("span", "detail-glyph", t.label.slice(0, 3).toUpperCase());
+      glyph.setAttribute("aria-hidden", "true");
+      panel.appendChild(glyph);
+    }
     panel.appendChild(make("h3", "", t.label));
     panel.appendChild(make("p", "detail-meta", "Index " + (GROUPS.filter(function (g) { return g.id === t.group; })[0] || {}).index + " / " + t.groupName));
     panel.appendChild(make("p", "evidence", t.evidence));
     var badge = make("span", "status-badge" + (t.status === "confirmed" ? " confirmed" : ""), t.status === "confirmed" ? "◐ Confirmed by author" : "● Verified in source");
     panel.appendChild(badge);
+    if (t.url) panel.appendChild(link(t.url, "Open documentation ↗", "detail-link"));
     var legend = make("p", "legend", "");
-    legend.appendChild(document.createTextNode("Only verified tools appear in this exhibit. "));
+    legend.appendChild(document.createTextNode("Verified tools come from the audited source; confirmed tools are marked ◐. "));
     var linkEl = make("a", "", "Jump to the indices table");
     linkEl.href = "#matrix";
     legend.appendChild(linkEl);
@@ -750,7 +773,7 @@ details.raw pre { margin: 10px 0 0; padding: 11px; border: 1px solid var(--line-
       var td = make("td", "status");
       if (g.status === "mixed") {
         td.appendChild(document.createTextNode("● Verified in source · "));
-        td.appendChild(make("span", "half", "◐ Antigravity user-confirmed"));
+        td.appendChild(make("span", "half", "◐ " + g.statusText));
       } else {
         td.textContent = "● " + g.statusText;
       }
