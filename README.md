@@ -226,7 +226,7 @@ Software Testing &mdash; working&nbsp;with&nbsp;&middot; Observability &mdash; w
 </div>
 
 <!-- TELEMETRY:LAST-REFRESHED:START -->
-*Engineering telemetry last saved snapshot: 23 DEC 2026 / 10:46 UTC. GitHub Actions schedules a check every 30 minutes, but GitHub can delay or skip it. A new snapshot is saved when data changes or the last sync is over 6 hours old. Source: GitHub REST API data and configured HTTP health checks. Raw data: [engineering-data.json](assets/data/engineering-data.json).*
+*Engineering telemetry last saved snapshot: 23 DEC 2026 / 17:49 UTC. GitHub Actions schedules a check every 30 minutes, but GitHub can delay or skip it. A new snapshot is saved when data changes or the last sync is over 6 hours old. Source: GitHub REST API data and configured HTTP health checks. Raw data: [engineering-data.json](assets/data/engineering-data.json).*
 <!-- TELEMETRY:LAST-REFRESHED:END -->
 
 ### 05.1 CONTRIBUTION SNAPSHOTS
