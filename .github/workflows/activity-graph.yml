@@ -2,7 +2,9 @@ name: Profile Activity Graph
 
 on:
   schedule:
-    # Hourly, off the top of the hour.
+    # Hourly, off the top of the hour. GitHub can delay or skip scheduled
+    # runs; the free external trigger in docs/engineering/live-refresh.md
+    # runs this workflow every 30 minutes.
     - cron: '22 * * * *'
   workflow_dispatch:
   push:

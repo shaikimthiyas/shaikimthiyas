@@ -3,7 +3,8 @@ name: Profile Telemetry
 on:
   schedule:
     # Target: every 30 minutes, off the top of the hour. GitHub can delay or
-    # skip scheduled runs under load; workflow_dispatch and push also run it.
+    # skip scheduled runs under load; workflow_dispatch, push, and the free
+    # external trigger in docs/engineering/live-refresh.md also run it.
     # The script saves a new snapshot only when data changes or the last sync
     # is over 6 hours old, so frequent checks do not create a commit on every run.
     - cron: '7,37 * * * *'

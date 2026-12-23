@@ -3,7 +3,8 @@ name: Profile Stats Cards
 on:
   schedule:
     # Every 30 minutes, off the top of the hour. GitHub can delay or skip
-    # scheduled runs under load; workflow_dispatch and push also run this workflow.
+    # scheduled runs under load; workflow_dispatch, push, and the free
+    # external trigger in docs/engineering/live-refresh.md also run this workflow.
     - cron: '12,42 * * * *'
   workflow_dispatch:
   push:

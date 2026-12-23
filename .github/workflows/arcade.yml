@@ -2,7 +2,9 @@ name: Profile Contribution Arcade
 
 on:
   schedule:
-    # Every 3 hours, off the top of the hour.
+    # Every 3 hours, off the top of the hour. GitHub can delay or skip
+    # scheduled runs; the free external trigger in docs/engineering/live-refresh.md
+    # runs this workflow every 30 minutes.
     - cron: '32 */3 * * *'
   workflow_dispatch:
   push:
@@ -10,6 +12,8 @@ on:
       - main
     paths:
       - '.github/workflows/arcade.yml'
+      - '.github/scripts/fix_bomberman_grid.py'
+      - 'tests/test_fix_bomberman_grid.py'
 
 permissions:
   contents: write
@@ -23,6 +27,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
       - name: Prepare arcade output directory
         run: mkdir -p dist/arcade
 
@@ -33,15 +45,28 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           games: 'bomberman'
 
-      - name: Check and move arcade SVGs
+      - name: Check arcade SVGs
         run: |
           test -s dist/bomberman-contribution-graph.svg
           test -s dist/bomberman-contribution-graph-dark.svg
-          mv dist/bomberman-contribution-graph.svg dist/bomberman-contribution-graph-dark.svg dist/arcade/
-          grep -q "<svg" dist/arcade/bomberman-contribution-graph.svg
-          grep -q "<svg" dist/arcade/bomberman-contribution-graph-dark.svg
+          grep -q "<svg" dist/bomberman-contribution-graph.svg
+          grep -q "<svg" dist/bomberman-contribution-graph-dark.svg
+
+      - name: Restore every contribution cell removed for player spawn
+        id: restore
+        run: |
+          python .github/scripts/fix_bomberman_grid.py \
+            --user "${{ github.repository_owner }}" \
+            --previous-url "https://raw.githubusercontent.com/${{ github.repository }}/pacman-output/bomberman-contribution-graph-dark.svg" \
+            --output "$GITHUB_OUTPUT" \
+            dist/bomberman-contribution-graph.svg \
+            dist/bomberman-contribution-graph-dark.svg
+
+      - name: Move arcade SVGs
+        run: mv dist/bomberman-contribution-graph.svg dist/bomberman-contribution-graph-dark.svg dist/arcade/
 
       - name: Push bomberman SVGs to the output branch
+        if: steps.restore.outputs.changed == 'true'
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: pacman-output
