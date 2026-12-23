@@ -71,11 +71,15 @@ If you prefer not to deploy a worker:
   than 6 hours.
 - **Stats and languages** use `crazy-max/ghaction-github-pages`, which skips the
   push when the generated files are unchanged.
-- **Arcade** runs `fix_bomberman_grid.py`. That script restores every active
-  contribution day that the generator removes for its player spawn area, then
-  compares the grid signature with the published SVG. The workflow pushes only
-  when the grid changed (a new contribution or a new week) or when the old SVG
-  is missing a brick.
+- **Arcade** runs `render_bomberman.py`. It keeps the upstream pixel-art
+  sprites from the generated template SVG, then replaces the bots' duel with a
+  deterministic brick-clearing game: both bombers walk on empty cells, bomb
+  spots next to colored contribution bricks, escape the blast, and clear every
+  brick in about 20 seconds. It reads the same live GitHub contribution
+  calendar, so the grid always matches the profile calendar. The workflow
+  compares the grid signature and a renderer version marker with the published
+  SVG, and pushes only when the grid changed (a new contribution or a new week)
+  or the animation itself changed.
 - **Streak** and **activity graph** are also unchanged unless GitHub returns new
   data.
 

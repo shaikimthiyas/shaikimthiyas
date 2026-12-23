@@ -12,7 +12,9 @@ on:
       - main
     paths:
       - '.github/workflows/arcade.yml'
+      - '.github/scripts/render_bomberman.py'
       - '.github/scripts/fix_bomberman_grid.py'
+      - 'tests/test_render_bomberman.py'
       - 'tests/test_fix_bomberman_grid.py'
 
 permissions:
@@ -35,38 +37,44 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Prepare arcade output directory
-        run: mkdir -p dist/arcade
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -p "test_*.py" -q
 
-      - name: Generate bomberman contribution graph
+      - name: Generate bomberman sprite template
         uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: ${{ github.repository_owner }}
           github_token: ${{ secrets.GITHUB_TOKEN }}
           games: 'bomberman'
 
-      - name: Check arcade SVGs
+      - name: Check template SVGs
         run: |
           test -s dist/bomberman-contribution-graph.svg
           test -s dist/bomberman-contribution-graph-dark.svg
           grep -q "<svg" dist/bomberman-contribution-graph.svg
           grep -q "<svg" dist/bomberman-contribution-graph-dark.svg
 
-      - name: Restore every contribution cell removed for player spawn
-        id: restore
+      - name: Render brick-clearing bomberman game
+        id: render
         run: |
-          python .github/scripts/fix_bomberman_grid.py \
+          python .github/scripts/render_bomberman.py \
             --user "${{ github.repository_owner }}" \
+            --template dist/bomberman-contribution-graph.svg \
+            --template dist/bomberman-contribution-graph-dark.svg \
             --previous-url "https://raw.githubusercontent.com/${{ github.repository }}/pacman-output/bomberman-contribution-graph-dark.svg" \
             --output "$GITHUB_OUTPUT" \
-            dist/bomberman-contribution-graph.svg \
-            dist/bomberman-contribution-graph-dark.svg
+            --out-dir dist/arcade
 
-      - name: Move arcade SVGs
-        run: mv dist/bomberman-contribution-graph.svg dist/bomberman-contribution-graph-dark.svg dist/arcade/
+      - name: Check arcade SVGs
+        run: |
+          test -s dist/arcade/bomberman-contribution-graph.svg
+          test -s dist/arcade/bomberman-contribution-graph-dark.svg
+          grep -q "<svg" dist/arcade/bomberman-contribution-graph.svg
+          grep -q "<svg" dist/arcade/bomberman-contribution-graph-dark.svg
+          grep -q "data-bomberman-renderer" dist/arcade/bomberman-contribution-graph-dark.svg
 
       - name: Push bomberman SVGs to the output branch
-        if: steps.restore.outputs.changed == 'true'
+        if: steps.render.outputs.changed == 'true'
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: pacman-output

@@ -251,7 +251,7 @@ Software Testing &mdash; working&nbsp;with&nbsp;&middot; Observability &mdash; w
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/shaikimthiyas/shaikimthiyas/pacman-output/bomberman-contribution-graph-dark.svg" alt="Bomberman-style contribution graph" width="100%">
+  <img src="https://raw.githubusercontent.com/shaikimthiyas/shaikimthiyas/pacman-output/bomberman-contribution-graph-dark.svg" alt="Bomberman-style contribution graph: two bombers clear the colored contribution bricks" width="100%">
 </div>
 
 ---
