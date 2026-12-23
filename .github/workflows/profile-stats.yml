@@ -2,7 +2,8 @@ name: Profile Stats Cards
 
 on:
   schedule:
-    # Every 30 minutes, off the top of the hour.
+    # Every 30 minutes, off the top of the hour. GitHub can delay or skip
+    # scheduled runs under load; workflow_dispatch and push also run this workflow.
     - cron: '12,42 * * * *'
   workflow_dispatch:
   push:
@@ -31,7 +32,7 @@ jobs:
         uses: readme-tools/github-readme-stats-action@v2.1.1
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&count_private=false&hide_rank=true&hide=stars,issues&bg_color=141518&title_color=ECEFF1&text_color=B8C0C8&icon_color=AEB8C1&border_color=3A3F45&border_radius=6&locale=en
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&count_private=false&hide_rank=true&hide=stars,issues,contribs&bg_color=141518&title_color=ECEFF1&text_color=B8C0C8&icon_color=AEB8C1&border_color=3A3F45&border_radius=6&locale=en
           path: dist/stats/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true

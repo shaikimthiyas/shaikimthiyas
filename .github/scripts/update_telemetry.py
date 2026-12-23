@@ -10,6 +10,7 @@ from __future__ import annotations
 import json
 import os
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -22,6 +23,8 @@ API_BASE = "https://api.github.com"
 USER_AGENT = "ProfileTelemetryBot/1.0"
 DEFAULT_TIMEOUT = 15
 HEALTH_TIMEOUT = 60
+HEALTH_RETRY_DELAYS = (3, 8)
+RETRYABLE_HEALTH_STATUS = {403, 408, 425, 429, 500, 502, 503, 504}
 SAVE_INTERVAL_HOURS = 6
 TIMESTAMP_KEYS = {"generated_at", "fetched_at", "checked_at"}
 README_REFRESH_START = "<!-- TELEMETRY:LAST-REFRESHED:START -->"
@@ -66,11 +69,13 @@ def sanitize_error(message, token=None) -> str:
 def _request(url: str, token=None, timeout: int = DEFAULT_TIMEOUT):
     is_api = "api.github.com" in url
     headers = {
-        "Accept": "application/vnd.github+json" if is_api else "*/*",
+        "Accept": "application/vnd.github+json" if is_api else "application/json, text/plain, */*",
         "User-Agent": USER_AGENT,
     }
     if is_api and token:
         headers["Authorization"] = f"Bearer {token}"
+    else:
+        headers["Cache-Control"] = "no-cache"
     req = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(req, timeout=timeout) as response:
         return response.status, response.read()
@@ -138,10 +143,28 @@ def fetch_commit_count(
     return {"state": "ok", "count": total, "truncated": truncated, "error": None}
 
 
-def collect_health(checks, now: datetime, status_get=fetch_status, timeout: int = HEALTH_TIMEOUT):
+def collect_health(
+    checks,
+    now: datetime,
+    status_get=fetch_status,
+    timeout: int = HEALTH_TIMEOUT,
+    sleep=None,
+):
+    """Check each URL and retry transient failures such as cold starts or 429 challenges."""
+    sleep = sleep or time.sleep
     results = []
     for check in checks or []:
-        code, err = status_get(check["url"], timeout=timeout)
+        code = None
+        err = None
+        for attempt in range(len(HEALTH_RETRY_DELAYS) + 1):
+            code, err = status_get(check["url"], timeout=timeout)
+            ok = isinstance(code, int) and 200 <= code < 400
+            if ok:
+                break
+            retryable = code is None or code in RETRYABLE_HEALTH_STATUS
+            if not retryable or attempt == len(HEALTH_RETRY_DELAYS):
+                break
+            sleep(HEALTH_RETRY_DELAYS[attempt])
         ok = isinstance(code, int) and 200 <= code < 400
         results.append(
             {
@@ -446,7 +469,7 @@ def render_svg(snapshot: dict) -> str:
     date_part, _, time_part = s["updated"].partition(" / ")
     if not time_part:
         time_part = "UNKNOWN TIME"
-    sync_sub = _shorten(time_part + " / AUTO 30 MIN", 36)
+    sync_sub = _shorten(time_part + " / SAVED SNAPSHOT", 36)
     aria = (
         "Engineering telemetry: "
         f"{s['projects_value']} tracked projects, "
@@ -526,7 +549,7 @@ def render_svg(snapshot: dict) -> str:
   <line x1="8" y1="140" x2="992" y2="140" stroke="#282D32" stroke-width="0.9" stroke-dasharray="2 8" stroke-linecap="round"/>
   <circle class="core ok" cx="13" cy="151" r="2.2" fill="currentColor"/>
   <text x="22" y="154" class="foot">SILVER STONE PLATE / SCHEMA V1 / LAST UPDATED {esc(s['updated'])} / SOURCE: assets/data/engineering-data.json</text>
-  <text x="992" y="154" text-anchor="end" class="foot">AUTO / 30 MIN CHECK</text>
+  <text x="992" y="154" text-anchor="end" class="foot">AUTO / 30 MIN TARGET</text>
 </svg>
 '''
 
@@ -534,8 +557,9 @@ def render_svg(snapshot: dict) -> str:
 def render_readme_refresh_line(snapshot: dict) -> str:
     updated = format_timestamp(snapshot.get("generated_at"))
     return (
-        f"*Engineering telemetry last refreshed: {updated}. "
-        "GitHub Actions checks every 30 minutes and saves a new snapshot when data changes or the last sync is over 6 hours old. "
+        f"*Engineering telemetry last saved snapshot: {updated}. "
+        "GitHub Actions schedules a check every 30 minutes, but GitHub can delay or skip it. "
+        "A new snapshot is saved when data changes or the last sync is over 6 hours old. "
         "Source: GitHub REST API data and configured HTTP health checks. "
         "Raw data: [engineering-data.json](assets/data/engineering-data.json).*"
     )

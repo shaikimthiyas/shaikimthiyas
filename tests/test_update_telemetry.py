@@ -7,6 +7,7 @@ import unittest
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from pathlib import Path
+from unittest import mock
 
 SCRIPT_PATH = Path(__file__).resolve().parents[1] / ".github" / "scripts" / "update_telemetry.py"
 spec = importlib.util.spec_from_file_location("update_telemetry", SCRIPT_PATH)
@@ -106,11 +107,12 @@ class TelemetryTests(unittest.TestCase):
         self.assertEqual(horologium["health"], [])
 
     def test_unavailable_sources_do_not_crash_or_show_success(self):
-        snapshot = telemetry.build_snapshot(
-            now=NOW,
-            json_get=make_fetcher(fail=True),
-            status_get=make_status_getter(ok=False),
-        )
+        with mock.patch.object(telemetry.time, "sleep"):
+            snapshot = telemetry.build_snapshot(
+                now=NOW,
+                json_get=make_fetcher(fail=True),
+                status_get=make_status_getter(ok=False),
+            )
         for project in snapshot["projects"]:
             self.assertEqual(project["repository"]["state"], "unavailable")
             self.assertIsNone(project["repository"]["description"])
@@ -165,7 +167,8 @@ class TelemetryTests(unittest.TestCase):
         self.assertIn('class="scan"', first)
         self.assertIn("05 / LAST SYNC", first)
         self.assertIn("SILVER STONE PLATE", first)
-        self.assertIn("AUTO / 30 MIN CHECK", first)
+        self.assertIn("AUTO / 30 MIN TARGET", first)
+        self.assertIn("SAVED SNAPSHOT", first)
         self.assertNotIn("2X DAILY", first)
         ET.fromstring(first)
         self.assertNotIn("98 PASSING", first)
@@ -239,12 +242,13 @@ class TelemetryTests(unittest.TestCase):
         def failing_fetcher(url, token=None, timeout=10):
             return None, "request failed with token supersecret-token-value"
 
-        snapshot = telemetry.build_snapshot(
-            now=NOW,
-            token=token,
-            json_get=failing_fetcher,
-            status_get=make_status_getter(ok=False),
-        )
+        with mock.patch.object(telemetry.time, "sleep"):
+            snapshot = telemetry.build_snapshot(
+                now=NOW,
+                token=token,
+                json_get=failing_fetcher,
+                status_get=make_status_getter(ok=False),
+            )
         self.assertNotIn(token, json.dumps(snapshot))
         self.assertNotIn(token, telemetry.render_svg(snapshot))
         self.assertEqual(
@@ -267,7 +271,7 @@ class TelemetryTests(unittest.TestCase):
         original = (
             "before\r\n"
             "<!-- TELEMETRY:LAST-REFRESHED:START -->\r\n"
-            "*Engineering telemetry last refreshed: 01 JAN 2026 / 00:00 UTC. Old.*\r\n"
+            "*Engineering telemetry last saved snapshot: 01 JAN 2026 / 00:00 UTC. Old.*\r\n"
             "<!-- TELEMETRY:LAST-REFRESHED:END -->\r\n"
             "after\r\n"
         )
@@ -278,8 +282,9 @@ class TelemetryTests(unittest.TestCase):
             self.assertTrue(telemetry.update_readme_timestamp(path, snapshot))
             updated = path.read_bytes().decode("utf-8")
             self.assertIn(
-                "*Engineering telemetry last refreshed: 15 DEC 2026 / 16:00 UTC. "
-                "GitHub Actions checks every 30 minutes and saves a new snapshot when data changes or the last sync is over 6 hours old. "
+                "*Engineering telemetry last saved snapshot: 15 DEC 2026 / 16:00 UTC. "
+                "GitHub Actions schedules a check every 30 minutes, but GitHub can delay or skip it. "
+                "A new snapshot is saved when data changes or the last sync is over 6 hours old. "
                 "Source: GitHub REST API data and configured HTTP health checks. "
                 "Raw data: [engineering-data.json](assets/data/engineering-data.json).*",
                 updated,
@@ -290,6 +295,58 @@ class TelemetryTests(unittest.TestCase):
             self.assertTrue(updated.endswith("<!-- TELEMETRY:LAST-REFRESHED:END -->\r\nafter\r\n"))
             self.assertFalse(telemetry.update_readme_timestamp(path, snapshot))
             self.assertEqual(path.read_bytes().decode("utf-8"), updated)
+
+    def test_health_retries_transient_failures(self):
+        responses = [(429, None), (503, None), (200, None)]
+        calls = []
+
+        def getter(url, timeout=10):
+            calls.append(url)
+            return responses.pop(0)
+
+        results = telemetry.collect_health(
+            [{"name": "API health", "url": "https://example.test/health"}],
+            NOW,
+            status_get=getter,
+            sleep=lambda seconds: None,
+        )
+        self.assertEqual(len(calls), 3)
+        self.assertEqual(results[0]["state"], "ok")
+        self.assertEqual(results[0]["http_status"], 200)
+
+    def test_health_gives_up_after_retries_and_keeps_last_status(self):
+        calls = []
+
+        def getter(url, timeout=10):
+            calls.append(url)
+            return 429, None
+
+        results = telemetry.collect_health(
+            [{"name": "API health", "url": "https://example.test/health"}],
+            NOW,
+            status_get=getter,
+            sleep=lambda seconds: None,
+        )
+        self.assertEqual(len(calls), len(telemetry.HEALTH_RETRY_DELAYS) + 1)
+        self.assertEqual(results[0]["state"], "unavailable")
+        self.assertEqual(results[0]["http_status"], 429)
+
+    def test_health_does_not_retry_permanent_client_error(self):
+        calls = []
+
+        def getter(url, timeout=10):
+            calls.append(url)
+            return 404, None
+
+        results = telemetry.collect_health(
+            [{"name": "Missing", "url": "https://example.test/missing"}],
+            NOW,
+            status_get=getter,
+            sleep=lambda seconds: None,
+        )
+        self.assertEqual(len(calls), 1)
+        self.assertEqual(results[0]["state"], "unavailable")
+        self.assertEqual(results[0]["http_status"], 404)
 
     def test_readme_timestamp_skips_when_markers_are_missing(self):
         snapshot = telemetry.build_snapshot(
