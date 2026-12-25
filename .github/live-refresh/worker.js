@@ -6,6 +6,10 @@ const WORKFLOWS = [
   "arcade.yml",
 ];
 
+function tokenFrom(env) {
+  return (env.GITHUB_TOKEN || "").trim();
+}
+
 async function dispatch(env, workflow) {
   const repo = env.GITHUB_REPO || DEFAULT_REPO;
   const response = await fetch(
@@ -13,7 +17,7 @@ async function dispatch(env, workflow) {
     {
       method: "POST",
       headers: {
-        Authorization: `Bearer ${env.GITHUB_TOKEN}`,
+        Authorization: `Bearer ${tokenFrom(env)}`,
         Accept: "application/vnd.github+json",
         "X-GitHub-Api-Version": "2022-11-28",
         "Content-Type": "application/json",
@@ -31,10 +35,12 @@ async function dispatch(env, workflow) {
 
 export default {
   async scheduled(controller, env, ctx) {
-    if (!env.GITHUB_TOKEN) {
-      console.error("Missing GITHUB_TOKEN secret.");
+    if (!tokenFrom(env)) {
+      console.error("Missing GITHUB_TOKEN secret. Run: npx wrangler secret put GITHUB_TOKEN");
       return;
     }
+    const at = new Date(controller?.scheduledTime || Date.now()).toISOString();
+    console.log(`Refreshing ${WORKFLOWS.length} workflows at ${at}`);
     const results = await Promise.allSettled(WORKFLOWS.map((workflow) => dispatch(env, workflow)));
     for (const result of results) {
       if (result.status === "fulfilled") {
@@ -46,8 +52,12 @@ export default {
   },
 
   async fetch(request, env) {
-    return new Response("profile live refresh worker is running\n", {
-      headers: { "content-type": "text/plain; charset=utf-8" },
-    });
+    const tokenReady = Boolean(tokenFrom(env));
+    return new Response(
+      "profile live refresh worker is running\n" +
+        `token configured: ${tokenReady ? "yes" : "no"}\n` +
+        `workflows: ${WORKFLOWS.join(", ")}\n`,
+      { headers: { "content-type": "text/plain; charset=utf-8" } },
+    );
   },
 };
