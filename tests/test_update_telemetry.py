@@ -167,7 +167,8 @@ class TelemetryTests(unittest.TestCase):
         self.assertIn('class="scan"', first)
         self.assertIn("05 / LAST SYNC", first)
         self.assertIn("SILVER STONE PLATE", first)
-        self.assertIn("AUTO / 30 MIN TARGET", first)
+        self.assertIn("GITHUB SCHEDULE / BEST EFFORT / 30 MIN TARGET", first)
+        self.assertNotIn("AUTO / 30 MIN TARGET", first)
         self.assertIn("SAVED SNAPSHOT", first)
         self.assertNotIn("2X DAILY", first)
         ET.fromstring(first)
@@ -283,7 +284,9 @@ class TelemetryTests(unittest.TestCase):
             updated = path.read_bytes().decode("utf-8")
             self.assertIn(
                 "*Engineering telemetry last saved snapshot: 15 DEC 2026 / 16:00 UTC. "
-                "GitHub Actions schedules a check every 30 minutes, but GitHub can delay or skip it. "
+                "Only the built-in GitHub Actions schedules refresh the cards: telemetry and stats target every 30 minutes, "
+                "the activity graph hourly, and the arcade every 3 hours. GitHub can delay or skip these runs. "
+                "No outside trigger is set up. "
                 "A new snapshot is saved when data changes or the last sync is over 6 hours old. "
                 "Source: GitHub REST API data and configured HTTP health checks. "
                 "Raw data: [engineering-data.json](assets/data/engineering-data.json).*",

@@ -549,7 +549,7 @@ def render_svg(snapshot: dict) -> str:
   <line x1="8" y1="140" x2="992" y2="140" stroke="#282D32" stroke-width="0.9" stroke-dasharray="2 8" stroke-linecap="round"/>
   <circle class="core ok" cx="13" cy="151" r="2.2" fill="currentColor"/>
   <text x="22" y="154" class="foot">SILVER STONE PLATE / SCHEMA V1 / LAST UPDATED {esc(s['updated'])} / SOURCE: assets/data/engineering-data.json</text>
-  <text x="992" y="154" text-anchor="end" class="foot">AUTO / 30 MIN TARGET</text>
+  <text x="992" y="154" text-anchor="end" class="foot">GITHUB SCHEDULE / BEST EFFORT / 30 MIN TARGET</text>
 </svg>
 '''
 
@@ -558,7 +558,9 @@ def render_readme_refresh_line(snapshot: dict) -> str:
     updated = format_timestamp(snapshot.get("generated_at"))
     return (
         f"*Engineering telemetry last saved snapshot: {updated}. "
-        "GitHub Actions schedules a check every 30 minutes, but GitHub can delay or skip it. "
+        "Only the built-in GitHub Actions schedules refresh the cards: telemetry and stats target every 30 minutes, "
+        "the activity graph hourly, and the arcade every 3 hours. GitHub can delay or skip these runs. "
+        "No outside trigger is set up. "
         "A new snapshot is saved when data changes or the last sync is over 6 hours old. "
         "Source: GitHub REST API data and configured HTTP health checks. "
         "Raw data: [engineering-data.json](assets/data/engineering-data.json).*"

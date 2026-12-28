@@ -98,5 +98,5 @@
   <line x1="8" y1="140" x2="992" y2="140" stroke="#282D32" stroke-width="0.9" stroke-dasharray="2 8" stroke-linecap="round"/>
   <circle class="core ok" cx="13" cy="151" r="2.2" fill="currentColor"/>
   <text x="22" y="154" class="foot">SILVER STONE PLATE / SCHEMA V1 / LAST UPDATED 28 DEC 2026 / 15:20 UTC / SOURCE: assets/data/engineering-data.json</text>
-  <text x="992" y="154" text-anchor="end" class="foot">AUTO / 30 MIN TARGET</text>
+  <text x="992" y="154" text-anchor="end" class="foot">GITHUB SCHEDULE / BEST EFFORT / 30 MIN TARGET</text>
 </svg>
