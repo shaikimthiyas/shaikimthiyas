@@ -2,9 +2,9 @@ name: Profile Contribution Arcade
 
 on:
   schedule:
-    # Every 3 hours, off the top of the hour. GitHub can delay or skip
-    # scheduled runs; the free external trigger in docs/engineering/live-refresh.md
-    # runs this workflow every 30 minutes.
+    # Every 3 hours target, off the top of the hour. GitHub can delay or
+    # skip scheduled runs. No outside trigger is set up. The optional free
+    # trigger in docs/engineering/live-refresh.md is not deployed.
     - cron: '32 */3 * * *'
   workflow_dispatch:
   push:
