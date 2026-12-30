@@ -226,7 +226,7 @@ Software Testing &mdash; working&nbsp;with&nbsp;&middot; Observability &mdash; w
 </div>
 
 <!-- TELEMETRY:LAST-REFRESHED:START -->
-*Engineering telemetry last saved snapshot: 30 DEC 2026 / 14:59 UTC. Only the built-in GitHub Actions schedules refresh the cards: telemetry and stats target every 30 minutes, the activity graph hourly, and the arcade every 3 hours. GitHub can delay or skip these runs. No outside trigger is set up. A new snapshot is saved when data changes or the last sync is over 6 hours old. Source: GitHub REST API data and configured HTTP health checks. Raw data: [engineering-data.json](assets/data/engineering-data.json).*
+*Engineering telemetry last saved snapshot: 30 DEC 2026 / 21:11 UTC. Only the built-in GitHub Actions schedules refresh the cards: telemetry and stats target every 30 minutes, the activity graph hourly, and the arcade every 3 hours. GitHub can delay or skip these runs. No outside trigger is set up. A new snapshot is saved when data changes or the last sync is over 6 hours old. Source: GitHub REST API data and configured HTTP health checks. Raw data: [engineering-data.json](assets/data/engineering-data.json).*
 <!-- TELEMETRY:LAST-REFRESHED:END -->
 
 ### 05.1 CONTRIBUTION SNAPSHOTS
