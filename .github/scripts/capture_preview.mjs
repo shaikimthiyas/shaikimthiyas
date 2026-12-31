@@ -33,7 +33,7 @@ const args = parseArgs(process.argv);
 const url = args.url;
 const outFile = path.resolve(args.out || 'dist/previews/preview.gif');
 const maxBytes = Number(args['max-bytes'] || 4 * 1024 * 1024);
-const targetDuration = Number(args.seconds || 7);
+const targetDuration = Number(args.seconds || 12);
 
 if (!url) fail('missing --url');
 if (!Number.isFinite(maxBytes) || maxBytes <= 0) fail('bad --max-bytes');
@@ -112,21 +112,35 @@ try {
   const started = Date.now();
   trimStart = Math.max(0, (started - created) / 1000 - 0.2);
 
-  // Short, generic tour: hover the header, scroll down, scroll back up.
+  // Generic tour: hover the header, scroll down about 2.5 screens, then
+  // scroll back to the top so the loop starts cleanly.
   await moveMouse(page, 420, 220);
   await sleep(500);
-  for (let i = 0; i < 5; i += 1) {
-    await page.mouse.wheel(0, 170);
-    await sleep(160);
+  const maxScroll = await page.evaluate(() =>
+    Math.max(document.documentElement.scrollHeight, document.body.scrollHeight) - window.innerHeight,
+  );
+  const targetScroll = Math.max(0, Math.min(maxScroll, Math.round(720 * 2.5)));
+  let scrolled = 0;
+  let downSteps = 0;
+  while (scrolled < targetScroll) {
+    const step = Math.min(180, targetScroll - scrolled);
+    await page.mouse.wheel(0, step);
+    scrolled += step;
+    downSteps += 1;
+    await sleep(130);
+    if (downSteps % 4 === 0) await sleep(550);
   }
-  await sleep(700);
+  await sleep(900);
   await moveMouse(page, 820, 420);
   await sleep(400);
-  for (let i = 0; i < 5; i += 1) {
-    await page.mouse.wheel(0, -170);
-    await sleep(140);
+  let up = 0;
+  while (up < targetScroll) {
+    const step = Math.min(240, targetScroll - up);
+    await page.mouse.wheel(0, -step);
+    up += step;
+    await sleep(65);
   }
-  await sleep(500);
+  await sleep(600);
   await moveMouse(page, 960, 260);
   await sleep(350);
 
