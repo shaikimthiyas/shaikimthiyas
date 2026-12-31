@@ -66,6 +66,8 @@ I don't just want to make systems work. I want to understand *why* they work, wh
 <p><kbd>Next.js 16</kbd> <kbd>React 19</kbd> <kbd>NestJS 12</kbd> <kbd>PostgreSQL 16</kbd> <kbd>pgvector</kbd> <kbd>Redis + BullMQ</kbd></p>
 <p><strong>Live:</strong> <a href="https://cambium-research.vercel.app">Web app</a> · <a href="https://cambium-api-ufj3.onrender.com/health">API health</a><br>
 <strong>Repository:</strong> <a href="https://github.com/kalviumcommunity/S92_Imthiyas_Capstone_Cambium">Institution capstone</a> (original repository, built from scratch) · <a href="https://github.com/shaikimthiyas/cambium-research">Personal parallel repository</a> (created later from the capstone; currently mirrored)</p>
+<p><strong>Live preview:</strong> animated capture, refreshed daily. <a href="https://cambium-research.vercel.app">Open the web app</a>.</p>
+<p><a href="https://cambium-research.vercel.app"><img src="https://raw.githubusercontent.com/shaikimthiyas/shaikimthiyas/previews-output/cambium-preview.gif" alt="Animated preview of the Cambium Research web app" width="100%"></a></p>
 </td>
 <td width="200" align="center" valign="middle">
 <img src="assets/beard-fragment-tight.png" alt="" style="display:block;margin:0 auto;" width="150">

@@ -1,0 +1,70 @@
+name: Project Previews
+
+on:
+  schedule:
+    # Daily target, off the top of the hour. GitHub can delay or skip
+    # scheduled runs. No outside trigger is set up. The optional free
+    # trigger in docs/engineering/live-refresh.md is not deployed.
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/project-previews.yml'
+      - '.github/scripts/capture_preview.mjs'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: project-previews
+  cancel-in-progress: false
+
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Ensure ffmpeg is available
+        run: |
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update
+            sudo apt-get install -y ffmpeg
+          fi
+
+      - name: Install Playwright and Chromium
+        run: |
+          npm install --no-save --no-package-lock playwright
+          npx playwright install --with-deps chromium
+
+      - name: Capture Cambium preview GIF
+        run: |
+          node .github/scripts/capture_preview.mjs \
+            --url "https://cambium-research.vercel.app" \
+            --out "dist/previews/cambium-preview.gif" \
+            --max-bytes 4194304
+
+      - name: Check preview GIF
+        run: |
+          test -s dist/previews/cambium-preview.gif
+          head -c 6 dist/previews/cambium-preview.gif | grep -q "GIF8"
+          size=$(stat -c%s dist/previews/cambium-preview.gif)
+          echo "preview size: $size bytes"
+          test "$size" -le 4194304
+
+      - name: Push preview GIF to the output branch
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: previews-output
+          build_dir: dist/previews
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
