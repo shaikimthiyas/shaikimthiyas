@@ -33,7 +33,7 @@ const args = parseArgs(process.argv);
 const url = args.url;
 const outFile = path.resolve(args.out || 'dist/previews/preview.gif');
 const maxBytes = Number(args['max-bytes'] || 4 * 1024 * 1024);
-const targetDuration = Number(args.seconds || 7);
+const targetDuration = Number(args.seconds || 12);
 
 if (!url) fail('missing --url');
 if (!Number.isFinite(maxBytes) || maxBytes <= 0) fail('bad --max-bytes');
@@ -112,24 +112,37 @@ try {
   const started = Date.now();
   trimStart = Math.max(0, (started - created) / 1000 - 0.2);
 
-  // Short, generic tour: hover the header, scroll down a little, then scroll
-  // back to the top so the loop starts cleanly.
+  // Generic tour: hover the header, scroll to the bottom of the page (up to
+  // 8 screens), then scroll back to the top so the loop starts cleanly.
   await moveMouse(page, 420, 220);
-  await sleep(500);
-  for (let i = 0; i < 5; i += 1) {
-    await page.mouse.wheel(0, 170);
-    await sleep(160);
+  await sleep(450);
+  const maxScroll = await page.evaluate(() =>
+    Math.max(document.documentElement.scrollHeight, document.body.scrollHeight) - window.innerHeight,
+  );
+  const targetScroll = Math.max(0, Math.min(maxScroll, Math.round(720 * 8)));
+  let scrolled = 0;
+  let downSteps = 0;
+  while (scrolled < targetScroll) {
+    const step = Math.min(160, targetScroll - scrolled);
+    await page.mouse.wheel(0, step);
+    scrolled += step;
+    downSteps += 1;
+    await sleep(105);
+    if (downSteps % 8 === 0) await sleep(450);
   }
-  await sleep(700);
+  await sleep(750);
   await moveMouse(page, 820, 420);
-  await sleep(400);
-  for (let i = 0; i < 5; i += 1) {
-    await page.mouse.wheel(0, -170);
-    await sleep(140);
+  await sleep(350);
+  let up = 0;
+  while (up < targetScroll) {
+    const step = Math.min(280, targetScroll - up);
+    await page.mouse.wheel(0, -step);
+    up += step;
+    await sleep(55);
   }
   await sleep(500);
   await moveMouse(page, 960, 260);
-  await sleep(350);
+  await sleep(300);
 
   const video = page.video();
   await page.close();
