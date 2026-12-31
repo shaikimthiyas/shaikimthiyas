@@ -112,37 +112,37 @@ try {
   const started = Date.now();
   trimStart = Math.max(0, (started - created) / 1000 - 0.2);
 
-  // Generic tour: hover the header, scroll down about 2.5 screens, then
-  // scroll back to the top so the loop starts cleanly.
+  // Generic tour: hover the header, scroll to the bottom of the page (up to
+  // 8 screens), then scroll back to the top so the loop starts cleanly.
   await moveMouse(page, 420, 220);
-  await sleep(500);
+  await sleep(450);
   const maxScroll = await page.evaluate(() =>
     Math.max(document.documentElement.scrollHeight, document.body.scrollHeight) - window.innerHeight,
   );
-  const targetScroll = Math.max(0, Math.min(maxScroll, Math.round(720 * 2.5)));
+  const targetScroll = Math.max(0, Math.min(maxScroll, Math.round(720 * 8)));
   let scrolled = 0;
   let downSteps = 0;
   while (scrolled < targetScroll) {
-    const step = Math.min(180, targetScroll - scrolled);
+    const step = Math.min(160, targetScroll - scrolled);
     await page.mouse.wheel(0, step);
     scrolled += step;
     downSteps += 1;
-    await sleep(130);
-    if (downSteps % 4 === 0) await sleep(550);
+    await sleep(105);
+    if (downSteps % 8 === 0) await sleep(450);
   }
-  await sleep(900);
+  await sleep(750);
   await moveMouse(page, 820, 420);
-  await sleep(400);
+  await sleep(350);
   let up = 0;
   while (up < targetScroll) {
-    const step = Math.min(240, targetScroll - up);
+    const step = Math.min(280, targetScroll - up);
     await page.mouse.wheel(0, -step);
     up += step;
-    await sleep(65);
+    await sleep(55);
   }
-  await sleep(600);
+  await sleep(500);
   await moveMouse(page, 960, 260);
-  await sleep(350);
+  await sleep(300);
 
   const video = page.video();
   await page.close();
