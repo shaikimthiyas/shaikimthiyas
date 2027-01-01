@@ -2,11 +2,16 @@
 // Records a short clip of a live website with Playwright and converts it to a
 // looping GIF with ffmpeg. The GIF is kept under a byte limit by stepping down
 // width, frame rate and color count until it fits.
+//
+// With --background the page capture is placed on a photo frame. The frame
+// layout lives in preview-frame/config.json (shared with make_preview_frame.py)
+// and the ffmpeg composite lives only here. --composite-only skips recording
+// and frames an existing page-capture GIF (--capture) instead.
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { fileURLToPath, pathToFileURL } from 'node:url';
+import { fileURLToPath } from 'node:url';
 
 function parseArgs(argv) {
   const args = {};
@@ -35,16 +40,113 @@ const outFile = path.resolve(args.out || 'dist/previews/preview.gif');
 const maxBytes = Number(args['max-bytes'] || 4 * 1024 * 1024);
 const targetDuration = Number(args.seconds || 12);
 const background = args.background ? path.resolve(args.background) : null;
+const compositeOnly = args['composite-only'] === 'true';
+const captureFile = args.capture ? path.resolve(args.capture) : null;
 const scriptDir = path.dirname(fileURLToPath(import.meta.url));
 const frameDir = args['frame-dir'] ? path.resolve(args['frame-dir']) : path.join(scriptDir, 'preview-frame');
 
-if (!url) fail('missing --url');
+// Shared frame layout: photo 1024x576, overlay 848x477 at (88, 49), ratio 1.21:1.
+const configFile = fs.existsSync(path.join(frameDir, 'config.json'))
+  ? path.join(frameDir, 'config.json')
+  : path.join(scriptDir, 'preview-frame', 'config.json');
+const frameConfig = JSON.parse(fs.readFileSync(configFile, 'utf8'));
+const CANVAS = frameConfig.canvas;
+const OVERLAY = frameConfig.overlay;
+
 if (!Number.isFinite(maxBytes) || maxBytes <= 0) fail('bad --max-bytes');
+if (compositeOnly && !captureFile) fail('missing --capture');
+if (compositeOnly && !background) fail('missing --background');
+if (compositeOnly && !fs.existsSync(captureFile)) fail(`capture GIF not found: ${captureFile}`);
+if (!compositeOnly && !url) fail('missing --url');
 if (background && !fs.existsSync(background)) fail(`background photo not found: ${background}`);
 if (background) {
   for (const f of ['mask.png', 'border.png', 'shadow.png']) {
     if (!fs.existsSync(path.join(frameDir, f))) fail(`frame asset not found: ${path.join(frameDir, f)}`);
   }
+}
+
+function stripOld() {
+  if (fs.existsSync(outFile)) fs.rmSync(outFile, { force: true });
+}
+
+function probeDuration(gifPath, fallback) {
+  try {
+    const probed = execFileSync(
+      'ffprobe',
+      ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', gifPath],
+      { encoding: 'utf8' },
+    ).trim();
+    const value = Number(probed);
+    if (Number.isFinite(value) && value > 0) return value;
+  } catch {
+    // Use the fallback if ffprobe is not available.
+  }
+  return fallback;
+}
+
+// Composite a page-capture GIF onto the background photo with a rounded frame
+// and shadow. Original photo colours: no blur, no darkening, dither off.
+function compositeOnPhoto({ photo, capture, fallbackDuration }) {
+  const duration = probeDuration(capture, fallbackDuration);
+  const ladder = [
+    { fps: 5, colors: 128 },
+    { fps: 5, colors: 112 },
+    { fps: 5, colors: 96 },
+    { fps: 4, colors: 128 },
+    { fps: 4, colors: 96 },
+    { fps: 4, colors: 80 },
+  ];
+  for (const option of ladder) {
+    const filter = [
+      `[0:v]fps=${option.fps},scale=${CANVAS.w}:${CANVAS.h}:flags=lanczos,format=rgba[bg]`,
+      '[2:v]format=rgba[sh]',
+      '[bg][sh]overlay=0:0:format=auto[b1]',
+      `[1:v]fps=${option.fps},scale=${OVERLAY.w}:${OVERLAY.h}:flags=lanczos,format=rgba[ov]`,
+      '[4:v]format=gray[mk]',
+      '[ov][mk]alphamerge[ovr]',
+      `[b1][ovr]overlay=${OVERLAY.x}:${OVERLAY.y}:format=auto[b2]`,
+      '[3:v]format=rgba[fr]',
+      `[b2][fr]overlay=${OVERLAY.x}:${OVERLAY.y}:format=auto,split[a][b]`,
+      `[a]palettegen=max_colors=${option.colors}:stats_mode=diff[p]`,
+      '[b][p]paletteuse=dither=none',
+    ].join(';');
+    const still = ['-loop', '1', '-framerate', String(option.fps), '-t', duration.toFixed(3)];
+    execFileSync(
+      'ffmpeg',
+      [
+        '-y', '-loglevel', 'error',
+        ...still, '-i', photo,
+        '-i', capture,
+        ...still, '-i', path.join(frameDir, 'shadow.png'),
+        ...still, '-i', path.join(frameDir, 'border.png'),
+        ...still, '-i', path.join(frameDir, 'mask.png'),
+        '-filter_complex', filter,
+        '-loop', '0', '-t', duration.toFixed(3),
+        outFile,
+      ],
+      { stdio: 'inherit' },
+    );
+    const size = fs.statSync(outFile).size;
+    if (size > 0 && size <= maxBytes) {
+      console.log(
+        `saved ${outFile} (${size} bytes, ${(size / 1024 / 1024).toFixed(2)} MB, ` +
+          `${option.fps} fps, ${option.colors} colors, photo background ${path.basename(photo)})`,
+      );
+      return;
+    }
+    console.log(
+      `too large at ${option.fps}fps/${option.colors} colors: ${size} bytes; trying a smaller setting`,
+    );
+  }
+  stripOld();
+  fail(`could not make a GIF under ${maxBytes} bytes`);
+}
+
+fs.mkdirSync(path.dirname(outFile), { recursive: true });
+
+if (compositeOnly) {
+  compositeOnPhoto({ photo: background, capture: captureFile, fallbackDuration: targetDuration });
+  process.exit(0);
 }
 
 let chromium;
@@ -55,7 +157,6 @@ try {
 }
 
 const videoDir = fs.mkdtempSync(path.join(os.tmpdir(), 'preview-video-'));
-fs.mkdirSync(path.dirname(outFile), { recursive: true });
 
 const CURSOR_SCRIPT = `
 (() => {
@@ -174,24 +275,15 @@ let ladder = [
   { width: 420, fps: 6, colors: 32 },
 ];
 
-// Layout of the composite: a 16:9 photo frame with the page capture on top.
-// Photo 1024x576, overlay 848x477 at (88, 49). Ratio bg : gif = 1.21 : 1.
-const CANVAS = { w: 1024, h: 576 };
-const OVERLAY = { w: 848, h: 477, x: 88, y: 49 };
-
-function stripOld() {
-  if (fs.existsSync(outFile)) fs.rmSync(outFile, { force: true });
-}
-
 if (background) {
   // Step 1: clean capture of the page, kept at good quality.
   // Step 2: place it on the original photo with a rounded frame and shadow.
   const plainFile = path.join(videoDir, 'overlay.gif');
   const plainFilter = [
-    'fps=10',
+    `fps=${frameConfig.plainCapture.fps}`,
     `scale=${OVERLAY.w}:${OVERLAY.h}:flags=lanczos`,
     'split[s0][s1]',
-    '[s0]palettegen=max_colors=128:stats_mode=diff[p]',
+    `[s0]palettegen=max_colors=${frameConfig.plainCapture.colors}:stats_mode=diff[p]`,
     '[s1][p]paletteuse=dither=bayer:bayer_scale=3',
   ].join(',');
   execFileSync(
@@ -200,77 +292,10 @@ if (background) {
     { stdio: 'inherit' },
   );
 
-  let plainDuration = duration;
   try {
-    const probed = execFileSync(
-      'ffprobe',
-      ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', plainFile],
-      { encoding: 'utf8' },
-    ).trim();
-    const value = Number(probed);
-    if (Number.isFinite(value) && value > 0) plainDuration = value;
-  } catch {
-    // Use the target duration if ffprobe is not available.
-  }
-
-  ladder = [
-    { fps: 5, colors: 128 },
-    { fps: 5, colors: 112 },
-    { fps: 5, colors: 96 },
-    { fps: 4, colors: 128 },
-    { fps: 4, colors: 96 },
-    { fps: 4, colors: 80 },
-  ];
-
-  let savedPhoto = false;
-  for (const option of ladder) {
-    // Original photo colours: no blur, no darkening, dither off for clean flat colour.
-    const filter = [
-      `[0:v]fps=${option.fps},scale=${CANVAS.w}:${CANVAS.h}:flags=lanczos,format=rgba[bg]`,
-      '[2:v]format=rgba[sh]',
-      '[bg][sh]overlay=0:0:format=auto[b1]',
-      `[1:v]fps=${option.fps},scale=${OVERLAY.w}:${OVERLAY.h}:flags=lanczos,format=rgba[ov]`,
-      '[4:v]format=gray[mk]',
-      '[ov][mk]alphamerge[ovr]',
-      `[b1][ovr]overlay=${OVERLAY.x}:${OVERLAY.y}:format=auto[b2]`,
-      '[3:v]format=rgba[fr]',
-      `[b2][fr]overlay=${OVERLAY.x}:${OVERLAY.y}:format=auto,split[a][b]`,
-      `[a]palettegen=max_colors=${option.colors}:stats_mode=diff[p]`,
-      '[b][p]paletteuse=dither=none',
-    ].join(';');
-    const frameArgs = ['-loop', '1', '-framerate', String(option.fps), '-t', plainDuration.toFixed(3)];
-    execFileSync(
-      'ffmpeg',
-      [
-        '-y', '-loglevel', 'error',
-        ...frameArgs, '-i', background,
-        '-i', plainFile,
-        ...frameArgs, '-i', path.join(frameDir, 'shadow.png'),
-        ...frameArgs, '-i', path.join(frameDir, 'border.png'),
-        ...frameArgs, '-i', path.join(frameDir, 'mask.png'),
-        '-filter_complex', filter,
-        '-loop', '0', '-t', plainDuration.toFixed(3),
-        outFile,
-      ],
-      { stdio: 'inherit' },
-    );
-    const size = fs.statSync(outFile).size;
-    if (size > 0 && size <= maxBytes) {
-      console.log(
-        `saved ${outFile} (${size} bytes, ${(size / 1024 / 1024).toFixed(2)} MB, ` +
-          `${option.fps} fps, ${option.colors} colors, photo background ${path.basename(background)})`,
-      );
-      savedPhoto = true;
-      break;
-    }
-    console.log(
-      `too large at ${option.fps}fps/${option.colors} colors: ${size} bytes; trying a smaller setting`,
-    );
-  }
-  fs.rmSync(videoDir, { recursive: true, force: true });
-  if (!savedPhoto) {
-    stripOld();
-    fail(`could not make a GIF under ${maxBytes} bytes`);
+    compositeOnPhoto({ photo: background, capture: plainFile, fallbackDuration: duration });
+  } finally {
+    fs.rmSync(videoDir, { recursive: true, force: true });
   }
   process.exit(0);
 }

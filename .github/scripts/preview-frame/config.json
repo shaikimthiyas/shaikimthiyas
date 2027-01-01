@@ -1,0 +1,11 @@
+{
+  "canvas": { "w": 1024, "h": 576 },
+  "overlay": { "w": 848, "h": 477, "x": 88, "y": 49 },
+  "radius": 24,
+  "borderWidth": 3,
+  "borderColor": [244, 240, 230, 235],
+  "shadowDrop": 12,
+  "shadowBlur": 22,
+  "shadowColor": [0, 0, 0, 165],
+  "plainCapture": { "fps": 10, "colors": 128 }
+}
