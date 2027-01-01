@@ -6,6 +6,12 @@ capture_preview.mjs). The ffmpeg composite lives only in capture_preview.mjs;
 this helper builds the frame images (mask.png, border.png, shadow.png) from
 that layout and calls capture_preview.mjs --composite-only to make the GIF.
 
+The frame images are tracked in git, so they can be stale after a layout
+change. After writing them, this helper stores a hash of config.json in
+preview-frame/layout.sha256. capture_preview.mjs checks that hash and refuses to
+composite when the images do not match the layout. Use --frames-only to build
+or refresh the images without making a GIF.
+
 The photo is cover-cropped to 16:9 and keeps its original colours: no blur,
 no darkening, no vignette. Only the crop changes the photo.
 
@@ -22,13 +28,18 @@ Examples:
     --out dist/previews/cambium-preview.gif \\
     --rebuild-frames
 
+  # 3. Only build the frame images after a layout change
+  python3 .github/scripts/make_preview_frame.py --frames-only
+
 To change the Cambium background later: add the new photo under
 assets/previews/, run the command above, then point the workflow step
 "Capture Cambium preview GIF" at the new photo.
 
-Needs: Python 3 with Pillow (pip install pillow), Node.js and ffmpeg/ffprobe.
+Needs: Python 3 with Pillow (pip install pillow), Node.js and ffmpeg/ffprobe
+(Node.js and ffmpeg are not needed with --frames-only).
 """
 import argparse
+import hashlib
 import json
 import subprocess
 import sys
@@ -43,11 +54,19 @@ SCRIPT_DIR = Path(__file__).resolve().parent
 DEFAULT_FRAME_DIR = SCRIPT_DIR / "preview-frame"
 CONFIG_FILE = DEFAULT_FRAME_DIR / "config.json"
 CAPTURE_SCRIPT = SCRIPT_DIR / "capture_preview.mjs"
+HASH_FILE = "layout.sha256"
+FRAME_FILES = ["mask.png", "border.png", "shadow.png"]
 DEFAULT_MAX_BYTES = 4_950_000  # GitHub's image proxy rejects files above 5 MB
 
 
 def load_config(path=CONFIG_FILE):
     return json.loads(Path(path).read_text(encoding="utf-8"))
+
+
+def layout_hash(path):
+    """Hash of the layout config, ignoring line-ending differences."""
+    text = Path(path).read_text(encoding="utf-8").replace("\r\n", "\n").replace("\r", "\n")
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()
 
 
 def rounded_mask(w, h, r, ss=4):
@@ -93,33 +112,41 @@ def write_frame_images(frame_dir, cfg):
 
 def main():
     p = argparse.ArgumentParser(description="Frame a page-capture GIF on a background photo.")
-    p.add_argument("--photo", required=True, help="background photo (jpg/png)")
-    p.add_argument("--capture", required=True, help="clean page-capture GIF, made with capture_preview.mjs")
+    p.add_argument("--photo", help="background photo (jpg/png); not needed with --frames-only")
+    p.add_argument("--capture", help="clean page-capture GIF, made with capture_preview.mjs; not needed with --frames-only")
     p.add_argument("--out", default="dist/previews/cambium-preview.gif", help="output GIF")
     p.add_argument("--frames-dir", default=None, help="folder for config.json, mask.png, border.png, shadow.png")
     p.add_argument("--rebuild-frames", action="store_true", help="write the frame images again before compositing")
+    p.add_argument("--frames-only", action="store_true", help="only write the frame images and stop")
     p.add_argument("--max-bytes", type=int, default=DEFAULT_MAX_BYTES)
     args = p.parse_args()
 
-    photo = Path(args.photo)
-    capture = Path(args.capture)
-    out = Path(args.out)
     frame_dir = Path(args.frames_dir) if args.frames_dir else DEFAULT_FRAME_DIR
-
-    if not photo.is_file():
-        sys.exit(f"make_preview_frame: photo not found: {photo}")
-    if not capture.is_file():
-        sys.exit(f"make_preview_frame: capture not found: {capture}")
-
     config_file = frame_dir / "config.json"
     if not config_file.is_file():
         config_file = CONFIG_FILE
     cfg = load_config(config_file)
 
-    frames = ["mask.png", "border.png", "shadow.png"]
-    if args.rebuild_frames or any(not (frame_dir / f).is_file() for f in frames):
+    if args.frames_only or args.rebuild_frames or any(not (frame_dir / f).is_file() for f in FRAME_FILES):
         write_frame_images(frame_dir, cfg)
+        (frame_dir / HASH_FILE).write_text(layout_hash(config_file) + "\n", encoding="utf-8")
         print(f"wrote frame images to {frame_dir}", flush=True)
+        if args.frames_only:
+            return
+
+    if not args.photo:
+        sys.exit("make_preview_frame: missing --photo")
+    if not args.capture:
+        sys.exit("make_preview_frame: missing --capture")
+
+    photo = Path(args.photo)
+    capture = Path(args.capture)
+    out = Path(args.out)
+
+    if not photo.is_file():
+        sys.exit(f"make_preview_frame: photo not found: {photo}")
+    if not capture.is_file():
+        sys.exit(f"make_preview_frame: capture not found: {capture}")
 
     cmd = [
         "node", str(CAPTURE_SCRIPT),

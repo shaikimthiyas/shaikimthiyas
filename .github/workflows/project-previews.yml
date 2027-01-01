@@ -13,6 +13,7 @@ on:
     paths:
       - '.github/workflows/project-previews.yml'
       - '.github/scripts/capture_preview.mjs'
+      - '.github/scripts/make_preview_frame.py'
       - '.github/scripts/preview-frame/**'
       - 'assets/previews/**'
 
@@ -42,6 +43,11 @@ jobs:
             sudo apt-get update
             sudo apt-get install -y ffmpeg
           fi
+
+      - name: Rebuild preview frame images
+        run: |
+          python3 -m pip install --quiet pillow
+          python3 .github/scripts/make_preview_frame.py --frames-only
 
       - name: Install Playwright and Chromium
         run: |

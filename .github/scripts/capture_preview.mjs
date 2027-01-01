@@ -8,6 +8,7 @@
 // and the ffmpeg composite lives only here. --composite-only skips recording
 // and frames an existing page-capture GIF (--capture) instead.
 import { execFileSync } from 'node:child_process';
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
@@ -59,9 +60,25 @@ if (compositeOnly && !background) fail('missing --background');
 if (compositeOnly && !fs.existsSync(captureFile)) fail(`capture GIF not found: ${captureFile}`);
 if (!compositeOnly && !url) fail('missing --url');
 if (background && !fs.existsSync(background)) fail(`background photo not found: ${background}`);
+function layoutHash(file) {
+  const text = fs.readFileSync(file, 'utf8').replace(/\r\n/g, '\n');
+  return crypto.createHash('sha256').update(text, 'utf8').digest('hex');
+}
+
 if (background) {
   for (const f of ['mask.png', 'border.png', 'shadow.png']) {
     if (!fs.existsSync(path.join(frameDir, f))) fail(`frame asset not found: ${path.join(frameDir, f)}`);
+  }
+  // The frame images are tracked in git. Refuse to composite when they were
+  // made from an older layout, so a config.json change cannot leave them stale.
+  const hashFile = path.join(frameDir, 'layout.sha256');
+  const want = layoutHash(configFile);
+  const have = fs.existsSync(hashFile) ? fs.readFileSync(hashFile, 'utf8').trim() : '';
+  if (have !== want) {
+    fail(
+      `frame images in ${frameDir} do not match ${path.basename(configFile)}. ` +
+        'Rebuild them with: python3 .github/scripts/make_preview_frame.py --frames-only',
+    );
   }
 }
 
