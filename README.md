@@ -74,7 +74,7 @@ I don't just want to make systems work. I want to understand *why* they work, wh
 <tr>
 <td colspan="2" width="100%" valign="top">
 <p><strong>Live preview:</strong> animated capture on a forest-light background, refreshed daily. <a href="https://cambium-research.vercel.app">Open the web app</a>.</p>
-<p><a href="https://cambium-research.vercel.app"><img src="https://raw.githubusercontent.com/shaikimthiyas/shaikimthiyas/previews-output/cambium-preview.gif" alt="Animated preview of the Cambium Research web app, framed on a forest photo" width="100%"></a></p>
+<p><a href="https://cambium-research.vercel.app"><img src="https://raw.githubusercontent.com/shaikimthiyas/shaikimthiyas/previews-output/cambium-preview.gif?v=forest-rays" alt="Animated preview of the Cambium Research web app, framed on a forest photo" width="100%"></a></p>
 </td>
 </tr>
 </table>
