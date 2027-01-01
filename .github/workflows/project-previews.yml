@@ -13,6 +13,8 @@ on:
     paths:
       - '.github/workflows/project-previews.yml'
       - '.github/scripts/capture_preview.mjs'
+      - '.github/scripts/preview-frame/**'
+      - 'assets/previews/**'
 
 permissions:
   contents: write
@@ -51,7 +53,8 @@ jobs:
           node .github/scripts/capture_preview.mjs \
             --url "https://cambium-research.vercel.app" \
             --out "dist/previews/cambium-preview.gif" \
-            --max-bytes 4194304
+            --max-bytes 4950000 \
+            --background "assets/previews/cambium-bg-forest-rays.jpg"
 
       - name: Check preview GIF
         run: |
@@ -59,7 +62,9 @@ jobs:
           head -c 6 dist/previews/cambium-preview.gif | grep -q "GIF8"
           size=$(stat -c%s dist/previews/cambium-preview.gif)
           echo "preview size: $size bytes"
-          test "$size" -le 4194304
+          # GitHub's image proxy rejects files above 5 MB (5242880 bytes). Keep a margin.
+          test "$size" -le 4950000
+          test "$size" -le 5242880
 
       - name: Push preview GIF to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0

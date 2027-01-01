@@ -6,7 +6,7 @@ import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { pathToFileURL } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 
 function parseArgs(argv) {
   const args = {};
@@ -34,9 +34,18 @@ const url = args.url;
 const outFile = path.resolve(args.out || 'dist/previews/preview.gif');
 const maxBytes = Number(args['max-bytes'] || 4 * 1024 * 1024);
 const targetDuration = Number(args.seconds || 12);
+const background = args.background ? path.resolve(args.background) : null;
+const scriptDir = path.dirname(fileURLToPath(import.meta.url));
+const frameDir = args['frame-dir'] ? path.resolve(args['frame-dir']) : path.join(scriptDir, 'preview-frame');
 
 if (!url) fail('missing --url');
 if (!Number.isFinite(maxBytes) || maxBytes <= 0) fail('bad --max-bytes');
+if (background && !fs.existsSync(background)) fail(`background photo not found: ${background}`);
+if (background) {
+  for (const f of ['mask.png', 'border.png', 'shadow.png']) {
+    if (!fs.existsSync(path.join(frameDir, f))) fail(`frame asset not found: ${path.join(frameDir, f)}`);
+  }
+}
 
 let chromium;
 try {
@@ -155,7 +164,7 @@ if (!videoPath || !fs.existsSync(videoPath)) fail('no video was recorded');
 console.log(`recorded video: ${videoPath} (trim start ${trimStart.toFixed(2)}s)`);
 
 const duration = targetDuration;
-const ladder = [
+let ladder = [
   { width: 720, fps: 12, colors: 128 },
   { width: 720, fps: 10, colors: 96 },
   { width: 640, fps: 10, colors: 96 },
@@ -164,6 +173,107 @@ const ladder = [
   { width: 480, fps: 6, colors: 48 },
   { width: 420, fps: 6, colors: 32 },
 ];
+
+// Layout of the composite: a 16:9 photo frame with the page capture on top.
+// Photo 1024x576, overlay 848x477 at (88, 49). Ratio bg : gif = 1.21 : 1.
+const CANVAS = { w: 1024, h: 576 };
+const OVERLAY = { w: 848, h: 477, x: 88, y: 49 };
+
+function stripOld() {
+  if (fs.existsSync(outFile)) fs.rmSync(outFile, { force: true });
+}
+
+if (background) {
+  // Step 1: clean capture of the page, kept at good quality.
+  // Step 2: place it on the original photo with a rounded frame and shadow.
+  const plainFile = path.join(videoDir, 'overlay.gif');
+  const plainFilter = [
+    'fps=10',
+    `scale=${OVERLAY.w}:${OVERLAY.h}:flags=lanczos`,
+    'split[s0][s1]',
+    '[s0]palettegen=max_colors=128:stats_mode=diff[p]',
+    '[s1][p]paletteuse=dither=bayer:bayer_scale=3',
+  ].join(',');
+  execFileSync(
+    'ffmpeg',
+    ['-y', '-loglevel', 'error', '-ss', trimStart.toFixed(2), '-i', videoPath, '-t', String(duration), '-vf', plainFilter, '-loop', '0', plainFile],
+    { stdio: 'inherit' },
+  );
+
+  let plainDuration = duration;
+  try {
+    const probed = execFileSync(
+      'ffprobe',
+      ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', plainFile],
+      { encoding: 'utf8' },
+    ).trim();
+    const value = Number(probed);
+    if (Number.isFinite(value) && value > 0) plainDuration = value;
+  } catch {
+    // Use the target duration if ffprobe is not available.
+  }
+
+  ladder = [
+    { fps: 5, colors: 128 },
+    { fps: 5, colors: 112 },
+    { fps: 5, colors: 96 },
+    { fps: 4, colors: 128 },
+    { fps: 4, colors: 96 },
+    { fps: 4, colors: 80 },
+  ];
+
+  let savedPhoto = false;
+  for (const option of ladder) {
+    // Original photo colours: no blur, no darkening, dither off for clean flat colour.
+    const filter = [
+      `[0:v]fps=${option.fps},scale=${CANVAS.w}:${CANVAS.h}:flags=lanczos,format=rgba[bg]`,
+      '[2:v]format=rgba[sh]',
+      '[bg][sh]overlay=0:0:format=auto[b1]',
+      `[1:v]fps=${option.fps},scale=${OVERLAY.w}:${OVERLAY.h}:flags=lanczos,format=rgba[ov]`,
+      '[4:v]format=gray[mk]',
+      '[ov][mk]alphamerge[ovr]',
+      `[b1][ovr]overlay=${OVERLAY.x}:${OVERLAY.y}:format=auto[b2]`,
+      '[3:v]format=rgba[fr]',
+      `[b2][fr]overlay=${OVERLAY.x}:${OVERLAY.y}:format=auto,split[a][b]`,
+      `[a]palettegen=max_colors=${option.colors}:stats_mode=diff[p]`,
+      '[b][p]paletteuse=dither=none',
+    ].join(';');
+    const frameArgs = ['-loop', '1', '-framerate', String(option.fps), '-t', plainDuration.toFixed(3)];
+    execFileSync(
+      'ffmpeg',
+      [
+        '-y', '-loglevel', 'error',
+        ...frameArgs, '-i', background,
+        '-i', plainFile,
+        ...frameArgs, '-i', path.join(frameDir, 'shadow.png'),
+        ...frameArgs, '-i', path.join(frameDir, 'border.png'),
+        ...frameArgs, '-i', path.join(frameDir, 'mask.png'),
+        '-filter_complex', filter,
+        '-loop', '0', '-t', plainDuration.toFixed(3),
+        outFile,
+      ],
+      { stdio: 'inherit' },
+    );
+    const size = fs.statSync(outFile).size;
+    if (size > 0 && size <= maxBytes) {
+      console.log(
+        `saved ${outFile} (${size} bytes, ${(size / 1024 / 1024).toFixed(2)} MB, ` +
+          `${option.fps} fps, ${option.colors} colors, photo background ${path.basename(background)})`,
+      );
+      savedPhoto = true;
+      break;
+    }
+    console.log(
+      `too large at ${option.fps}fps/${option.colors} colors: ${size} bytes; trying a smaller setting`,
+    );
+  }
+  fs.rmSync(videoDir, { recursive: true, force: true });
+  if (!savedPhoto) {
+    stripOld();
+    fail(`could not make a GIF under ${maxBytes} bytes`);
+  }
+  process.exit(0);
+}
 
 let saved = false;
 for (const option of ladder) {
