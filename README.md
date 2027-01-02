@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/shaikimthiyas">
-  <img src="assets/angel-pointing-tight.png" alt="" style="display:block;margin:0 auto;" width="560">
+  <img src="assets/angel-pointing-tight.png" alt="" style="display:block;margin:0 auto;" width="672">
 </a>
 
 </div>
@@ -21,7 +21,7 @@
     <td width="38%" align="center" valign="middle">
       <div align="center">
         <a href="#02--selected-projects">
-          <img src="assets/portrait-bust.png" alt="" align="center" width="240">
+          <img src="assets/philosopher-expression.gif" alt="Animated stone bust philosopher: blinks, side-eye, question mark, loading spinner and a small smirk" align="center" width="216">
         </a>
       </div>
     </td>
