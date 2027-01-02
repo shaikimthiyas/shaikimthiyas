@@ -14,6 +14,13 @@ on:
     paths:
       - '.github/workflows/profile-stats.yml'
       - '.github/scripts/update_telemetry.py'
+  # GitHub's schedule queue can delay runs for hours. Refresh the cards when
+  # the telemetry workflow finishes, so the cards stay close to the telemetry.
+  workflow_run:
+    workflows:
+      - Profile Telemetry
+    types:
+      - completed
 
 permissions:
   contents: write
