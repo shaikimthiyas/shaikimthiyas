@@ -61,8 +61,8 @@ I don't just want to make systems work. I want to understand *why* they work, wh
 <p><code>ACTIVE DEVELOPMENT · DEPLOYED</code></p>
 <blockquote><p>"Source before answer."</p></blockquote>
 <p><strong>Build.</strong> Next.js 16/React 19, NestJS 12, PostgreSQL 16 + pgvector, Redis + BullMQ, TypeORM, Zod, Socket.IO. Twelve SQL migrations.</p>
-<p><strong>Evidence.</strong> 103 test and spec files. Latest CI run (19 Dec 2026): backend, root unit tests, database migration gate and frontend build passed. Dependency/secret audit and Playwright E2E failed. Docker build was skipped.</p>
-<p><strong>Limits.</strong> Email, SAML, Redis cache and PDF OCR need provider credentials. The web app is reachable; the API health check timed out during the 19 Dec 2026 audit.</p>
+<p><strong>Evidence.</strong> 103 test and spec files. Latest CI run (31 Dec 2026): root unit tests and frontend UI verification passed. Backend API verification, database migration gate and dependency/secret audit failed. Docker build and Playwright E2E were skipped.</p>
+<p><strong>Limits.</strong> Email, SAML, Redis cache and PDF OCR need provider credentials. The web app and the API health check both answer (checked 2 Jan 2027).</p>
 <p><kbd>Next.js 16</kbd> <kbd>React 19</kbd> <kbd>NestJS 12</kbd> <kbd>PostgreSQL 16</kbd> <kbd>pgvector</kbd> <kbd>Redis + BullMQ</kbd></p>
 <p><strong>Live:</strong> <a href="https://cambium-research.vercel.app">Web app</a> · <a href="https://cambium-api-ufj3.onrender.com/health">API health</a><br>
 <strong>Repository:</strong> <a href="https://github.com/kalviumcommunity/S92_Imthiyas_Capstone_Cambium">Institution capstone</a> (original repository, built from scratch) · <a href="https://github.com/shaikimthiyas/cambium-research">Personal parallel repository</a> (created later from the capstone; currently mirrored)</p>
