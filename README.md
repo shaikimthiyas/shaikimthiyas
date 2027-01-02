@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/shaikimthiyas">
-  <img src="assets/angel-pointing-tight.png" alt="" style="display:block;margin:0 auto;" width="813">
+  <img src="assets/angel-pointing-tight.png" alt="" style="display:block;margin:0 auto;" width="750">
 </a>
 
 </div>
