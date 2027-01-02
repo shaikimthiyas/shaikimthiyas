@@ -40,7 +40,7 @@ Trophy action supports named presets only. It uses `gruvbox`, the closest warm d
 | Profile views badge | `visitor-badge.laobi.icu`, live | Direct URL (Gilded Stone colors) |
 | Capsule header | `capsule-render.vercel.app`, live | Direct URL (Gilded Stone colors) |
 | Technology hive | Local file `assets/technology-hive.svg` | Relative path in README |
-| Portrait bust | Local file `assets/portrait-bust.png` | Relative path in README |
+| Hero GIF (The Digital Touch) | Local file `assets/digital-touch.gif` | Relative path in README (272 px) |
 | Balustrade divider | Local SVG `assets/balustrade-rule.svg` | Relative path in README |
 | Engineering telemetry plate | Our Python pipeline (`update_telemetry.py`) | `assets/engineering-telemetry.svg` |
 | Interactive exhibit | Our builder (`build_exhibit.py`) + `site/exhibit.template.html` | GitHub Pages (deployed by `pages.yml`) |

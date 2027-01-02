@@ -117,7 +117,7 @@ Phase 3 telemetry pipeline is built (`docs/engineering/telemetry-architecture.md
 ## 8. Revision 2026-12-16 (user review round)
 
 - Section order changed to: Hero → 00 Author's Plate → 01 System Register → 02 Engineering Domains → 03 Technology → 04 Engineering Telemetry → 05 Engineering Method → 06 Current Investigations → 07 Presence → Closing. Proof comes before tools.
-- Hero: `hero-archive.png` removed. It is replaced by a silver-grey stone balustrade rule (`assets/balustrade-rule.svg`). The supplied stone bust portrait (`assets/portrait-bust.png`, transparent background) sits in the right hero column and links to the System Register. Brand title stays as a small eyebrow line.
+- Hero: `hero-archive.png` removed. It is replaced by a silver-grey stone balustrade rule (`assets/balustrade-rule.svg`). The right hero column holds the Digital Touch GIF (`assets/digital-touch.gif`, 400×285 px, transparent outside the TV) at 272 px wide and links to the System Register. It replaces the earlier stone bust portrait (`assets/portrait-bust.png`), which is no longer in the hero. Brand title stays as a small eyebrow line.
 - Removed AI-generated project banners (`artifact-cambium.png`, `artifact-horologium.png`). Statues, busts, and ruins stay. A real product image can be planned later.
 - Section 03 uses one verified honeycomb hive plate with original-colour tool marks; the Markdown indices table stays.
 - Copy trimmed to roughly 1,000 words. Evidence, dates, limits, and links are kept.
