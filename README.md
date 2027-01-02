@@ -21,7 +21,7 @@
     <td width="38%" align="center" valign="middle">
       <div align="center">
         <a href="#02--selected-projects">
-          <img src="assets/portrait-bust.png" alt="" align="center" width="216">
+          <img src="assets/digital-touch.gif" alt="" align="center" width="272">
         </a>
       </div>
     </td>
